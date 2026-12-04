@@ -1,0 +1,9 @@
+name: actions-smoke-test
+on:
+  workflow_dispatch:
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: echo "Actions can run for this repo on $(date -u)"; ffmpeg -version | head -1 || true

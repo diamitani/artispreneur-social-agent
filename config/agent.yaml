@@ -1,0 +1,134 @@
+# Artispreneur social agent configuration. No secrets here: tokens live in GitHub Secrets.
+timezone: America/Chicago
+start_date: "2026-12-01"          # day 0 of the rotation
+
+buffer:
+  api_url: https://api.buffer.com
+  upload_url: https://uploads.buffer.com/uploads
+  organization_id: 5e44c3fc9229bf47cc61845a
+  channels:
+    instagram: 674824789be8e4e2b7d65b0c   # @theartispreneur (business: post / reel / story)
+    tiktok: 6adad209778b240e2f9732f7      # @theartispreneur
+  mode: shareNow                         # just-in-time; never fills the free plan's 10-post queue
+
+links:
+  shop: https://www.artispreneur.com/artist-shop
+  shop_short: artispreneur.com/artist-shop
+  academy: https://www.artispreneur.com/academy
+  academy_short: artispreneur.com/academy
+  story_link: https://www.artispreneur.com/artist-shop
+
+brand:
+  bg: "#1A1A1C"
+  bg2: "#14110B"
+  cream: "#F5F2EA"
+  gold: "#C9A87A"
+  red: "#C0272D"
+  tagline: Art Means Business
+
+# Slot times are local (America/Chicago). The workflow wakes for both UTC-6 and UTC-5
+# and the code decides which slot is due, so DST is handled without editing cron.
+slots:
+  - id: news
+    time: "09:00"
+    label: Morning news
+  - id: feature
+    time: "13:00"
+    label: Artist spotlight / Academy
+  - id: promo
+    time: "17:30"
+    label: Miscellaneous / Ad
+due_window_minutes: 150
+
+hashtags:
+  core: ["#IndependentArtist", "#MusicBusiness", "#Artispreneur"]
+  news: ["#MusicIndustry", "#MusicNews"]
+  feature: ["#diymusician", "#songwriter"]
+  promo: ["#diymusician", "#songwriter"]
+  max: 6
+
+news:
+  max_age_hours: 48
+  feeds:
+    - {name: Music Business Worldwide, url: "https://www.musicbusinessworldwide.com/feed/"}
+    - {name: Digital Music News, url: "https://www.digitalmusicnews.com/feed/"}
+    - {name: Music Ally, url: "https://musically.com/feed/"}
+    - {name: CMU, url: "https://completemusicupdate.com/feed/"}
+    - {name: Billboard, url: "https://www.billboard.com/c/business/feed/"}
+  keywords: [royalt, streaming, spotify, apple music, youtube, tiktok, publish, songwriter, copyright,
+             independent, indie, distribut, label, pro , bmi, ascap, sesac, mlc, soundexchange, licens,
+             ai , artificial intelligence, payout, artist, catalog, sync, touring, ticket, merch, creator]
+  avoid: [dies, died, death, lawsuit settlement amount, arrest, obituary, shooting]
+
+# Slot 2 alternates. Spotlights are nomination/format posts unless an artist below has
+# given WRITTEN consent (consent: true). Never add someone without it.
+spotlights:
+  approved: []      # e.g. - {name: "Artist Name", handle: "@handle", line: "approved one-liner", consent: true}
+
+# Academy promos reuse the rendered course reels (GitHub release media-library-v4).
+courses:
+  - {slug: register-with-a-pro, title: "Register with a PRO"}
+  - {slug: add-songs-to-pro, title: "How to Add Songs to Your PRO"}
+  - {slug: register-an-ein, title: "Register an EIN"}
+  - {slug: set-up-a-business-llc-or-c-corp, title: "Set up an LLC or C-Corp"}
+  - {slug: distribute-your-music, title: "Distribute Your Music"}
+  - {slug: copyrighting-your-music, title: "Copyrighting Your Music"}
+  - {slug: split-sheet-agreement, title: "Split Sheet Agreement"}
+  - {slug: create-a-music-catalogue, title: "Create a Music Catalogue"}
+  - {slug: music-licensing, title: "Music Licensing"}
+  - {slug: trademarking-your-music-or-brand, title: "Trademarking Your Music or Brand"}
+  - {slug: branding-yourself-as-an-artist, title: "Branding Yourself as an Artist"}
+  - {slug: book-and-promote-your-own-shows, title: "Book and Promote Your Own Shows"}
+  - {slug: submit-music-to-blogs-and-playlists, title: "Submit Music to Blogs and Playlists"}
+  - {slug: network-in-the-music-industry, title: "Network in the Music Industry"}
+  - {slug: set-up-a-business-bank-account-for-artists, title: "Business Bank Account for Artists"}
+  - {slug: file-your-business-taxes-as-an-artist, title: "File Your Business Taxes as an Artist"}
+  - {slug: music-contracts, title: "Music Contracts"}
+  - {slug: work-for-hire-agreement, title: "Work-for-Hire Agreement"}
+  - {slug: producer-talent-agreement, title: "Producer Agreements"}
+  - {slug: artist-management-contract, title: "Artist Management Contract"}
+
+# Slot 3 rotates through these. Every claim here comes from approved copy
+# (social-outreach-plan.md non-negotiables + ads-drafts-week1.md). Do not add new claims
+# without Patrick's sign-off. `render` = ad-15s clip used as the reel.
+promos:
+  - id: free-pro-setup
+    render: register-with-a-pro
+    hook: "Distributed is not the same as registered with a PRO."
+    card: ["Distributed ≠ registered", "Free PRO Setup Agent", "You confirm before anything is filed"]
+    body: "Artispreneur's PRO Setup Agent is free. It helps you choose BMI or ASCAP, fills the application with you, and nothing is filed until you confirm. Your tax ID stays in a secure vault, not in the chat."
+    cta: shop
+  - id: register-vs-claim
+    render: add-songs-to-pro
+    hook: "Registering your songs and claiming royalties are two different jobs."
+    card: ["Register free", "Claim royalties: All-Access $20/mo", "Free preview on the Artist Shop"]
+    body: "On Artispreneur, Register with a PRO and Register your tracks with a PRO are free. Claim your royalties is All-Access at $20/month, with a free preview on the Artist Shop. You confirm every filing."
+    cta: shop
+  - id: ein-zero
+    render: register-an-ein
+    hook: "The IRS charges $0 for a federal EIN."
+    card: ["A federal EIN costs $0", "Free Business Basics agent", "Your tax ID stays in a secure vault"]
+    body: "The IRS charges $0 for a federal EIN. State LLC filing fees go to the state, not to Artispreneur. Start with the free Business Basics agent on the Artist Shop."
+    cta: shop
+  - id: no-cut
+    render: distribute-your-music
+    hook: "Your label staff shouldn't take a cut of your masters."
+    card: ["AI label staff for independent artists", "No cut of masters, royalties, or bookings", "Works beside your distributor"]
+    body: "Artispreneur gives independent artists their own AI agent team. We don't take a cut of masters, royalties, or bookings, and we sit beside your distributor, not in place of it."
+    cta: shop
+  - id: plans
+    render: create-a-music-catalogue
+    hook: "Start free. Upgrade only when you need the help."
+    card: ["Free Artist Shop agents", "All-Access $20/mo", "Pro $200/mo"]
+    body: "Start with the free Artist Shop agents: PRO Setup, Business Basics, and Catalog. All-Access is $20/month and Pro is $200/month when you want more of the label staff working for you."
+    cta: shop
+  - id: free-academy
+    render: branding-yourself-as-an-artist
+    hook: "Free Academy courses for the business side of music."
+    card: ["Free Academy courses + eBooks", "Learn the business side", "Then run a free agent"]
+    body: "Free Academy courses and eBooks cover the business side of being an artist. Learn it, then run a free agent on the Artist Shop to actually get it done."
+    cta: academy
+
+# Words the LLM must never use (positioning + accuracy rules).
+banned_phrases: ["desk", "guarantee", "guaranteed", "get you into sesac", "get you into gmr", "replace distrokid",
+                 "replaces distrokid", "label seat", "testimonial", "artists we've helped", "thousands of artists"]

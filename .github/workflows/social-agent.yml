@@ -1,0 +1,75 @@
+name: social-agent
+
+# Three slots a day, America/Chicago: 09:00 news, 13:00 spotlight/Academy, 17:30 promo.
+# Each slot wakes twice (UTC-6 for CST, UTC-5 for CDT). `run-due` posts only the slot
+# that is actually due in Chicago time and skips anything already in state/posted.json.
+on:
+  schedule:
+    - cron: "0 14,15 * * *"    # 09:00 CT
+    - cron: "0 18,19 * * *"    # 13:00 CT
+    - cron: "30 22,23 * * *"   # 17:30 CT
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: "Slot to run (due = whatever is due now in Chicago time)"
+        type: choice
+        options: [due, news, feature, promo]
+        default: due
+      dry_run:
+        description: "true = build media + captions only, publish nothing"
+        type: choice
+        options: ["true", "false"]
+        default: "true"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: social-agent
+  cancel-in-progress: false
+
+jobs:
+  slot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      # Scheduled runs stay dry until the repo variable DRY_RUN is set to "false".
+      DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || vars.DRY_RUN || 'true' }}
+      BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+      LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+      LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
+      LLM_MODEL: ${{ vars.LLM_MODEL }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      TZ: America/Chicago
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install ffmpeg + deps
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q -r requirements.txt
+      - name: Run slot
+        run: |
+          if [ "${{ inputs.slot }}" = "" ] || [ "${{ inputs.slot }}" = "due" ]; then
+            python -m agent.main run-due
+          else
+            python -m agent.main run --slot "${{ inputs.slot }}"
+          fi
+      - name: Save previews
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: slot-${{ github.run_id }}
+          path: out/
+          if-no-files-found: ignore
+          retention-days: 14
+      - name: Commit dedup log
+        if: env.DRY_RUN == 'false'
+        run: |
+          git config user.name "artispreneur-social-agent"
+          git config user.email "actions@users.noreply.github.com"
+          git add state/posted.json
+          git diff --cached --quiet || (git commit -m "log: posted slot $(date +%F\ %H:%M)" && git push)

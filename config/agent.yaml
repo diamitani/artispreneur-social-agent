@@ -12,19 +12,37 @@ buffer:
   mode: shareNow                         # just-in-time; never fills the free plan's 10-post queue
 
 links:
+  home: https://www.artispreneur.com
+  home_short: artispreneur.com
   shop: https://www.artispreneur.com/artist-shop
   shop_short: artispreneur.com/artist-shop
   academy: https://www.artispreneur.com/academy
   academy_short: artispreneur.com/academy
-  story_link: https://www.artispreneur.com/artist-shop
+  story_link: https://www.artispreneur.com
 
+# Official positioning (Patrick, Dec 2026) and landing-page claims. Promo copy must stay inside this.
+cta_line: "Start Free at artispreneur.com"
+messaging:
+  tagline: "Art Means Business."
+  positioning: "Artispreneur helps artists become entrepreneurs. We provide independent musicians with an AI team to manage their business all in one workspace. Get started with free E.I.N. setup, build your press kit and reach out to brands and venues today!"
+  one_workspace: "Start it. Run it. Grow it."
+  one_workspace_body: "Everything an independent artist needs to turn scattered creative effort into a structured, compounding business."
+  artie_hook: "Meet Artie. One next win, always."
+  artie_body: "Artie is your day-to-day career operating manager. Instead of generic chat prompts or scattered to-do lists, Artie remembers your catalog, tracks what is missing, delegates to specialist label desks, and turns ambiguous goals into concrete, dated wins you can ship today."
+
+# Palette and type from the Art Means Business landing page (Playfair Display + Inter).
 brand:
-  bg: "#1A1A1C"
-  bg2: "#14110B"
-  cream: "#F5F2EA"
-  gold: "#C9A87A"
-  red: "#C0272D"
-  tagline: Art Means Business
+  bg: "#111111"            # obsidian
+  bg2: "#1A1A1A"           # obsidian-soft
+  cream: "#FAF9F6"         # editorial
+  ink: "#181818"
+  muted: "#5A5A5A"
+  gold: "#D4A017"
+  gold_light: "#E8BE4A"
+  red: "#C8102E"           # crimson
+  crimson_dark: "#9E0B22"
+  glow: "#3A2A08"          # soft gold wash on obsidian, not the old warm-brown tint
+  tagline: "Art Means Business."
 
 # Slot times are local (America/Chicago). The workflow wakes for both UTC-6 and UTC-5
 # and the code decides which slot is due, so DST is handled without editing cron.
@@ -88,47 +106,59 @@ courses:
   - {slug: producer-talent-agreement, title: "Producer Agreements"}
   - {slug: artist-management-contract, title: "Artist Management Contract"}
 
-# Slot 3 rotates through these. Every claim here comes from approved copy
-# (social-outreach-plan.md non-negotiables + ads-drafts-week1.md). Do not add new claims
-# without Patrick's sign-off. `render` = ad-15s clip used as the reel.
+# Slot 3 rotates through these. Every claim is from Patrick's positioning line or the
+# Art Means Business landing page. Do not add new claims without his sign-off.
+# `render` = ad-15s clip used as the reel. `cta: home` → Start Free at artispreneur.com
 promos:
-  - id: free-pro-setup
-    render: register-with-a-pro
-    hook: "Distributed is not the same as registered with a PRO."
-    card: ["Distributed ≠ registered", "Free PRO Setup Agent", "You confirm before anything is filed"]
-    body: "Artispreneur's PRO Setup Agent is free. It helps you choose BMI or ASCAP, fills the application with you, and nothing is filed until you confirm. Your tax ID stays in a secure vault, not in the chat."
-    cta: shop
-  - id: register-vs-claim
-    render: add-songs-to-pro
-    hook: "Registering your songs and claiming royalties are two different jobs."
-    card: ["Register free", "Claim royalties: All-Access $20/mo", "Free preview on the Artist Shop"]
-    body: "On Artispreneur, Register with a PRO and Register your tracks with a PRO are free. Claim your royalties is All-Access at $20/month, with a free preview on the Artist Shop. You confirm every filing."
-    cta: shop
-  - id: ein-zero
-    render: register-an-ein
-    hook: "The IRS charges $0 for a federal EIN."
-    card: ["A federal EIN costs $0", "Free Business Basics agent", "Your tax ID stays in a secure vault"]
-    body: "The IRS charges $0 for a federal EIN. State LLC filing fees go to the state, not to Artispreneur. Start with the free Business Basics agent on the Artist Shop."
-    cta: shop
-  - id: no-cut
-    render: distribute-your-music
-    hook: "Your label staff shouldn't take a cut of your masters."
-    card: ["AI label staff for independent artists", "No cut of masters, royalties, or bookings", "Works beside your distributor"]
-    body: "Artispreneur gives independent artists their own AI agent team. We don't take a cut of masters, royalties, or bookings, and we sit beside your distributor, not in place of it."
-    cta: shop
-  - id: plans
-    render: create-a-music-catalogue
-    hook: "Start free. Upgrade only when you need the help."
-    card: ["Free Artist Shop agents", "All-Access $20/mo", "Pro $200/mo"]
-    body: "Start with the free Artist Shop agents: PRO Setup, Business Basics, and Catalog. All-Access is $20/month and Pro is $200/month when you want more of the label staff working for you."
-    cta: shop
-  - id: free-academy
+  - id: positioning
     render: branding-yourself-as-an-artist
-    hook: "Free Academy courses for the business side of music."
-    card: ["Free Academy courses + eBooks", "Learn the business side", "Then run a free agent"]
-    body: "Free Academy courses and eBooks cover the business side of being an artist. Learn it, then run a free agent on the Artist Shop to actually get it done."
-    cta: academy
+    hook: "Artispreneur helps artists become entrepreneurs."
+    card:
+      - "An AI team, all in one workspace"
+      - "Free E.I.N. setup"
+      - "Press kit, brands and venues"
+    body: "Artispreneur helps artists become entrepreneurs. We provide independent musicians with an AI team to manage their business all in one workspace. Get started with free E.I.N. setup, build your press kit and reach out to brands and venues today!"
+    cta: home
+  - id: start-run-grow
+    render: create-a-music-catalogue
+    hook: "Start it. Run it. Grow it."
+    card:
+      - "START — Make It Official"
+      - "RUN — Protect Your Catalog"
+      - "GROW — Expand Your Reach"
+    body: "One workspace. START: EIN and LLC setup guidance, PRO, MLC and SoundExchange registrations, brand identity and EPK essentials. RUN: catalog and ISRC metadata checks, split sheets and contract clause reviews, royalty sweeps and business finances. GROW: curated press, playlist and venue outreach, content calendars and video treatments, brand deals and sponsor readiness. Everything an independent artist needs to turn scattered creative effort into a structured, compounding business."
+    cta: home
+  - id: meet-artie
+    render: network-in-the-music-industry
+    hook: "Meet Artie. One next win, always."
+    card:
+      - "Your AI operating partner"
+      - "Remembers your catalog"
+      - "Delegates to specialist label desks"
+    body: "Artie is your day-to-day career operating manager. Instead of generic chat prompts or scattered to-do lists, Artie remembers your catalog, tracks what is missing, delegates to specialist label desks, and turns ambiguous goals into concrete, dated wins you can ship today."
+    cta: home
+  - id: readiness-checklist
+    render: add-songs-to-pro
+    hook: "Artist Readiness Checklist"
+    card:
+      - "Register with PRO, The MLC and SoundExchange"
+      - "Verify writer names, 100% splits and ISRCs"
+      - "Publish an updated EPK and brand one-sheet"
+      - "Review deliverables, term and exit clauses"
+    body: "Artist Readiness Checklist: Register catalog with PRO, The MLC and SoundExchange. Verify legal writer names, 100% splits and ISRCs. Publish an updated EPK and brand one-sheet. Review deliverables, term and exit clauses before signing."
+    cta: home
+  - id: get-started
+    render: register-an-ein
+    hook: "Get started with free E.I.N. setup."
+    card:
+      - "Free E.I.N. setup"
+      - "Build your press kit"
+      - "Reach out to brands and venues"
+    body: "Get started with free E.I.N. setup, build your press kit and reach out to brands and venues today! Artispreneur helps artists become entrepreneurs. We provide independent musicians with an AI team to manage their business all in one workspace."
+    cta: home
 
-# Words the LLM must never use (positioning + accuracy rules).
+# Words the LLM must never use. "specialist label desks" is allowed (landing-page phrasing);
+# a bare "desk" or "desks" is still banned. Allowed phrases are stripped before the check.
+allowed_phrases: ["specialist label desks"]
 banned_phrases: ["desk", "guarantee", "guaranteed", "get you into sesac", "get you into gmr", "replace distrokid",
                  "replaces distrokid", "label seat", "testimonial", "artists we've helped", "thousands of artists"]

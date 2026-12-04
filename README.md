@@ -12,12 +12,12 @@ GitHub Actions, so it keeps going without anyone in a chat. Three pieces a day (
 ## How it works
 1. `agent/news.py` pulls the feeds and scores stories for artist relevance (last 48 h, not already used).
 2. `agent/generate.py` designs the media: branded Pillow cards (1080×1350 feed, 1080×1920 vertical,
-   Playfair Display + Inter, charcoal/cream/gold like the v4 reels), ffmpeg 9:16 slideshow reels with a
+   Playfair Display + Inter, obsidian/editorial cream/gold/crimson from the Art Means Business landing page), ffmpeg 9:16 slideshow reels with a
    generated ambient pad (no music-rights questions), or a clip from the `media-library-v4` release.
 3. Captions come from any OpenAI-compatible LLM (`LLM_API_KEY`). Guardrails reject LLM text that adds
    numbers not in the source/approved copy, uses banned positioning ("desk", "guaranteed", …) or adds
-   hashtags. If there is no key or the LLM fails, built-in templates are used, so posting never stalls.
-   Hashtags: 3 core + slot tags, max 6.
+   hashtags, or a bare "desk" (the landing-page phrase "specialist label desks" is allowed). If there is no key or the LLM fails, built-in templates are used, so posting never stalls.
+   Hashtags: 3 core + slot tags, max 6. Default CTA: Start Free at artispreneur.com.
 4. `agent/buffer.py` uploads each file to Buffer (`uploads.buffer.com`, tus single request) and calls the
    Buffer GraphQL `createPost` mutation (`https://api.buffer.com`) with `mode: shareNow`. Posting just in
    time means the free plan's 10-scheduled-post cap is never touched.
@@ -55,5 +55,4 @@ Manual run: Actions → social-agent → Run workflow (choose slot, dry_run).
 - Buffer Free plan API: 150 req/15 min, 600/day, 1,000 per channel per 30 days (up to 3,000). This agent
   uses roughly 10–14 requests a day.
 - GitHub cron can start 5–30 minutes late; each slot has a 150-minute due window.
-- Brand colours/typefaces follow the existing v4 renders; swap in a formal brand kit in `config/agent.yaml`
-  and `assets/` when one exists.
+- Brand colours and typefaces follow the Art Means Business landing page (obsidian, editorial cream, gold, crimson; Playfair Display + Inter) in `config/agent.yaml`. Approved claims and the ad rotation live in the same file.

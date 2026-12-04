@@ -22,4 +22,5 @@ def test_guard():
     cfg = load_cfg()
     assert safe("Streaming payouts are shifting. Know your rights.", "payouts rose 12%", cfg)
     assert not safe("Payouts rose 40%", "payouts rose 12%", cfg)          # invented number
-    assert not safe("Meet your new label desk", "", cfg)                    # banned positioning
+    assert not safe("Meet your new label desk", "", cfg)                    # bare "desk" still banned
+    assert safe("Artie delegates to specialist label desks.", "specialist label desks", cfg)

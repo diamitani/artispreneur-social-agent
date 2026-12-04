@@ -1,4 +1,5 @@
-"""Branded image cards (Pillow). Matches the v4 reel look: charcoal, cream, gold, Playfair + Inter."""
+"""Branded image cards (Pillow). Matches the Art Means Business landing page:
+obsidian / editorial cream / gold / crimson, Playfair Display + Inter."""
 from __future__ import annotations
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -17,7 +18,7 @@ def _font(name: str, size: int, weight: str) -> ImageFont.FreeTypeFont:
     return f
 
 
-def serif(size, weight="Black"):
+def serif(size, weight="ExtraBold"):
     return _font("PlayfairDisplay.ttf", size, weight)
 
 
@@ -55,12 +56,11 @@ def fit_text(draw, text, maker, max_w, max_h, start, minimum, spacing=1.12):
 
 def _base(w, h, brand):
     im = Image.new("RGB", (w, h), brand["bg"])
-    # soft warm vignette glow, like the reel tint
-    glow = Image.new("RGB", (w, h), brand["bg2"])
+    # soft gold wash on obsidian, from the landing-page gold (not the old warm-brown tint)
     mask = Image.new("L", (w, h), 0)
-    ImageDraw.Draw(mask).ellipse([-w * 0.3, h * 0.45, w * 1.3, h * 1.5], fill=150)
+    ImageDraw.Draw(mask).ellipse([-w * 0.3, h * 0.45, w * 1.3, h * 1.5], fill=110)
     mask = mask.filter(ImageFilter.GaussianBlur(w // 6))
-    im.paste(Image.new("RGB", (w, h), "#2A2418"), (0, 0), mask)
+    im.paste(Image.new("RGB", (w, h), brand.get("glow", "#3A2A08")), (0, 0), mask)
     return im
 
 
@@ -79,10 +79,10 @@ def card(path: Path, w: int, h: int, brand: dict, kicker: str, headline: str, bo
     _logo(im, int(w * 0.11), (pad, int(h * 0.05)))
     if page:
         f = sans(int(w * 0.026), "SemiBold")
-        d.text((w - pad, int(h * 0.05) + int(w * 0.04)), page, font=f, fill=brand["gold"], anchor="ra")
+        d.text((w - pad, int(h * 0.05) + int(w * 0.04)), page, font=f, fill=brand.get("gold_light", brand["gold"]), anchor="ra")
     top = int(h * 0.22) if h > w * 1.5 else int(h * 0.2)
     kf = sans(int(w * 0.03), "ExtraBold")
-    d.text((pad, top), kicker.upper(), font=kf, fill=brand["gold"])
+    d.text((pad, top), kicker.upper(), font=kf, fill=brand.get("gold_light", brand["gold"]))
     y = top + int(w * 0.07)
     head_h = int(h * (0.42 if body else 0.55))
     hf, lines, size = fit_text(d, headline, lambda s: serif(s), max_w, head_h, int(w * 0.105), int(w * 0.05), 1.08)
@@ -90,7 +90,7 @@ def card(path: Path, w: int, h: int, brand: dict, kicker: str, headline: str, bo
     for ln in lines:
         x = pad
         for word in ln.split():
-            col = brand["gold"] if count < gold_words else brand["cream"]
+            col = brand.get("gold_light", brand["gold"]) if count < gold_words else brand["cream"]
             d.text((x, y), word, font=hf, fill=col)
             x += d.textlength(word + " ", font=hf)
             count += 1
@@ -144,7 +144,7 @@ def contact_sheet(items: list[tuple[str, Path]], out: Path, thumb_h: int = 640) 
     gap, lab = 24, 70
     W = sum(t.width for _, t in thumbs) + gap * (len(thumbs) + 1)
     H = thumb_h + lab + gap * 2
-    sheet = Image.new("RGB", (W, H), "#0D0D12")
+    sheet = Image.new("RGB", (W, H), "#111111")
     d = ImageDraw.Draw(sheet)
     x = gap
     for label, t in thumbs:
@@ -152,7 +152,7 @@ def contact_sheet(items: list[tuple[str, Path]], out: Path, thumb_h: int = 640) 
         f = sans(18, "SemiBold")
         yy = gap
         for ln in wrap(d, label, f, t.width)[:3]:
-            d.text((x, yy), ln, font=f, fill="#F5F2EA")
+            d.text((x, yy), ln, font=f, fill="#FAF9F6")
             yy += 22
         x += t.width + gap
     sheet.save(out)

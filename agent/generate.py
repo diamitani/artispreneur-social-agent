@@ -18,15 +18,30 @@ def _numbers(s: str) -> set[str]:
 
 
 def safe(text: str, facts: str, cfg: dict) -> bool:
-    """LLM text must not introduce numbers that aren't in the facts, nor banned phrases."""
+    """LLM text must not introduce numbers that aren't in the facts, nor banned phrases.
+    Allowed phrases (e.g. 'specialist label desks') are stripped before the ban check,
+    so a bare 'desk' is still rejected."""
     if not text:
         return False
     low = text.lower()
-    if any(b in low for b in cfg["banned_phrases"]):
+    scrubbed = low
+    for phrase in cfg.get("allowed_phrases") or []:
+        scrubbed = scrubbed.replace(phrase.lower(), " ")
+    if any(b in scrubbed for b in cfg["banned_phrases"]):
         return False
     if "#" in text:
         return False
     return _numbers(text) <= _numbers(facts)
+
+
+def cta(cfg: dict, key: str | None = None) -> tuple[str, str, str]:
+    """Return (url, short, line) for a promo CTA key (home / shop / academy)."""
+    links = cfg["links"]
+    key = key or "home"
+    url = links.get(key) or links.get("home") or links.get("shop")
+    short = links.get(f"{key}_short") or links.get("home_short") or links.get("shop_short")
+    line = cfg.get("cta_line") or f"Start Free at {short}"
+    return url, short, line
 
 
 def tags(cfg: dict, slot: str) -> str:
@@ -81,7 +96,7 @@ def build_news(cfg, d, out: Path, state) -> dict:
 Source: {story['source']}
 Headline: {story['title']}
 Feed summary: {story['summary']}
-CTA: free agents for the business side at {links['shop_short']} (Instagram: say "link in bio").
+CTA: {cfg.get("cta_line") or "Start Free at artispreneur.com"} (Instagram: say "link in bio"). Positioning you may use: Artispreneur helps artists become entrepreneurs.
 Write JSON with keys:
  hook (<= 12 words, a scroll-stopping line about the story, no new facts),
  takeaway (<= 30 words: what this means for an independent artist; opinion/advice is fine, facts only from the brief),
@@ -89,16 +104,17 @@ Write JSON with keys:
  tiktok_caption (<= 300 chars, ends with 'Source: {story['source']}').""")
     hook = gen.get("hook") if gen and safe(gen.get("hook", ""), facts, cfg) else "Music business news for independent artists"
     takeaway = gen.get("takeaway") if gen and safe(gen.get("takeaway", ""), facts, cfg) else ""
-    ig_cap = gen.get("ig_caption") if gen and safe(gen.get("ig_caption", ""), facts + links["shop_short"], cfg) else None
-    tt_cap = gen.get("tiktok_caption") if gen and safe(gen.get("tiktok_caption", ""), facts + links["shop_short"], cfg) else None
+    _, home_short, cta_line = cta(cfg, "home")
+    ig_cap = gen.get("ig_caption") if gen and safe(gen.get("ig_caption", ""), facts + cta_line + home_short, cfg) else None
+    tt_cap = gen.get("tiktok_caption") if gen and safe(gen.get("tiktok_caption", ""), facts + cta_line + home_short, cfg) else None
     credit = f"Source: {story['source']} — \"{story['title']}\"\n{story['url']}"
     if not ig_cap:
         ig_cap = (f"Today in the music business 📰\n\n{story['title']}\n\n{summary}\n\n"
-                  f"Want the business side handled while you make the music? Free agents for independent artists, link in bio → {links['shop_short']}")
+                  f"Artispreneur helps artists become entrepreneurs. {cta_line} — link in bio.")
     if not tt_cap:
         tt_cap = f"Music business news for independent artists: {story['title']}"
     ig_cap = f"{ig_cap.strip()}\n\n{credit}\n\n{tags(cfg, 'news')}"
-    tt_cap = f"{tt_cap.strip()}\n\nSource: {story['source']} {story['url']}\n{links['shop_short']}\n\n{tags(cfg, 'news')}"
+    tt_cap = f"{tt_cap.strip()}\n\nSource: {story['source']} {story['url']}\n{cta_line}\n\n{tags(cfg, 'news')}"
     kicker = f"Music Business Daily · {d.strftime('%b %-d')}"
     body2 = takeaway or summary
     title2 = "What it means for you" if takeaway else "The details"
@@ -107,10 +123,10 @@ Write JSON with keys:
     feed = [design.card(out / "feed-1.jpg", 1080, 1350, b, kicker, story["title"], "", foot, 0, "1/3"),
             design.card(out / "feed-2.jpg", 1080, 1350, b, title2, hook if takeaway else "", body2, foot, 0, "2/3")
             if takeaway else design.card(out / "feed-2.jpg", 1080, 1350, b, title2, "From the report", body2, foot, 0, "2/3"),
-            design.end_card(out / "feed-3.jpg", 1080, 1350, b, links["shop_short"], "Free agents for the business side of music")]
+            design.end_card(out / "feed-3.jpg", 1080, 1350, b, cta_line, "Artispreneur helps artists become entrepreneurs.")]
     tall = [design.card(out / "v-1.jpg", 1080, 1920, b, kicker, story["title"], "", foot),
             design.card(out / "v-2.jpg", 1080, 1920, b, title2, hook if takeaway else "From the report", body2, foot),
-            design.end_card(out / "v-3.jpg", 1080, 1920, b, links["shop_short"], "Free agents for the business side of music")]
+            design.end_card(out / "v-3.jpg", 1080, 1920, b, cta_line, "Artispreneur helps artists become entrepreneurs.")]
     vid = video.slideshow(tall, out / "news-reel.mp4", [5.5, 7.0, 3.5])
     alt = f"Artispreneur news card: {story['title']} (source: {story['source']})"
     outputs = []
@@ -134,17 +150,19 @@ def build_course(cfg, d, out: Path, state, slot="feature") -> dict:
     src = library_clip("reel-40s", course["slug"])
     vid = video.prep_clip(src, out / "course-reel.mp4")
     cover = video.frame(vid, out / "cover.jpg", 2.5)
-    facts = f"Artispreneur Academy lesson: {course['title']}. Free Academy courses and eBooks at {links['academy_short']}."
+    _, _, cta_line = cta(cfg, "home")
+    facts = (f"Artispreneur Academy lesson: {course['title']}. Artispreneur helps artists become entrepreneurs. "
+             f"Start it. Run it. Grow it. {cta_line}")
     gen = llm.chat_json(f"""Brief: promote an Artispreneur Academy lesson video.
 Lesson title: {course['title']}
 Approved facts: {facts}
-CTA: watch the full lesson at {links['academy_short']} (Instagram: "link in bio").
+CTA: {cta_line} (Instagram: "link in bio").
 Write JSON with keys: ig_caption (hook line + 2 short practical lines about why this topic matters for an independent artist + CTA; no stats), tiktok_caption (<= 250 chars).""")
     ig = gen.get("ig_caption") if gen and safe(gen.get("ig_caption", ""), facts, cfg) else None
     tt = gen.get("tiktok_caption") if gen and safe(gen.get("tiktok_caption", ""), facts, cfg) else None
-    ig = ig or (f"Artispreneur Academy: {course['title']} 🎓\n\nThe business side is part of the art. Here's the lesson "
-                f"in under a minute.\n\nFree Academy courses and eBooks, link in bio → {links['academy_short']}")
-    tt = tt or f"Artispreneur Academy: {course['title']}. Free Academy courses and eBooks at {links['academy_short']}"
+    ig = ig or (f"Artispreneur Academy: {course['title']} 🎓\n\nStart it. Run it. Grow it. One workspace for independent musicians.\n\n"
+                f"{cta_line} — link in bio.")
+    tt = tt or f"Artispreneur Academy: {course['title']}. Start it. Run it. Grow it. {cta_line}"
     ig, tt = f"{ig.strip()}\n\n{tags(cfg, 'feature')}", f"{tt.strip()}\n\n{tags(cfg, 'feature')}"
     alt = f"Artispreneur Academy lesson video: {course['title']}"
     return {"kind": "course", "format": "IG reel + TikTok video", "title": course["title"], "library": f"reel-40s-{course['slug']}",
@@ -167,9 +185,10 @@ def build_spotlight(cfg, d, out: Path, state) -> dict:
         ig = ("Artist Spotlight nominations are open 🎤\n\nWho's the independent artist doing the music AND the business right? "
               "Tag them below or nominate yourself.\n\nWe only feature artists who say yes in writing.")
     tt = ig.split("\n\n")[0] + " Tag them or nominate yourself. We only feature artists who say yes in writing."
-    feed = [design.card(out / "feed-1.jpg", 1080, 1350, b, "Artist Spotlight", head, body, links["shop_short"], 2)]
+    _, _, cta_line = cta(cfg, "home")
+    feed = [design.card(out / "feed-1.jpg", 1080, 1350, b, "Artist Spotlight", head, body, cta_line, 2)]
     tall = [design.card(out / "v-1.jpg", 1080, 1920, b, "Artist Spotlight", head, body, ""),
-            design.end_card(out / "v-2.jpg", 1080, 1920, b, links["shop_short"], "Nominate an independent artist in the comments")]
+            design.end_card(out / "v-2.jpg", 1080, 1920, b, cta_line, "Nominate an independent artist in the comments")]
     vid = video.slideshow(tall, out / "spotlight.mp4", [7.0, 4.0])
     alt = "Artispreneur Artist Spotlight card"
     return {"kind": "spotlight", "format": "IG image post + TikTok video", "title": head, "spotlight": artist["name"] if artist else None,
@@ -182,21 +201,26 @@ def build_promo(cfg, d, out: Path, state) -> dict:
     b, links = cfg["brand"], cfg["links"]
     promos = cfg["promos"]
     pr = promos[day_index(cfg, d) % len(promos)]
-    url_short = links["shop_short"] if pr["cta"] == "shop" else links["academy_short"]
-    url = links["shop"] if pr["cta"] == "shop" else links["academy"]
+    url, url_short, cta_line = cta(cfg, pr.get("cta") or "home")
     src = library_clip("ad-15s", pr["render"])
     vid = video.prep_clip(src, out / "ad-reel.mp4")
-    story = design.card(out / "story.jpg", 1080, 1920, b, "Artispreneur", pr["hook"], " · ".join(pr["card"]),
-                        "Tap the link ↑  " + url_short, 2)
-    facts = f"{pr['hook']} {pr['body']} {' '.join(pr['card'])}"
+    story = design.card(out / "story.jpg", 1080, 1920, b, "Art Means Business.", pr["hook"], " · ".join(pr["card"]),
+                        "Tap the link ↑  " + cta_line, 2)
+    facts = f"{pr['hook']} {pr['body']} {' '.join(pr['card'])} {cta_line}"
     gen = llm.chat_json(f"""Brief: evening promo post for Artispreneur.
 Approved copy (use only these claims, you may reorder/tighten): {pr['hook']} {pr['body']}
-CTA: {url_short} (Instagram: "link in bio").
-Write JSON with keys: ig_caption (hook, 2 short paragraphs, CTA), tiktok_caption (<= 250 chars, includes {url_short}).""")
-    ig = gen.get("ig_caption") if gen and safe(gen.get("ig_caption", ""), facts + url_short, cfg) else None
-    tt = gen.get("tiktok_caption") if gen and safe(gen.get("tiktok_caption", ""), facts + url_short, cfg) else None
-    ig = ig or f"{pr['hook']}\n\n{pr['body']}\n\nLink in bio → {url_short}"
-    tt = tt or f"{pr['hook']} {pr['body'].split('. ')[0]}. {url_short}"
+Tagline: Art Means Business.
+CTA: {cta_line} (Instagram: "link in bio").
+Write JSON with keys: ig_caption (hook, 2 short paragraphs, CTA), tiktok_caption (<= 250 chars, includes {cta_line}).""")
+    ig = gen.get("ig_caption") if gen and safe(gen.get("ig_caption", ""), facts, cfg) else None
+    tt = gen.get("tiktok_caption") if gen and safe(gen.get("tiktok_caption", ""), facts, cfg) else None
+    first = pr["body"].split(". ")[0].rstrip(".")
+    if pr["body"].lower().startswith(pr["hook"].lower()):
+        ig = ig or f"{pr['body']}\n\nArt Means Business.\n{cta_line} — link in bio."
+        tt = tt or f"{first}. {cta_line}"
+    else:
+        ig = ig or f"{pr['hook']}\n\n{pr['body']}\n\nArt Means Business.\n{cta_line} — link in bio."
+        tt = tt or f"{pr['hook']} {first}. {cta_line}"
     ig, tt = f"{ig.strip()}\n\n{tags(cfg, 'promo')}", f"{tt.strip()}\n\n{tags(cfg, 'promo')}"
     alt = f"Artispreneur: {pr['hook']}"
     cover = video.frame(vid, out / "cover.jpg", 4.0)

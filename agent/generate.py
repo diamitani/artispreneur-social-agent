@@ -44,9 +44,13 @@ def cta(cfg: dict, key: str | None = None) -> tuple[str, str, str]:
     return url, short, line
 
 
-def tags(cfg: dict, slot: str) -> str:
+def tags(cfg: dict, slot: str, network: str | None = None) -> str:
+    """Hashtag block for a slot. Buffer's TikTok limit is 5 hashtags per post, so
+    TikTok captions are capped at 5 (core tags first, then slot tags); Instagram
+    keeps the configured max."""
     t = list(dict.fromkeys(cfg["hashtags"]["core"] + cfg["hashtags"].get(slot, [])))
-    return " ".join(t[: cfg["hashtags"]["max"]])
+    cap = 5 if network == "tiktok" else cfg["hashtags"]["max"]
+    return " ".join(t[:cap])
 
 
 def _first_sentences(s: str, limit: int = 230) -> str:
@@ -114,7 +118,7 @@ Write JSON with keys:
     if not tt_cap:
         tt_cap = f"Music business news for independent artists: {story['title']}"
     ig_cap = f"{ig_cap.strip()}\n\n{credit}\n\n{tags(cfg, 'news')}"
-    tt_cap = f"{tt_cap.strip()}\n\nSource: {story['source']} {story['url']}\n{cta_line}\n\n{tags(cfg, 'news')}"
+    tt_cap = f"{tt_cap.strip()}\n\nSource: {story['source']} {story['url']}\n{cta_line}\n\n{tags(cfg, 'news', network='tiktok')}"
     kicker = f"Music Business Daily · {d.strftime('%b %-d')}"
     body2 = takeaway or summary
     title2 = "What it means for you" if takeaway else "The details"
@@ -163,7 +167,7 @@ Write JSON with keys: ig_caption (hook line + 2 short practical lines about why 
     ig = ig or (f"Artispreneur Academy: {course['title']} 🎓\n\nStart it. Run it. Grow it. One workspace for independent musicians.\n\n"
                 f"{cta_line} — link in bio.")
     tt = tt or f"Artispreneur Academy: {course['title']}. Start it. Run it. Grow it. {cta_line}"
-    ig, tt = f"{ig.strip()}\n\n{tags(cfg, 'feature')}", f"{tt.strip()}\n\n{tags(cfg, 'feature')}"
+    ig, tt = f"{ig.strip()}\n\n{tags(cfg, 'feature')}", f"{tt.strip()}\n\n{tags(cfg, 'feature', network='tiktok')}"
     alt = f"Artispreneur Academy lesson video: {course['title']}"
     return {"kind": "course", "format": "IG reel + TikTok video", "title": course["title"], "library": f"reel-40s-{course['slug']}",
             "cover": str(cover), "llm_used": bool(gen), "outputs": [
@@ -194,7 +198,7 @@ def build_spotlight(cfg, d, out: Path, state) -> dict:
     return {"kind": "spotlight", "format": "IG image post + TikTok video", "title": head, "spotlight": artist["name"] if artist else None,
             "cover": str(feed[0]), "llm_used": False, "outputs": [
                 {"network": "instagram", "type": "post", "media": [str(feed[0])], "caption": f"{ig}\n\n{tags(cfg, 'feature')}", "alt": alt},
-                {"network": "tiktok", "type": "video", "media": [str(vid)], "caption": f"{tt}\n\n{tags(cfg, 'feature')}", "alt": alt}]}
+                {"network": "tiktok", "type": "video", "media": [str(vid)], "caption": f"{tt}\n\n{tags(cfg, 'feature', network='tiktok')}", "alt": alt}]}
 
 
 def build_promo(cfg, d, out: Path, state) -> dict:
@@ -205,7 +209,7 @@ def build_promo(cfg, d, out: Path, state) -> dict:
     src = library_clip("ad-15s", pr["render"])
     vid = video.prep_clip(src, out / "ad-reel.mp4")
     story = design.card(out / "story.jpg", 1080, 1920, b, "Art Means Business.", pr["hook"], " · ".join(pr["card"]),
-                        "Tap the link ↑  " + cta_line, 2)
+                        "Story link ↑  " + cta_line, 2)
     facts = f"{pr['hook']} {pr['body']} {' '.join(pr['card'])} {cta_line}"
     gen = llm.chat_json(f"""Brief: evening promo post for Artispreneur.
 Approved copy (use only these claims, you may reorder/tighten): {pr['hook']} {pr['body']}
@@ -221,14 +225,70 @@ Write JSON with keys: ig_caption (hook, 2 short paragraphs, CTA), tiktok_caption
     else:
         ig = ig or f"{pr['hook']}\n\n{pr['body']}\n\nArt Means Business.\n{cta_line} — link in bio."
         tt = tt or f"{pr['hook']} {first}. {cta_line}"
-    ig, tt = f"{ig.strip()}\n\n{tags(cfg, 'promo')}", f"{tt.strip()}\n\n{tags(cfg, 'promo')}"
+    ig, tt = f"{ig.strip()}\n\n{tags(cfg, 'promo')}", f"{tt.strip()}\n\n{tags(cfg, 'promo', network='tiktok')}"
     alt = f"Artispreneur: {pr['hook']}"
     cover = video.frame(vid, out / "cover.jpg", 4.0)
-    return {"kind": "promo", "format": "IG reel + IG story (link sticker) + TikTok video", "title": pr["hook"],
+    return {"kind": "promo", "format": "IG reel + IG story (Shop Grid link) + TikTok video", "title": pr["hook"],
             "promo": pr["id"], "library": f"ad-15s-{pr['render']}", "cover": str(cover), "llm_used": bool(gen), "outputs": [
                 {"network": "instagram", "type": "reel", "media": [str(vid)], "caption": ig, "alt": alt},
                 {"network": "instagram", "type": "story", "media": [str(story)], "caption": "", "alt": alt, "link": url},
                 {"network": "tiktok", "type": "video", "media": [str(vid)], "caption": tt, "alt": alt}]}
+
+
+# ---------- approved calendar pack ----------
+def calendar_entry(cfg: dict, d: date) -> dict | None:
+    """Today's approved calendar entry from data/calendar.json, or None.
+    Same-day only by construction: callers only ever ask for one specific date."""
+    path = ROOT / (cfg.get("calendar", {}).get("file") or "data/calendar.json")
+    if not path.exists():
+        return None
+    data = json.loads(path.read_text())
+    return data.get(d.isoformat())
+
+
+def build_calendar(cfg, d, out: Path, state) -> dict:
+    """Build the day's approved pack entry: hosted media (URLs) + exact approved captions.
+    No generation, no LLM: what Patrick approved is what posts. A pack story's
+    story_text is wired as the story post's text (Buffer posts stories as plain
+    images; there is no native question sticker, so the art itself carries the
+    reply/comments call to action)."""
+    entry = calendar_entry(cfg, d)
+    if entry is None:
+        raise ValueError(f"no calendar entry for {d.isoformat()}")
+    media = entry["media"]
+    kind = media["kind"]  # reel | carousel
+    title = entry.get("title") or d.isoformat()
+    alt = entry.get("alt") or f"Artispreneur Academy: {title}"
+    outputs = []
+    if kind == "reel":
+        outputs.append({"network": "instagram", "type": "reel",
+                        "media": [{"url": media["video_url"], "kind": "video"}],
+                        "caption": entry["ig_caption"], "alt": alt,
+                        "cover_url": media.get("cover_url")})
+        outputs.append({"network": "tiktok", "type": "video",
+                        "media": [{"url": media["video_url"], "kind": "video"}],
+                        "caption": entry["tt_caption"], "alt": alt,
+                        "cover_url": media.get("cover_url")})
+    elif kind == "carousel":
+        slides = [{"url": u, "kind": "image"} for u in media["image_urls"]]
+        outputs.append({"network": "instagram", "type": "carousel", "media": slides,
+                        "caption": entry["ig_caption"], "alt": alt})
+        # TikTok photo slideshow: the same image assets in order. (Buffer payload shape
+        # carries multiple image assets generically; live TikTok slideshow behaviour is
+        # flagged for verification on the first live run.)
+        outputs.append({"network": "tiktok", "type": "slideshow", "media": slides,
+                        "caption": entry["tt_caption"], "alt": alt})
+    else:
+        raise ValueError(f"unknown calendar media kind: {kind}")
+    if media.get("story_url"):
+        story_text = media.get("story_text", "")
+        outputs.append({"network": "instagram", "type": "story",
+                        "media": [{"url": media["story_url"], "kind": "image"}],
+                        "caption": story_text, "alt": alt,
+                        "story_text": story_text})
+    cover = media.get("cover_url") or (media.get("image_urls") or [None])[0]
+    return {"kind": "calendar", "format": f"IG {kind} + TikTok" + (" + IG story" if media.get("story_url") else ""),
+            "title": title, "cover": cover, "llm_used": False, "outputs": outputs}
 
 
 def build(cfg: dict, d: date, slot: str, out_root: Path, state: dict) -> dict:
@@ -240,6 +300,8 @@ def build(cfg: dict, d: date, slot: str, out_root: Path, state: dict) -> dict:
         piece = build_course(cfg, d, out, state) if day_index(cfg, d) % 2 == 1 else build_spotlight(cfg, d, out, state)
     elif slot == "promo":
         piece = build_promo(cfg, d, out, state)
+    elif slot == "calendar":
+        piece = build_calendar(cfg, d, out, state)
     else:
         raise ValueError(slot)
     piece.update({"date": d.isoformat(), "slot": slot})

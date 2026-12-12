@@ -1,6 +1,8 @@
 # Artispreneur social agent configuration. No secrets here: tokens live in GitHub Secrets.
 timezone: America/Chicago
-start_date: "2026-12-01"          # day 0 of the rotation
+start_date: "2026-12-12"          # day 0 of the rotation (30-day calendar loops from here)
+end_date: "2027-12-12"            # stop posting after this date unless extended
+calendar30: config/calendar-30.yaml
 
 buffer:
   api_url: https://api.buffer.com
@@ -9,6 +11,11 @@ buffer:
   channels:
     instagram: 674824789be8e4e2b7d65b0c   # @theartispreneur (business: post / reel / story)
     tiktok: 6adad209778b240e2f9732f7      # @theartispreneur
+  # The Buffer key lacks assets:write, so generated media is published to this repo's public
+  # 'media' branch and handed to Buffer by jsDelivr URL (media_host: github_branch).
+  media_mode: url
+  media_host: github_branch
+  media_branch: media
   mode: shareNow                         # just-in-time; never fills the free plan's 10-post queue
 
 links:
@@ -16,8 +23,10 @@ links:
   home_short: artispreneur.com
   shop: https://www.artispreneur.com/artist-shop
   shop_short: artispreneur.com/artist-shop
-  academy: https://www.artispreneur.com/academy
-  academy_short: artispreneur.com/academy
+  start: https://www.artispreneur.com/start
+  start_short: artispreneur.com/start
+  academy: https://www.artispreneur.com/start      # never link /academy, /ein, /epk or /workspace
+  academy_short: artispreneur.com/start
   story_link: https://www.artispreneur.com
 
 # Official positioning (Patrick, Dec 2026) and landing-page claims. Promo copy must stay inside this.
@@ -56,7 +65,14 @@ slots:
   - id: promo
     time: "17:30"
     label: Miscellaneous / Ad
-due_window_minutes: 150
+# Hard catch-up rules: a slot more than max_late_minutes past its time is skipped (never
+# back-filled), at most one slot is published per wake, each channel gets at most one
+# output per slot+type, and at most daily_channel_cap feed posts per channel per day.
+max_late_minutes: 120
+catchup_window_minutes: 120
+max_slots_per_wake: 1
+daily_channel_cap: 3
+blocked_link_paths: ["/ein", "/epk", "/workspace", "/academy"]
 
 hashtags:
   core: ["#IndependentArtist", "#MusicBusiness", "#Artispreneur"]
@@ -77,6 +93,12 @@ news:
              independent, indie, distribut, label, pro , bmi, ascap, sesac, mlc, soundexchange, licens,
              ai , artificial intelligence, payout, artist, catalog, sync, touring, ticket, merch, creator]
   avoid: [dies, died, death, lawsuit settlement amount, arrest, obituary, shooting]
+  # Off-brand guard: Artispreneur posts MUSIC-business news only. Generic AI/tech stories
+  # (the "Your AI news in N minutes" feed belongs to a different brand) are rejected.
+  off_brand: ["your ai news", "ai news in", "openai", "anthropic", "chatgpt", "claude", "gemini", " nsa ", "nvidia",
+              "cybersecurity", "cyber model", "llm", "large language model", "crypto", "bitcoin"]
+  music_terms: [music, song, artist, label, royalt, streaming, spotify, publish, record, album, concert, tour,
+                songwriter, musician, playlist, ticket, venue, catalog, copyright, licens]
 
 # Slot 2 alternates. Spotlights are nomination/format posts unless an artist below has
 # given WRITTEN consent (consent: true). Never add someone without it.
@@ -147,7 +169,7 @@ promos:
       - "Review deliverables, term and exit clauses"
     body: "Artist Readiness Checklist: Register catalog with PRO, The MLC and SoundExchange. Verify legal writer names, 100% splits and ISRCs. Publish an updated EPK and brand one-sheet. Review deliverables, term and exit clauses before signing."
     cta: home
-  - id: get-started
+  - id: free-ein-setup
     render: register-an-ein
     hook: "Get started with free E.I.N. setup."
     card:
@@ -155,7 +177,25 @@ promos:
       - "Build your press kit"
       - "Reach out to brands and venues"
     body: "Get started with free E.I.N. setup, build your press kit and reach out to brands and venues today! Artispreneur helps artists become entrepreneurs. We provide independent musicians with an AI team to manage their business all in one workspace."
-    cta: home
+    cta: start
+  - id: free-pro-setup
+    render: register-with-a-pro
+    hook: "A song that isn't registered can't get paid."
+    card:
+      - "Free PRO Setup"
+      - "Register with a PRO"
+      - "You confirm before anything is filed"
+    body: "A song that isn't registered can't get paid. Free PRO Setup walks you through registering with a PRO, step by step, and you confirm before anything is filed. Artispreneur helps artists become entrepreneurs."
+    cta: start
+  - id: free-epk-builder
+    render: branding-yourself-as-an-artist
+    hook: "Build your press kit. Free."
+    card:
+      - "Free EPK builder"
+      - "Answer a few questions"
+      - "Reach out to brands and venues"
+    body: "Build your press kit for free: answer a few questions and Artispreneur turns it into a press kit you can send. Then reach out to brands and venues today. Artispreneur helps artists become entrepreneurs."
+    cta: start
 
 # Words the LLM must never use. "specialist label desks" is allowed (landing-page phrasing);
 # a bare "desk" or "desks" is still banned. Allowed phrases are stripped before the check.

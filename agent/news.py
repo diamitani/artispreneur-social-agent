@@ -40,11 +40,21 @@ def fetch(cfg: dict) -> list[dict]:
     return items
 
 
+def on_brand(text: str, off_brand: list[str], music: list[str]) -> bool:
+    """Music-business stories only: reject generic AI/tech news and anything with no music term."""
+    t = f" {text.lower()} "
+    if any(o in t for o in off_brand):
+        return False
+    return not music or any(m in t for m in music)
+
+
 def pick(cfg: dict, used_urls: set[str], now: float | None = None) -> dict | None:
     now = now or time.time()
     max_age = cfg["news"]["max_age_hours"] * 3600
     kws = [k.lower() for k in cfg["news"]["keywords"]]
     avoid = [a.lower() for a in cfg["news"]["avoid"]]
+    off_brand = [a.lower() for a in cfg["news"].get("off_brand", [])]
+    music = [m.lower() for m in cfg["news"].get("music_terms", [])]
     best, best_score = None, 0.0
     for it in fetch(cfg):
         if not it["title"] or not it["url"] or it["url"] in used_urls:
@@ -54,6 +64,8 @@ def pick(cfg: dict, used_urls: set[str], now: float | None = None) -> dict | Non
             continue
         text = f" {it['title']} {it['summary']} ".lower()
         if any(a in text for a in avoid):
+            continue
+        if not on_brand(text, off_brand, music):
             continue
         hits = sum(1 for k in kws if k in text)
         title_hits = sum(1 for k in kws if k in f" {it['title'].lower()} ")

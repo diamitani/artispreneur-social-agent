@@ -7,7 +7,8 @@ import subprocess
 from datetime import date
 from pathlib import Path
 
-from . import design, llm, news, video
+from . import design, llm, news, spotlight, video
+import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -78,7 +79,42 @@ def library_clip(kind: str, slug: str) -> Path:
 
 # ---------- rotation ----------
 def day_index(cfg: dict, d: date) -> int:
-    return (d - date.fromisoformat(cfg["start_date"])).days
+    return (d - date.fromisoformat(str(cfg["start_date"]))).days
+
+
+def calendar30(cfg: dict) -> dict | None:
+    p = ROOT / (cfg.get("calendar30") or "config/calendar-30.yaml")
+    return yaml.safe_load(p.read_text()) if p.exists() else None
+
+
+def plan_for(cfg: dict, d: date) -> dict | None:
+    """Today's entry of the 30-day calendar, looped by day-of-year from its start_date.
+    Adds 'cycle' and the resolved course for course days."""
+    cal = calendar30(cfg)
+    if not cal:
+        return None
+    off = (d - date.fromisoformat(str(cal["start_date"]))).days
+    if off < 0 or (cal.get("end_date") and d > date.fromisoformat(str(cal["end_date"]))):
+        return None
+    cycle, i = divmod(off, int(cal.get("cycle_days", 30)))
+    day = dict(cal["days"][i])
+    day["cycle"] = cycle
+    f = dict(day["feature"])
+    if f.get("kind") == "course":
+        idx = f["course_index"] + cycle * int(cal.get("course_shift_per_cycle", 15))
+        f["course"] = cfg["courses"][idx % len(cfg["courses"])]["slug"]
+    day["feature"] = f
+    return day
+
+
+BLOCKED_DEFAULT = ("/ein", "/epk", "/workspace", "/academy")
+
+
+def assert_links_ok(cfg: dict, text: str) -> None:
+    """Captions may only link artispreneur.com, /start or /artist-shop."""
+    for path in cfg.get("blocked_link_paths") or BLOCKED_DEFAULT:
+        if re.search(rf"artispreneur\.com{re.escape(path)}(?![\w-])", text or ""):
+            raise ValueError(f"blocked link artispreneur.com{path} in caption")
 
 
 def used(state: dict, key: str) -> set[str]:
@@ -144,11 +180,13 @@ Write JSON with keys:
             "llm_used": bool(gen), "outputs": outputs}
 
 
-def build_course(cfg, d, out: Path, state, slot="feature") -> dict:
+def build_course(cfg, d, out: Path, state, slot="feature", slug: str | None = None) -> dict:
     b, links = cfg["brand"], cfg["links"]
     courses = cfg["courses"]
     recent = [p.get("library") for p in state.get("posts", [])[-30:]]
     start = (day_index(cfg, d) // 2) % len(courses)
+    if slug:
+        start = next((i for i, c in enumerate(courses) if c["slug"] == slug), start)
     course = next((courses[(start + i) % len(courses)] for i in range(len(courses))
                    if f"reel-40s-{courses[(start + i) % len(courses)]['slug']}" not in recent), courses[start])
     src = library_clip("reel-40s", course["slug"])
@@ -175,7 +213,69 @@ Write JSON with keys: ig_caption (hook line + 2 short practical lines about why 
                 {"network": "tiktok", "type": "video", "media": [str(vid)], "caption": tt, "alt": alt}]}
 
 
-def build_spotlight(cfg, d, out: Path, state) -> dict:
+def _sent(t: str) -> str:
+    t = t.strip()
+    return t if t[-1:] in ".!?" else t + "."
+
+
+def build_spotlight(cfg, d, out: Path, state, directory=None, research_log=print) -> dict:
+    """Real Artist Spotlight: next unused verified directory artist (no repeat within 365
+    days), facts re-verified from public pages at post time (>= 2 facts / 2 sources), a
+    branded 3-slide carousel + story + TikTok video, caption @-tags the artist and credits
+    the public sources. Falls back to an Academy reel when nobody verifies."""
+    b = cfg["brand"]
+    since = d.toordinal() - 365
+    used_handles = {p["spotlight"] for p in state.get("posts", []) if p.get("spotlight") and not p.get("dry_run")
+                    and date.fromisoformat(p["date"]).toordinal() >= since}
+    res = spotlight.pick(set(used_handles), log=research_log, directory=directory)
+    if not res:
+        print("[spotlight] no artist verified; falling back to an Academy reel")
+        return build_course(cfg, d, out, state)
+    _, _, cta_line = cta(cfg, "home")
+    name, handle = res["name"], res["handle"]
+    facts = res["facts"]
+    # every verified fact, fetched pages first, one line each (max 4), deduped
+    ordered = sorted(facts, key=lambda f: f["source"] == "Instagram bio")
+    lines, seen = [], set()
+    for f in ordered:
+        t = f["text"].strip().rstrip(".!")
+        if not t or t.lower() in seen:
+            continue
+        seen.add(t.lower())
+        label = {"city": "Based in {}", "genre": "Genre: {}", "latest": "Latest release: {}",
+                 "press": "Featured: {}"}.get(f["kind"], "{}")
+        lines.append(label.format(t) + f" ({f['source']}).")
+        if len(lines) == 4:
+            break
+    srcs = list(dict.fromkeys(f["source"] for f in facts))
+    src_line = "Sources: " + ", ".join(srcs)
+    body = " ".join(_sent(l.rsplit(" (", 1)[0]) for l in lines[:3])
+    feed = [design.card(out / "feed-1.jpg", 1080, 1350, b, "Artist Spotlight", name, f"@{handle}", "Art Means Business.", 2, "1/3"),
+            design.card(out / "feed-2.jpg", 1080, 1350, b, "Why we're listening", name, body, src_line, 0, "2/3"),
+            design.end_card(out / "feed-3.jpg", 1080, 1350, b, cta_line, f"Follow @{handle}. Independent artists, this is your workspace.")]
+    tall = [design.card(out / "v-1.jpg", 1080, 1920, b, "Artist Spotlight", name, f"@{handle}", ""),
+            design.card(out / "v-2.jpg", 1080, 1920, b, "Why we're listening", name, body, src_line),
+            design.end_card(out / "v-3.jpg", 1080, 1920, b, cta_line, f"Follow @{handle}")]
+    story = design.card(out / "story.jpg", 1080, 1920, b, "Artist Spotlight", name, f"Go follow @{handle}", "Art Means Business.", 2)
+    vid = video.slideshow(tall, out / "spotlight.mp4", [4.0, 7.0, 3.5])
+    tags_all = spotlight.hashtags(res, cfg["hashtags"]["core"], min(6, cfg["hashtags"]["max"]))
+    tags_tt = " ".join(tags_all.split()[:5])
+    fact_block = "\n".join(f"• {l}" for l in lines)
+    credit = "Facts from public sources: " + "; ".join(f"{k} {v}" for k, v in list(res["sources"].items())[:4])
+    ig = (f"Artist Spotlight: {name} @{handle} 🎤\n\n{fact_block}\n\nGo give @{handle} a follow and a listen.\n\n"
+          f"{credit}\n\nArtispreneur helps artists become entrepreneurs. {cta_line} — link in bio.\n\n{tags_all}")
+    tt_handle = res.get("tiktok") or handle
+    tt = f"Artist Spotlight: {name} @{tt_handle}. {_sent(lines[0].rsplit(' (', 1)[0]) if lines else ''} Sources: {', '.join(srcs)}. {cta_line}\n\n{tags_tt}"
+    alt = f"Artispreneur Artist Spotlight card for {name} (@{handle})"
+    return {"kind": "spotlight", "format": "IG carousel + IG story + TikTok video", "title": f"Artist Spotlight: {name}",
+            "spotlight": handle, "facts": facts, "cover": str(feed[0]), "llm_used": False, "outputs": [
+                {"network": "instagram", "type": "post", "media": [str(p) for p in feed], "caption": ig, "alt": alt},
+                {"network": "instagram", "type": "story", "media": [str(story)], "caption": "", "alt": alt,
+                 "link": cfg["links"]["home"]},
+                {"network": "tiktok", "type": "video", "media": [str(vid)], "caption": tt, "alt": alt}]}
+
+
+def build_spotlight_nomination(cfg, d, out: Path, state) -> dict:
     b, links = cfg["brand"], cfg["links"]
     approved = [a for a in cfg["spotlights"]["approved"] if a.get("consent") is True]
     done = used(state, "spotlight")
@@ -201,10 +301,10 @@ def build_spotlight(cfg, d, out: Path, state) -> dict:
                 {"network": "tiktok", "type": "video", "media": [str(vid)], "caption": f"{tt}\n\n{tags(cfg, 'feature', network='tiktok')}", "alt": alt}]}
 
 
-def build_promo(cfg, d, out: Path, state) -> dict:
+def build_promo(cfg, d, out: Path, state, promo_id: str | None = None) -> dict:
     b, links = cfg["brand"], cfg["links"]
     promos = cfg["promos"]
-    pr = promos[day_index(cfg, d) % len(promos)]
+    pr = next((p for p in promos if p["id"] == promo_id), None) or promos[day_index(cfg, d) % len(promos)]
     url, url_short, cta_line = cta(cfg, pr.get("cta") or "home")
     src = library_clip("ad-15s", pr["render"])
     vid = video.prep_clip(src, out / "ad-reel.mp4")
@@ -294,17 +394,28 @@ def build_calendar(cfg, d, out: Path, state) -> dict:
 def build(cfg: dict, d: date, slot: str, out_root: Path, state: dict) -> dict:
     out = out_root / d.isoformat() / slot
     out.mkdir(parents=True, exist_ok=True)
+    plan = plan_for(cfg, d) or {}
     if slot == "news":
         piece = build_news(cfg, d, out, state)
     elif slot == "feature":
-        piece = build_course(cfg, d, out, state) if day_index(cfg, d) % 2 == 1 else build_spotlight(cfg, d, out, state)
+        kind = (plan.get("feature") or {}).get("kind") or ("course" if day_index(cfg, d) % 2 == 1 else "spotlight")
+        if os.environ.get("FORCE_FEATURE") in ("spotlight", "course"):
+            kind = os.environ["FORCE_FEATURE"]
+        if kind == "course":
+            piece = build_course(cfg, d, out, state, slug=(plan.get("feature") or {}).get("course"))
+        else:
+            piece = build_spotlight(cfg, d, out, state)
     elif slot == "promo":
-        piece = build_promo(cfg, d, out, state)
+        piece = build_promo(cfg, d, out, state, promo_id=(plan.get("promo") or {}).get("id"))
     elif slot == "calendar":
         piece = build_calendar(cfg, d, out, state)
     else:
         raise ValueError(slot)
-    piece.update({"date": d.isoformat(), "slot": slot})
+    piece.update({"date": d.isoformat(), "slot": slot, "calendar_day": (plan or {}).get("day")})
+    for o in piece["outputs"]:
+        assert_links_ok(cfg, o.get("caption", ""))
+        if o.get("link"):
+            assert_links_ok(cfg, o["link"])
     (out / "piece.json").write_text(json.dumps(piece, indent=2, ensure_ascii=False))
     for o in piece["outputs"]:
         if o["caption"]:

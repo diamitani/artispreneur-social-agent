@@ -1,0 +1,4120 @@
+{
+ "generated": "2026-12-12",
+ "source": "Artispreneur Instagram artist directory (public profile fields only)",
+ "rule": "independent musicians only; public fields only; each passed >=2 public facts from >=2 sources on 2026-12-12 and is re-verified at post time",
+ "count": 251,
+ "artists": [
+  {
+   "handle": "_s.m.o.p._",
+   "name": "SMOP",
+   "instagram": "https://www.instagram.com/_s.m.o.p._/",
+   "external_url": "https://linktr.ee/smop.fl",
+   "type": "band",
+   "genre": "Indie",
+   "city": "",
+   "descriptor": "Emma, Indie, Lyla",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/1bd0EuYfG8sbYNQcf4cF3X?si=VfVss-BwTNiM22qy1NvnSA",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "cleanseurmom",
+   "name": "CLEANSE",
+   "instagram": "https://www.instagram.com/cleanseurmom/",
+   "external_url": "https://linktr.ee/cleanseurmom",
+   "type": "band",
+   "genre": "Punk",
+   "city": "",
+   "descriptor": "BROKEST PUNK BAND IN MTL",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/6aZ52ABd0b6KKjEqBD8kj6",
+   "verified_sources": [
+    "Instagram bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "babyjackz_",
+   "name": "it’s jackz!",
+   "instagram": "https://www.instagram.com/babyjackz_/",
+   "external_url": "https://linktr.ee/babyjackz",
+   "type": "music artist",
+   "genre": "DJ",
+   "city": "London",
+   "descriptor": "Afro electronic sounds",
+   "tiktok": "bvbyjackz",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "TikTok bio",
+    "linktr.ee"
+   ]
+  },
+  {
+   "handle": "barfightgrande",
+   "name": "Barfight Grande",
+   "instagram": "https://www.instagram.com/barfightgrande/",
+   "external_url": "https://linktr.ee/barfightgrande",
+   "type": "band",
+   "genre": "Punk",
+   "city": "",
+   "descriptor": "Punk Band From the Antelope Valley",
+   "tiktok": "barfight.grande",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "xomandyvalentine",
+   "name": "Mandy Valentine",
+   "instagram": "https://www.instagram.com/xomandyvalentine/",
+   "external_url": "https://lnk.bio/xomandyvalentine",
+   "type": "singer",
+   "genre": "Country",
+   "city": "",
+   "descriptor": "a little bit country a little bit rock n roll",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/4POxrpHUn5Zel0jbBIV2yT?si=bSZQDb6-RaCjinJq2cnPLA",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "chichithedjofficial",
+   "name": "CHICHI THE DJ OFFICIAL",
+   "instagram": "https://www.instagram.com/chichithedjofficial/",
+   "external_url": "https://lnk.bio/Chichithedj",
+   "type": "DJ / producer",
+   "genre": "Production",
+   "city": "",
+   "descriptor": "INTERNATIONAL DJ",
+   "tiktok": "chichithedj",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "hrafnablot",
+   "name": "Hrafnablót",
+   "instagram": "https://www.instagram.com/hrafnablot/",
+   "external_url": "https://hrafnablot.is/",
+   "type": "band",
+   "genre": "Metal",
+   "city": "",
+   "descriptor": "SORCEROUS ICELANDIC FOLK METAL",
+   "tiktok": "hrafnablot",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "sinister_ghost",
+   "name": "Sinister Ghost official",
+   "instagram": "https://www.instagram.com/sinister_ghost/",
+   "external_url": "https://linktr.ee/SinisterGhost",
+   "type": "band",
+   "genre": "Metal",
+   "city": "Italy.",
+   "descriptor": "Symphonic Black",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/7cQMPxa0HeqIQjUkgbQaNK",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "theafrobeatsguy",
+   "name": "The Afrobeats Guy",
+   "instagram": "https://www.instagram.com/theafrobeatsguy/",
+   "external_url": "https://linktr.ee/theafrobeatsguy",
+   "type": "producer",
+   "genre": "Production",
+   "city": "",
+   "descriptor": "Afrobeats Evangelist",
+   "tiktok": "theafrobeatsguy",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "pianist_bader",
+   "name": "Bader Almansour",
+   "instagram": "https://www.instagram.com/pianist_bader/",
+   "external_url": "https://linktr.ee/Bader.Music",
+   "type": "music artist",
+   "genre": "",
+   "city": "",
+   "descriptor": "Pianist & Composer",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/0njOzLsq1w4GN6AZfbnHXJ?si=zcr60gXbRyq6s77MX5Vdsw&amp;utm_source=copy-link",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "rutabaga.band",
+   "name": "Rutabaga",
+   "instagram": "https://www.instagram.com/rutabaga.band/",
+   "external_url": "https://linktr.ee/rutabagamusic",
+   "type": "band",
+   "genre": "Rock",
+   "city": "",
+   "descriptor": "Organically-grown indie rock in Des Moines, IA",
+   "tiktok": "rutabaga.band",
+   "spotify": "https://open.spotify.com/artist/1bLfItTR1twtyzLg3J3E1N",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "TikTok bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "hagnasmusic",
+   "name": "HAGNÄS - Nordic Indie folk in 🇫🇮🇸🇪🇬🇧singer-songwriter producer",
+   "instagram": "https://www.instagram.com/hagnasmusic/",
+   "external_url": "http://hagnasmusic.com",
+   "type": "producer",
+   "genre": "Folk",
+   "city": "Berlin",
+   "descriptor": "Trilingual Nordic indie folk",
+   "tiktok": "hagnasmusic",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "TikTok bio",
+    "hagnasmusic.com"
+   ]
+  },
+  {
+   "handle": "blinblin",
+   "name": "BlinBlin✨",
+   "instagram": "https://www.instagram.com/blinblin/",
+   "external_url": "https://linktr.ee/blinblinsessions",
+   "type": "DJ / producer",
+   "genre": "Production",
+   "city": "Spain",
+   "descriptor": "DJset by",
+   "tiktok": "blinblinsessions",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "SoundCloud",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "christinathesaintt",
+   "name": "chris",
+   "instagram": "https://www.instagram.com/christinathesaintt/",
+   "external_url": "https://bio.site/christinathesaintt",
+   "type": "music artist",
+   "genre": "",
+   "city": "",
+   "descriptor": "",
+   "tiktok": "christinathesaint",
+   "spotify": "",
+   "verified_sources": [
+    "SoundCloud",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "jdydj__",
+   "name": "JDY.",
+   "instagram": "https://www.instagram.com/jdydj__/",
+   "external_url": "https://linktr.ee/DJJDY",
+   "type": "music artist",
+   "genre": "DJ",
+   "city": "",
+   "descriptor": "CREATIVE",
+   "tiktok": "jdydj__",
+   "spotify": "",
+   "verified_sources": [
+    "TikTok bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "splitshft",
+   "name": "SPLITSHFT",
+   "instagram": "https://www.instagram.com/splitshft/",
+   "external_url": "https://linktr.ee/splitshft",
+   "type": "music artist",
+   "genre": "",
+   "city": "OLYMPIA",
+   "descriptor": "OLYMPIA, WA",
+   "tiktok": "splitshft",
+   "spotify": "https://open.spotify.com/artist/0BJyt7LD53L7CrYgsuMUDD?si=os7NdHXVTDGHlXIRrNTfJg",
+   "verified_sources": [
+    "Instagram bio",
+    "linktr.ee"
+   ]
+  },
+  {
+   "handle": "hendricksnojimi",
+   "name": "HENDRICKS",
+   "instagram": "https://www.instagram.com/hendricksnojimi/",
+   "external_url": "https://linktr.ee/hendricksnojimi",
+   "type": "singer / songwriter",
+   "genre": "R&B",
+   "city": "Atlanta",
+   "descriptor": "Vocalist",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/0MHQbalhz8dVqkcGlPPj73",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "blackenedroseofficial",
+   "name": "𝑩𝒍𝒂𝒄𝒌𝒆𝒏𝒆𝒅 𝑹𝒐𝒔𝒆 🖤🥀",
+   "instagram": "https://www.instagram.com/blackenedroseofficial/",
+   "external_url": "http://linktr.ee/blackenedroseofficial",
+   "type": "music artist",
+   "genre": "",
+   "city": "SYD",
+   "descriptor": "𝐆𝐎𝐓𝐇𝐈𝐂 𝐌𝐄𝐓𝐀𝐋",
+   "tiktok": "blackenedroseofficial",
+   "spotify": "https://open.spotify.com/artist/0LGlGxDSHcyyLK0xOWfSVL",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "isulam_guitarist",
+   "name": "Isulam The Guitarist",
+   "instagram": "https://www.instagram.com/isulam_guitarist/",
+   "external_url": "http://linktr.ee/isulam_guitarist",
+   "type": "producer",
+   "genre": "Production",
+   "city": "",
+   "descriptor": "Guitarist",
+   "tiktok": "isulam_the_guitarist",
+   "spotify": "",
+   "verified_sources": [
+    "Apple Music",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "deerfellow",
+   "name": "Deer Fellow",
+   "instagram": "https://www.instagram.com/deerfellow/",
+   "external_url": "https://www.deerfellow.com/links",
+   "type": "indie artist",
+   "genre": "Folk",
+   "city": "",
+   "descriptor": "Indie pop",
+   "tiktok": "deerfellow",
+   "spotify": "https://open.spotify.com/artist/1yVdEUx3N9W9JuxSICTLeS",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "TikTok bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "inst_arh",
+   "name": "ARH",
+   "instagram": "https://www.instagram.com/inst_arh/",
+   "external_url": "https://linktr.ee/ARHband",
+   "type": "band",
+   "genre": "Rock",
+   "city": "",
+   "descriptor": "Brutal Math Rock",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/4BbGLJAajXOkbjg81tAv7m?si=ZeZnjOukRXOzlMSjqmIj8g&amp;utm_source=sms",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "axetasyband",
+   "name": "AXETASY",
+   "instagram": "https://www.instagram.com/axetasyband/",
+   "external_url": "https://linktr.ee/axetasy",
+   "type": "band",
+   "genre": "Metal",
+   "city": "",
+   "descriptor": "Heavy",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/3f7NBeWHNAPBksddcaikxq",
+   "verified_sources": [
+    "Apple Music",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "silkepeopleschamp",
+   "name": "Silk E Peoples Champ",
+   "instagram": "https://www.instagram.com/silkepeopleschamp/",
+   "external_url": "https://linktr.ee/SilkEPeoplesChamp",
+   "type": "music artist",
+   "genre": "",
+   "city": "",
+   "descriptor": "Emcee Singer Songwriter Arranger Actress Entertainer",
+   "tiktok": "silkepeopleschamp",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "linktr.ee"
+   ]
+  },
+  {
+   "handle": "wrack90",
+   "name": "WRACK (ラック)",
+   "instagram": "https://www.instagram.com/wrack90/",
+   "external_url": "https://linktr.ee/wrack90",
+   "type": "music artist",
+   "genre": "Production",
+   "city": "",
+   "descriptor": "New EP Driving Force",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/531jePfiRr6KkBieOpGOiJ",
+   "verified_sources": [
+    "Apple Music",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "___vlnrble___",
+   "name": "Dylan",
+   "instagram": "https://www.instagram.com/___vlnrble___/",
+   "external_url": "http://linktr.ee/vlnrble",
+   "type": "rapper",
+   "genre": "Hip-Hop",
+   "city": "",
+   "descriptor": "VLNRBLE - Multi-Genre DJ - NYC",
+   "tiktok": "",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "SoundCloud"
+   ]
+  },
+  {
+   "handle": "ignacio_lusardi_monteverde",
+   "name": "Ignacio Lusardi Monteverde",
+   "instagram": "https://www.instagram.com/ignacio_lusardi_monteverde/",
+   "external_url": "http://www.ignaciolusardimonteverde.co.uk/soundproduction",
+   "type": "music artist",
+   "genre": "Production",
+   "city": "",
+   "descriptor": "Producer, Guitar Player & Educator",
+   "tiktok": "",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "ignaciolusardimonteverde.co.uk"
+   ]
+  },
+  {
+   "handle": "crashnebulapa",
+   "name": "Crash Nebula 💀",
+   "instagram": "https://www.instagram.com/crashnebulapa/",
+   "external_url": "https://ffm.bio/crashnebula",
+   "type": "band",
+   "genre": "Punk",
+   "city": "",
+   "descriptor": "Pittsburgh’s most handsome pop punk band",
+   "tiktok": "crashnebula412",
+   "spotify": "https://open.spotify.com/artist/1JXa6lVkOB7964MsJxP4cF",
+   "verified_sources": [
+    "Instagram bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "sonjastefanko",
+   "name": "Sonja",
+   "instagram": "https://www.instagram.com/sonjastefanko/",
+   "external_url": "https://linktr.ee/nosleepclub.prg",
+   "type": "music artist",
+   "genre": "DJ",
+   "city": "",
+   "descriptor": "",
+   "tiktok": "nosleepclub.prg",
+   "spotify": "",
+   "verified_sources": [
+    "SoundCloud",
+    "TikTok bio",
+    "linktr.ee"
+   ]
+  },
+  {
+   "handle": "tamila_viola",
+   "name": "Tamila | Chicago’s number 1 Wedding Violinist & DJ",
+   "instagram": "https://www.instagram.com/tamila_viola/",
+   "external_url": "https://linktr.ee/TamilaViola",
+   "type": "music artist",
+   "genre": "House",
+   "city": "Chicago",
+   "descriptor": "Wedding & Event Violinist Chicago",
+   "tiktok": "tamila_viola",
+   "spotify": "https://open.spotify.com/artist/6V2FlwH6vAcF34xVkeAaC3?si=7rd0AqooQN2FDXQYpRwvlQ",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "tyriksings",
+   "name": "Tyrik Ballard",
+   "instagram": "https://www.instagram.com/tyriksings/",
+   "external_url": "https://music.apple.com/us/artist/tyrik-ballard/1086374716",
+   "type": "singer / songwriter",
+   "genre": "",
+   "city": "",
+   "descriptor": "Artist Singer",
+   "tiktok": "",
+   "spotify": "",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "claytonchapinmusic",
+   "name": "Clayton Chapin",
+   "instagram": "https://www.instagram.com/claytonchapinmusic/",
+   "external_url": "http://linktr.ee/claytonchapin",
+   "type": "music artist",
+   "genre": "Country",
+   "city": "",
+   "descriptor": "Golf",
+   "tiktok": "claytonchapinmusic",
+   "spotify": "https://open.spotify.com/artist/3zK9cbhSb03GOMVnPLj6Ak",
+   "verified_sources": [
+    "Apple Music",
+    "TikTok bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "violetwaves_band",
+   "name": "Violet Waves",
+   "instagram": "https://www.instagram.com/violetwaves_band/",
+   "external_url": "https://linktr.ee/Violetwaves",
+   "type": "band",
+   "genre": "Rock",
+   "city": "",
+   "descriptor": "Chicago Alt rock",
+   "tiktok": "violetwavesband",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "linktr.ee"
+   ]
+  },
+  {
+   "handle": "sweetlimb",
+   "name": "Chris Robinson",
+   "instagram": "https://www.instagram.com/sweetlimb/",
+   "external_url": "https://sweetlimb.com/",
+   "type": "music artist",
+   "genre": "Hip-Hop",
+   "city": "Austin",
+   "descriptor": "Austin, TX",
+   "tiktok": "",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "sweetlimb.com"
+   ]
+  },
+  {
+   "handle": "timostdiek",
+   "name": "Tim Ostdiek",
+   "instagram": "https://www.instagram.com/timostdiek/",
+   "external_url": "https://linktr.ee/timostdiek",
+   "type": "singer / songwriter",
+   "genre": "Folk",
+   "city": "",
+   "descriptor": "Folk singer",
+   "tiktok": "timostdiek",
+   "spotify": "https://open.spotify.com/artist/3dfF3TRFarVd0edIfhgl6m",
+   "verified_sources": [
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "thefirsteloi",
+   "name": "The First Eloi",
+   "instagram": "https://www.instagram.com/thefirsteloi/",
+   "external_url": "https://thefirsteloi-music.carrd.co/",
+   "type": "band",
+   "genre": "",
+   "city": "",
+   "descriptor": "Shoegaze band from Hamburg",
+   "tiktok": "",
+   "spotify": "",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "dysgnostic",
+   "name": "Dysgnostic",
+   "instagram": "https://www.instagram.com/dysgnostic/",
+   "external_url": "https://dysgnostic.bandcamp.com/",
+   "type": "music artist",
+   "genre": "Metal",
+   "city": "",
+   "descriptor": "Hypnotic, dissonant death metal from Denmark",
+   "tiktok": "",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "theprogressivesubway.com"
+   ]
+  },
+  {
+   "handle": "ctsbandhtx",
+   "name": "CTS Band",
+   "instagram": "https://www.instagram.com/ctsbandhtx/",
+   "external_url": "https://www.cristina-amaro.com/selena-tribute-show",
+   "type": "band",
+   "genre": "Latin",
+   "city": "HTX",
+   "descriptor": "Latin Hits & Variety HTX",
+   "tiktok": "cristinamaromusic",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "syndr.official",
+   "name": "Syndr",
+   "instagram": "https://www.instagram.com/syndr.official/",
+   "external_url": "https://linktr.ee/officialsyndr",
+   "type": "band",
+   "genre": "Metal",
+   "city": "",
+   "descriptor": "Sweden, Gothenburg",
+   "tiktok": "syndr.official",
+   "spotify": "https://open.spotify.com/artist/6A2MDVHqA6dkRpThbv1H0U?si=W_rsHVo3R4a47Bi9RKhBEA",
+   "verified_sources": [
+    "TikTok bio",
+    "linktr.ee"
+   ]
+  },
+  {
+   "handle": "triqmusic",
+   "name": "pat g / triq",
+   "instagram": "https://www.instagram.com/triqmusic/",
+   "external_url": "http://linktr.ee/triqmusic",
+   "type": "music artist",
+   "genre": "R&B",
+   "city": "",
+   "descriptor": "Filipino DJ in sydney",
+   "tiktok": "triqmusic",
+   "spotify": "https://open.spotify.com/artist/2gPzWMUd00RdksXLrUh6V1",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "the_tighters",
+   "name": "The Tighters",
+   "instagram": "https://www.instagram.com/the_tighters/",
+   "external_url": "https://linktr.ee/thetighters",
+   "type": "band",
+   "genre": "Reggae",
+   "city": "",
+   "descriptor": "Roots Reggae band",
+   "tiktok": "",
+   "spotify": "",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "SoundCloud"
+   ]
+  },
+  {
+   "handle": "moonbeemmusic",
+   "name": "MoonBeem",
+   "instagram": "https://www.instagram.com/moonbeemmusic/",
+   "external_url": "https://www.moonbeem.info/dates",
+   "type": "band",
+   "genre": "Rock",
+   "city": "",
+   "descriptor": "Indie Rock",
+   "tiktok": "moonbeemmusic",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "multiultra_",
+   "name": "MULTI ULTRA ✖️➕",
+   "instagram": "https://www.instagram.com/multiultra_/",
+   "external_url": "https://linktr.ee/multiultra",
+   "type": "band",
+   "genre": "Rock",
+   "city": "",
+   "descriptor": "Live Loud. Indie Alt Rock",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/0YwSLhcfyYBb7RDu4VfZpc",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "gergelykovacspianist",
+   "name": "Kovács Gergely",
+   "instagram": "https://www.instagram.com/gergelykovacspianist/",
+   "external_url": "http://linktr.ee/gergelykovacs.piano",
+   "type": "music artist",
+   "genre": "",
+   "city": "",
+   "descriptor": "Hungarian pianist Budapest",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/2D28U8TEKzpPpkoKUwZVvP",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "dollapartments",
+   "name": "Doll Apartments",
+   "instagram": "https://www.instagram.com/dollapartments/",
+   "external_url": "http://linktr.ee/dollapartments",
+   "type": "band",
+   "genre": "Rock",
+   "city": "",
+   "descriptor": "DMV INDIE ROCK!!",
+   "tiktok": "dollapartments",
+   "spotify": "https://open.spotify.com/artist/6XOMz3oe1hK0SmrUpA3VZb",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "noga_bedo",
+   "name": "Noga B / DJ & Beatmaker",
+   "instagram": "https://www.instagram.com/noga_bedo/",
+   "external_url": "https://linktr.ee/noga_bedo",
+   "type": "producer",
+   "genre": "Production",
+   "city": "",
+   "descriptor": "DJ & Beatmaker",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/3u67NZnyMcjZB8X4r7Ubzr",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "SoundCloud"
+   ]
+  },
+  {
+   "handle": "lunchboxx___",
+   "name": "It’s LBXX",
+   "instagram": "https://www.instagram.com/lunchboxx___/",
+   "external_url": "https://linktr.ee/LBXX",
+   "type": "DJ / producer",
+   "genre": "Hip-Hop",
+   "city": "",
+   "descriptor": "Rapper DJ Consultant Activist",
+   "tiktok": "lunchboxx___",
+   "spotify": "https://open.spotify.com/artist/5Fse5oh0ghg3p3rjhVazr2?si=kAOrFqPcS1-ehqoXi9HarQ",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "maja.milinkovic.fado",
+   "name": "Maja Milinković Fadolinka",
+   "instagram": "https://www.instagram.com/maja.milinkovic.fado/",
+   "external_url": "https://youtu.be/uyGAKUm9kUA?si=1ekAWag3XSYHeqSg",
+   "type": "singer / songwriter",
+   "genre": "",
+   "city": "",
+   "descriptor": "Fado and sevdah singer&songwriter",
+   "tiktok": "",
+   "spotify": "",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "ninj3ff3c7",
+   "name": "NINJ3FF3C7",
+   "instagram": "https://www.instagram.com/ninj3ff3c7/",
+   "external_url": "https://ninj3ff3c7.carrd.co/",
+   "type": "DJ / producer",
+   "genre": "EDM",
+   "city": "",
+   "descriptor": "Atlanta, GA",
+   "tiktok": "ninj3ff3c7",
+   "spotify": "https://open.spotify.com/artist/4LvGSpgtqbGZy8KFjtcDf0",
+   "verified_sources": [
+    "SoundCloud",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "prinsi_prod",
+   "name": "Prinsi | Music Artist",
+   "instagram": "https://www.instagram.com/prinsi_prod/",
+   "external_url": "https://linktr.ee/PRINSIPROD?utm_source=linktree_profile_share&ltsid=28ffc521-3f13-48ad-9dbf-6bd8d85a493a",
+   "type": "DJ / producer",
+   "genre": "EDM",
+   "city": "",
+   "descriptor": "Open Format DJ",
+   "tiktok": "prinsiprod",
+   "spotify": "https://open.spotify.com/artist/39EZgvd42thVdGpOU4o6Pi",
+   "verified_sources": [
+    "Instagram bio",
+    "SoundCloud",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "pathogenicmetal",
+   "name": "Pathogenic",
+   "instagram": "https://www.instagram.com/pathogenicmetal/",
+   "external_url": "https://linktr.ee/pathogenicmetal",
+   "type": "band",
+   "genre": "Metal",
+   "city": "",
+   "descriptor": "Boston Metal",
+   "tiktok": "pathogenicmetal",
+   "spotify": "https://open.spotify.com/artist/4VxcDWS0jI6ATP6mMKvuYz",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "TikTok bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "balisnak",
+   "name": "bali snak",
+   "instagram": "https://www.instagram.com/balisnak/",
+   "external_url": "https://linktr.ee/balisnakmusik",
+   "type": "band",
+   "genre": "Punk",
+   "city": "",
+   "descriptor": "Math punk band from Copenhagen, Denmark",
+   "tiktok": "balisnak",
+   "spotify": "https://open.spotify.com/artist/7qt5fjTIOLFS0ImHRmCHiV?si=UNhqUExnQRir7yNxC2ED5A",
+   "verified_sources": [
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "nazarandqobzar",
+   "name": "Nazar&Qobzar",
+   "instagram": "https://www.instagram.com/nazarandqobzar/",
+   "external_url": "https://linktr.ee/nazarandqobzar",
+   "type": "band",
+   "genre": "Techno",
+   "city": "",
+   "descriptor": "Melodic Techno DJ Set Live Instruments",
+   "tiktok": "nazarqobzar5",
+   "spotify": "https://open.spotify.com/artist/6ZKt54",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "eyammusic",
+   "name": "Eyam",
+   "instagram": "https://www.instagram.com/eyammusic/",
+   "external_url": "https://linktr.ee/eyammusic",
+   "type": "music artist",
+   "genre": "Folk",
+   "city": "",
+   "descriptor": "Indie folk nonsense",
+   "tiktok": "eyammusic",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "SoundCloud",
+    "TikTok bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "desmondchampion",
+   "name": "DesmondChampion",
+   "instagram": "https://www.instagram.com/desmondchampion/",
+   "external_url": "http://desmondchampion.com",
+   "type": "producer",
+   "genre": "Production",
+   "city": "",
+   "descriptor": "Singer",
+   "tiktok": "desmondchampion",
+   "spotify": "",
+   "verified_sources": [
+    "TikTok bio",
+    "linktr.ee"
+   ]
+  },
+  {
+   "handle": "leahmarie_music",
+   "name": "Leah Marie",
+   "instagram": "https://www.instagram.com/leahmarie_music/",
+   "external_url": "https://linktr.ee/leahmarie_music",
+   "type": "techno artist",
+   "genre": "Techno",
+   "city": "",
+   "descriptor": "DJ & Producer",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/5TXtNEGIbxNWa9ddDf1yQe",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "baerzerkband",
+   "name": "BærzerkBand",
+   "instagram": "https://www.instagram.com/baerzerkband/",
+   "external_url": "https://linktr.ee/baerzer?utm_source=linktree_admin_share",
+   "type": "band",
+   "genre": "Metal",
+   "city": "",
+   "descriptor": "Black metal from Skoppum, Norway",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/0KaZRVtQKfbEEdVsFJdzgm",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "charlotte.colace",
+   "name": "Charlotte Colace | Soul Singer",
+   "instagram": "https://www.instagram.com/charlotte.colace/",
+   "external_url": "https://linktr.ee/charlottecolace",
+   "type": "singer / songwriter",
+   "genre": "",
+   "city": "",
+   "descriptor": "Based in Berlin",
+   "tiktok": "charlotte.colace",
+   "spotify": "https://open.spotify.com/artist/3LAiKQXxGsQWRFfmKqHyXd",
+   "verified_sources": [
+    "Apple Music",
+    "TikTok bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "crafty893",
+   "name": "Crafty 893",
+   "instagram": "https://www.instagram.com/crafty893/",
+   "external_url": "https://truthoughts.ffm.to/142gs.ODL",
+   "type": "producer",
+   "genre": "Production",
+   "city": "",
+   "descriptor": "w producer",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/6S9Z2mZJlEPyUUIXnyQ2yx?si=9vYMhtAlS5C0Bk3PuS3OJg",
+   "verified_sources": [
+    "Instagram bio",
+    "mixesdb.com",
+    "tru-thoughts.co.uk"
+   ]
+  },
+  {
+   "handle": "sharpdartsmusic",
+   "name": "Sharp Darts",
+   "instagram": "https://www.instagram.com/sharpdartsmusic/",
+   "external_url": "https://linktr.ee/sharpdartsmusic",
+   "type": "band",
+   "genre": "Rock",
+   "city": "",
+   "descriptor": "Indie rock band based out of Lanc. PA. Sharpdartsmusic.com",
+   "tiktok": "",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "_izcam",
+   "name": "I💤CAM",
+   "instagram": "https://www.instagram.com/_izcam/",
+   "external_url": "https://linktr.ee/IZCAM",
+   "type": "singer / songwriter",
+   "genre": "",
+   "city": "",
+   "descriptor": "Grime MC Host Songwriter",
+   "tiktok": "_izcam",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "linktr.ee"
+   ]
+  },
+  {
+   "handle": "chrpabst",
+   "name": "Christian Pabst",
+   "instagram": "https://www.instagram.com/chrpabst/",
+   "external_url": "http://linktr.ee/christianpabst",
+   "type": "music artist",
+   "genre": "",
+   "city": "Perugia",
+   "descriptor": "Pianist",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/0lFPDEXuwezwsnMy65m4Ri?si=evEMthNLSBamEgP9dR598Q",
+   "verified_sources": [
+    "Instagram bio",
+    "linktr.ee"
+   ]
+  },
+  {
+   "handle": "thehypocritesofficial",
+   "name": "The Hypocrites",
+   "instagram": "https://www.instagram.com/thehypocritesofficial/",
+   "external_url": "https://linktr.ee/thehypocritesofficial",
+   "type": "band",
+   "genre": "Rock",
+   "city": "",
+   "descriptor": "Epic indie rock vibes from Memphis",
+   "tiktok": "thehypocritesofficial",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "etnsormannidj",
+   "name": "Etienne Sormanni",
+   "instagram": "https://www.instagram.com/etnsormannidj/",
+   "external_url": "https://linktr.ee/etnsormannidj",
+   "type": "producer",
+   "genre": "Production",
+   "city": "Italy",
+   "descriptor": "DJ & Producer",
+   "tiktok": "etnsormannidj",
+   "spotify": "https://open.spotify.com/artist/7kn71hmrLLQeDUkFSXrls5",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "die.ego.metal",
+   "name": "DIE EGO",
+   "instagram": "https://www.instagram.com/die.ego.metal/",
+   "external_url": "https://linktr.ee/DieEgoMetal",
+   "type": "band",
+   "genre": "Metal",
+   "city": "",
+   "descriptor": "METAL Power Trio - London, UK",
+   "tiktok": "dieegometal",
+   "spotify": "https://open.spotify.com/artist/4Yrsxw1DTctEeGRgPjAYRd?si=mJUa1vwPRPmPpsVGKbg-mg",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "bethturnermusic_",
+   "name": "Beth Turner",
+   "instagram": "https://www.instagram.com/bethturnermusic_/",
+   "external_url": "http://linktr.ee/bethturnermusic",
+   "type": "music artist",
+   "genre": "Soul",
+   "city": "",
+   "descriptor": "Musician, traveling soul",
+   "tiktok": "",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "linktr.ee"
+   ]
+  },
+  {
+   "handle": "djjaskey",
+   "name": "Dj Jaskey",
+   "instagram": "https://www.instagram.com/djjaskey/",
+   "external_url": "http://linktr.ee/jaskey",
+   "type": "music artist",
+   "genre": "DJ",
+   "city": "",
+   "descriptor": "DJ JASKEY",
+   "tiktok": "djjaskey",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "TikTok bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "jasemathewsmusic",
+   "name": "Jase Mathews",
+   "instagram": "https://www.instagram.com/jasemathewsmusic/",
+   "external_url": "https://linktr.ee/jasemathews",
+   "type": "band",
+   "genre": "Country",
+   "city": "",
+   "descriptor": "The official music page of Jase Mathews! An up-and-coming country artist based out of",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/1ZTXiVHTwCfC2W316QJ9rg?si=nt5NB7F4QPmePjGEMML0Rw",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "dj_tihana_sol",
+   "name": "Tihana Maras",
+   "instagram": "https://www.instagram.com/dj_tihana_sol/",
+   "external_url": "https://linktr.ee/Tihana_Sol",
+   "type": "music artist",
+   "genre": "Techno",
+   "city": "",
+   "descriptor": "Afro Melodic Techno House",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/5hybfpipWebSuLdIEZYMaz",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "margeauxdavis",
+   "name": "Margeaux Davis",
+   "instagram": "https://www.instagram.com/margeauxdavis/",
+   "external_url": "https://music.apple.com/us/album/grow-with-me/6775188325?i=6775188331",
+   "type": "singer / songwriter",
+   "genre": "",
+   "city": "",
+   "descriptor": "Seasons Of Love Soloist In RENT- Singer-Song writer-Actress LV-NYC-MPLS",
+   "tiktok": "",
+   "spotify": "",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "vsmoovebeats",
+   "name": "Beats By Vsmoove",
+   "instagram": "https://www.instagram.com/vsmoovebeats/",
+   "external_url": "https://beatsbyvsmoove.com",
+   "type": "producer",
+   "genre": "Hip-Hop",
+   "city": "",
+   "descriptor": "Music producer, Specialized in hip hop and R&b",
+   "tiktok": "vsmoovebeats",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "scorpiotherapper",
+   "name": "Scorpio🦂",
+   "instagram": "https://www.instagram.com/scorpiotherapper/",
+   "external_url": "https://linktr.ee/scorpiotherapper",
+   "type": "rapper",
+   "genre": "Hip-Hop",
+   "city": "",
+   "descriptor": "Bay Area",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/3qOUIqjFjphZeVycvYGcPd?si=626OhkfASRmfRULNnGpvtg",
+   "verified_sources": [
+    "Apple Music",
+    "linktr.ee"
+   ]
+  },
+  {
+   "handle": "thekilkennys",
+   "name": "The Kilkennys",
+   "instagram": "https://www.instagram.com/thekilkennys/",
+   "external_url": "http://linktr.ee/thekilkennys",
+   "type": "music artist",
+   "genre": "Folk",
+   "city": "",
+   "descriptor": "",
+   "tiktok": "thekilkennys",
+   "spotify": "https://open.spotify.com/artist/13BdFViz8xaH8K47sWS6ge",
+   "verified_sources": [
+    "Apple Music",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "pinkslipska",
+   "name": "PINK SLIP",
+   "instagram": "https://www.instagram.com/pinkslipska/",
+   "external_url": "https://linktr.ee/pinkslipska",
+   "type": "band",
+   "genre": "Punk",
+   "city": "",
+   "descriptor": "Boston ska punk with Big Feelings",
+   "tiktok": "pinkslipska",
+   "spotify": "https://open.spotify.com/artist/1UWKSby1sFDh4Itfl837g2",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "lacabrametal",
+   "name": "LACABRA",
+   "instagram": "https://www.instagram.com/lacabrametal/",
+   "external_url": "https://linktr.ee/lacabrametal",
+   "type": "band",
+   "genre": "Metal",
+   "city": "",
+   "descriptor": "PNW Metal Band",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/3vUiPAhpOCW2r5TdcyQrc3?si=xWWoRK-CRsyxPXgfbY_SFg",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "mcfixer",
+   "name": "MC Fixer",
+   "instagram": "https://www.instagram.com/mcfixer/",
+   "external_url": "https://link.me/mcfixer",
+   "type": "rapper",
+   "genre": "Hip-Hop",
+   "city": "",
+   "descriptor": "London Host",
+   "tiktok": "mcfixer",
+   "spotify": "https://open.spotify.com/artist/5Zgzr6By1IbhW9LVd3glOf?si=HsWVyubIQqy6N7Xmfqe0TA",
+   "verified_sources": [
+    "TikTok bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "qiensave",
+   "name": "QIENSAVE",
+   "instagram": "https://www.instagram.com/qiensave/",
+   "external_url": "http://linktr.ee/qiensave",
+   "type": "music artist",
+   "genre": "",
+   "city": "",
+   "descriptor": "",
+   "tiktok": "qiensave",
+   "spotify": "https://open.spotify.com/artist/2zzLwsB8sY1dkIDAKevDrc?si=7u3CfKD2RFmxFYib6gbvPQ&nd=1",
+   "verified_sources": [
+    "Apple Music",
+    "linktr.ee"
+   ]
+  },
+  {
+   "handle": "kontusion",
+   "name": "𝐊𝐎𝐍𝐓𝐔𝐒𝐈𝐎𝐍",
+   "instagram": "https://www.instagram.com/kontusion/",
+   "external_url": "https://linktr.ee/KONTUSION",
+   "type": "music artist",
+   "genre": "Metal",
+   "city": "",
+   "descriptor": "DC Death Metal",
+   "tiktok": "kontusionkontusion",
+   "spotify": "https://open.spotify.com/artist/2nRdFkICR7xbuTyS9ppFxR?si=rIKZHud6Sy-vvOPmsShpmA",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "TikTok bio",
+    "YouTube",
+    "linktr.ee"
+   ]
+  },
+  {
+   "handle": "dhthemc",
+   "name": "DH",
+   "instagram": "https://www.instagram.com/dhthemc/",
+   "external_url": "https://linktr.ee/dhthemc",
+   "type": "music artist",
+   "genre": "",
+   "city": "",
+   "descriptor": "Birmingham Grime MC",
+   "tiktok": "dhthemc",
+   "spotify": "https://open.spotify.com/artist/3zHNWX7COznOcrEF2OwbdK?si=LAMNb8RDQIuWd41IFrw7GQ",
+   "verified_sources": [
+    "Instagram bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "ydhessa_music",
+   "name": "Ydhessä Music Official",
+   "instagram": "https://www.instagram.com/ydhessa_music/",
+   "external_url": "http://linktr.ee/ydhessa.music",
+   "type": "music artist",
+   "genre": "Folk",
+   "city": "",
+   "descriptor": "Celtic Folk Fusion",
+   "tiktok": "ydhessa_music",
+   "spotify": "https://open.spotify.com/artist/2EBINA19mTCzuwkqF3jRvh",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "diathekemusic",
+   "name": "Diatheke",
+   "instagram": "https://www.instagram.com/diathekemusic/",
+   "external_url": "https://linktr.ee/Diathekemusic",
+   "type": "music artist",
+   "genre": "Metal",
+   "city": "",
+   "descriptor": "dallas, tx",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/49g9mBEYHPmjbUvMko4zbh?si=3aGY5OF5S66AuD4-R8TDSg",
+   "verified_sources": [
+    "Apple Music",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "liancee.official",
+   "name": "LianCee | DJ/Producer",
+   "instagram": "https://www.instagram.com/liancee.official/",
+   "external_url": "https://linktr.ee/LianCee",
+   "type": "producer",
+   "genre": "Production",
+   "city": "Halle",
+   "descriptor": "Next-Gen Hard Trance",
+   "tiktok": "liancee.official",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "SoundCloud"
+   ]
+  },
+  {
+   "handle": "annehelenwells",
+   "name": "Anne Helen Wells",
+   "instagram": "https://www.instagram.com/annehelenwells/",
+   "external_url": "https://everlink.tools/annehelenwells",
+   "type": "music artist",
+   "genre": "Pop",
+   "city": "",
+   "descriptor": "hardware-based digital art pop",
+   "tiktok": "",
+   "spotify": "",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "alexair.dj",
+   "name": "Alexair",
+   "instagram": "https://www.instagram.com/alexair.dj/",
+   "external_url": "https://linktr.ee/alexair",
+   "type": "producer",
+   "genre": "Production",
+   "city": "",
+   "descriptor": "Hardstyle DJ & Producer SK",
+   "tiktok": "dj.alexair",
+   "spotify": "https://open.spotify.com/artist/0cFqSybfsr3RWWY0XW99Br",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "TikTok bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "sam__park3r",
+   "name": "Sam Parker",
+   "instagram": "https://www.instagram.com/sam__park3r/",
+   "external_url": "https://www.samparkermusic.com",
+   "type": "musician",
+   "genre": "Soul",
+   "city": "",
+   "descriptor": "Musician from Tacoma, WA",
+   "tiktok": "sam.parker.music",
+   "spotify": "https://open.spotify.com/artist/5AeKN810tdOSTSTV9GzPsq?si=gu56urdnSaG-oE6EtMTRyw",
+   "verified_sources": [
+    "Instagram bio",
+    "TikTok bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "djlebliss",
+   "name": "LeBliss",
+   "instagram": "https://www.instagram.com/djlebliss/",
+   "external_url": "https://linktr.ee/djlebliss",
+   "type": "producer",
+   "genre": "House",
+   "city": "",
+   "descriptor": "Dj Sound Producer",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/7wLgusd0OIhlPGIrlFWrgd?si=-5XbBY2fRb2JqEwxUO3yjw",
+   "verified_sources": [
+    "Instagram bio",
+    "linktr.ee"
+   ]
+  },
+  {
+   "handle": "retro_firefly",
+   "name": "retro firefly",
+   "instagram": "https://www.instagram.com/retro_firefly/",
+   "external_url": "https://linktr.ee/retrofirefly",
+   "type": "singer / songwriter",
+   "genre": "Folk",
+   "city": "",
+   "descriptor": "Indie-Folk Singer-Songwriter",
+   "tiktok": "retro_firefly",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "dj.serranz",
+   "name": "Serranz",
+   "instagram": "https://www.instagram.com/dj.serranz/",
+   "external_url": "http://lnk.bio/dj.serranz",
+   "type": "music artist",
+   "genre": "House",
+   "city": "",
+   "descriptor": "House",
+   "tiktok": "dj.serranz",
+   "spotify": "",
+   "verified_sources": [
+    "SoundCloud",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "cellophanekiss",
+   "name": "Cellophane Kiss",
+   "instagram": "https://www.instagram.com/cellophanekiss/",
+   "external_url": "https://linktr.ee/cellophanekiss",
+   "type": "band",
+   "genre": "Punk",
+   "city": "",
+   "descriptor": "",
+   "tiktok": "cellophanekiss",
+   "spotify": "https://open.spotify.com/artist/39ZGn4jIXc4ggZK0CLKOiN?si=vYfqmL5HQtGzHM9KUkPTNQ",
+   "verified_sources": [
+    "Apple Music",
+    "TikTok bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "djasile",
+   "name": "ASILE",
+   "instagram": "https://www.instagram.com/djasile/",
+   "external_url": "https://linktr.ee/djasile",
+   "type": "music artist",
+   "genre": "DJ",
+   "city": "",
+   "descriptor": "Afro Electronic Dj",
+   "tiktok": "",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "bad.year",
+   "name": "Bad Year",
+   "instagram": "https://www.instagram.com/bad.year/",
+   "external_url": "https://linktr.ee/Badyear",
+   "type": "band",
+   "genre": "Punk",
+   "city": "",
+   "descriptor": "Milwaukee Accessible Punk Rock",
+   "tiktok": "badyearmke",
+   "spotify": "https://open.spotify.com/artist/1RhHlXFa2U7jdu7tJKtrzN",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "xoduscarnival",
+   "name": "Xodus Carnival",
+   "instagram": "https://www.instagram.com/xoduscarnival/",
+   "external_url": "https://linktr.ee/xoduscarnival",
+   "type": "music artist",
+   "genre": "",
+   "city": "",
+   "descriptor": "Jamaica's Premium Carnival Band",
+   "tiktok": "xoduscarnival",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "TikTok bio",
+    "linktr.ee"
+   ]
+  },
+  {
+   "handle": "djmascari",
+   "name": "MASCARI",
+   "instagram": "https://www.instagram.com/djmascari/",
+   "external_url": "https://www.mascari.nyc",
+   "type": "music artist",
+   "genre": "House",
+   "city": "New York - NYC",
+   "descriptor": "House & Tech",
+   "tiktok": "",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "mascari.nyc"
+   ]
+  },
+  {
+   "handle": "sincerely.yours.band",
+   "name": "sincerely yours",
+   "instagram": "https://www.instagram.com/sincerely.yours.band/",
+   "external_url": "https://solo.to/sincerelyyourslvhc",
+   "type": "band",
+   "genre": "",
+   "city": "",
+   "descriptor": "las vegas metalcore",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/5HHDFNiOZsWgvUyByluEjg?utm_medium=organic",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "solo.to"
+   ]
+  },
+  {
+   "handle": "royal.tkno",
+   "name": "ROYAL",
+   "instagram": "https://www.instagram.com/royal.tkno/",
+   "external_url": "https://toon.fm/royal",
+   "type": "producer",
+   "genre": "Techno",
+   "city": "",
+   "descriptor": "Hard Techno DJ",
+   "tiktok": "royal.tkno",
+   "spotify": "https://open.spotify.com/artist/4a0cOrTwCdjY9ysNKpRNBf?si=E1f7kCtyS120Agg3l2xQHA",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "TikTok bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "gandj_music",
+   "name": "G&J",
+   "instagram": "https://www.instagram.com/gandj_music/",
+   "external_url": "http://linktr.ee/gandjmusic",
+   "type": "music artist",
+   "genre": "",
+   "city": "",
+   "descriptor": "Producers",
+   "tiktok": "gandj_music",
+   "spotify": "https://open.spotify.com/artist/70DyeGC3ucG1pMEWCcjFUU",
+   "verified_sources": [
+    "Apple Music",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "aur3lios",
+   "name": "Aurelios",
+   "instagram": "https://www.instagram.com/aur3lios/",
+   "external_url": "https://linktr.ee/aur3lios",
+   "type": "producer",
+   "genre": "Production",
+   "city": "",
+   "descriptor": "DJ & Producer",
+   "tiktok": "aur3lios",
+   "spotify": "https://open.spotify.com/artist/3hYxIpjaE52Bn3EZ8hDSxa",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "m4rin_music",
+   "name": "M4RIN",
+   "instagram": "https://www.instagram.com/m4rin_music/",
+   "external_url": "https://linktr.ee/M4RIN",
+   "type": "music artist",
+   "genre": "Techno",
+   "city": "",
+   "descriptor": "Bordeaux , house, afro house, melodic techno",
+   "tiktok": "m4rin_music",
+   "spotify": "https://open.spotify.com/artist/0bHZRKMVA0oj3TKjDscCOW",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "dj.ssg_",
+   "name": "DJ SSG",
+   "instagram": "https://www.instagram.com/dj.ssg_/",
+   "external_url": "http://linktr.ee/DJ.SSG",
+   "type": "music artist",
+   "genre": "DJ",
+   "city": "",
+   "descriptor": "DJ SSG",
+   "tiktok": "dj.ssg_",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "YouTube",
+    "linktr.ee"
+   ]
+  },
+  {
+   "handle": "thisisajf",
+   "name": "AJF",
+   "instagram": "https://www.instagram.com/thisisajf/",
+   "external_url": "https://linktr.ee/thisisajf",
+   "type": "music artist",
+   "genre": "Techno",
+   "city": "",
+   "descriptor": "House",
+   "tiktok": "thisisajf",
+   "spotify": "",
+   "verified_sources": [
+    "SoundCloud",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "bigsillyworrywart",
+   "name": "worrywart",
+   "instagram": "https://www.instagram.com/bigsillyworrywart/",
+   "external_url": "https://linktr.ee/bigsillyworrywart",
+   "type": "band",
+   "genre": "",
+   "city": "",
+   "descriptor": "art rockers from vancouver bc",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/5MNXqLFwZVu4kYARvH712i?si=7-7YYGrAT1SdxriV4M43pg&fbclid=IwZXh0bgNhZW0CMTAAAR3e28EeUXO7TNtRpJbS6Miwnysn5DFfulMRo0p7gjFyZ3izXU-LS0QNk9o_aem_Ab2tWXzn7v2FItlxlip-lM4xU5KC0BUSKD3724OzGYCVr6lad_MyjAS7rdcTROCJ-CMh7_9Kdr5Pg67jlvqc_",
+   "verified_sources": [
+    "Instagram bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "kirbybright_",
+   "name": "Kirby Bright",
+   "instagram": "https://www.instagram.com/kirbybright_/",
+   "external_url": "https://linktr.ee/Kirbybright_",
+   "type": "producer",
+   "genre": "Production",
+   "city": "",
+   "descriptor": "Button pusher, Circle spinner, Musician",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/1Qz3ShKDxvGAFzH51TEl4o",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "kachisanrecords",
+   "name": "까치산 KACHISAN",
+   "instagram": "https://www.instagram.com/kachisanrecords/",
+   "external_url": "https://linktr.ee/kachisan",
+   "type": "band",
+   "genre": "",
+   "city": "",
+   "descriptor": "Band KACHISAN From SEOUL",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/20pVcZq4VeWqe3CxlWx2nH?si=zbLUdmHzSUa4YqV7DdzD8w",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "updogtheband",
+   "name": "Updog",
+   "instagram": "https://www.instagram.com/updogtheband/",
+   "external_url": "https://linktr.ee/updog696",
+   "type": "band",
+   "genre": "Punk",
+   "city": "",
+   "descriptor": "South Texas Emo Punk",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/1Jr3pHa88WX0494QE1Fd94",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "tiredallthetimeband",
+   "name": "Tired all the Time",
+   "instagram": "https://www.instagram.com/tiredallthetimeband/",
+   "external_url": "https://linktr.ee/tiredallthetimeband",
+   "type": "band",
+   "genre": "Punk",
+   "city": "",
+   "descriptor": "The band a.k.a. TATT",
+   "tiktok": "tired.all.the.tim4",
+   "spotify": "https://open.spotify.com/artist/0eOzhVmKJyuBnewwdGe3A3?si=ixtQ4DAfSqGdf4-zNjeI3g",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "elpecadodejuana",
+   "name": "ElPecadoDeJuana",
+   "instagram": "https://www.instagram.com/elpecadodejuana/",
+   "external_url": "https://linktr.ee/elpecadodejuana",
+   "type": "music artist",
+   "genre": "",
+   "city": "",
+   "descriptor": "California",
+   "tiktok": "elpecadodejuana",
+   "spotify": "https://open.spotify.com/artist/3vG1t3ATvqyxG09NYXX1zO",
+   "verified_sources": [
+    "Apple Music",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "blasjohnny",
+   "name": "Johnny Blas",
+   "instagram": "https://www.instagram.com/blasjohnny/",
+   "external_url": "http://www.johnnyblas.com/",
+   "type": "music artist",
+   "genre": "",
+   "city": "",
+   "descriptor": "Johnny Blas Cubóp Recording Artist ,Bandleader Composer, Congas,Timbales, Bongos, Flute",
+   "tiktok": "",
+   "spotify": "",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "robintorbitt",
+   "name": "Robin Torbitt",
+   "instagram": "https://www.instagram.com/robintorbitt/",
+   "external_url": "http://robintorbittmusic.com",
+   "type": "music artist",
+   "genre": "",
+   "city": "Suffolk",
+   "descriptor": "Making folky atmospheric tunes",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/3jb87p0ohnbydgoPmMcaFa?si=ovp2AB8FQ5CJD77qSm1xxAusername",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "_inward.heal",
+   "name": "zach jimmy & connor",
+   "instagram": "https://www.instagram.com/_inward.heal/",
+   "external_url": "https://linktr.ee/inwardheal",
+   "type": "band",
+   "genre": "",
+   "city": "",
+   "descriptor": "Midwest band",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/7FRDUodQa6PzEpjgzokf3j",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "samanthaelicemusic",
+   "name": "Samantha Elice",
+   "instagram": "https://www.instagram.com/samanthaelicemusic/",
+   "external_url": "https://linktr.ee/samanthaelice",
+   "type": "music artist",
+   "genre": "R&B",
+   "city": "",
+   "descriptor": "Memphis based Afro-Soul R&B Artist",
+   "tiktok": "samanthaelicemusic",
+   "spotify": "https://open.spotify.com/artist/4tL4lzce9ZyVo0WFgxG56L?si=4j9ZZXiLSj6tvMCeWUcJ8w",
+   "verified_sources": [
+    "Instagram bio",
+    "TikTok bio",
+    "YouTube",
+    "linktr.ee"
+   ]
+  },
+  {
+   "handle": "pijamapiyama",
+   "name": "Pijama Piyama",
+   "instagram": "https://www.instagram.com/pijamapiyama/",
+   "external_url": "https://linktr.ee/pijamapiyama",
+   "type": "music artist",
+   "genre": "",
+   "city": "",
+   "descriptor": "Phx Az Fuzzed out psych cumbia",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/1F6ggAcjc9UJArcvkBii75?si=M7odVTnASGutm2-Yd2cjWA",
+   "verified_sources": [
+    "Apple Music",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "wearetaker",
+   "name": "T A K E R",
+   "instagram": "https://www.instagram.com/wearetaker/",
+   "external_url": "https://linktr.ee/wearetaker",
+   "type": "band",
+   "genre": "",
+   "city": "DK.",
+   "descriptor": "Heavy Shoegaze band based in DK",
+   "tiktok": "wearetaker",
+   "spotify": "https://open.spotify.com/artist/4suxUamdQtX5lIq6lydgJv?si=3dpe2EL0SkGrsF57OfRTRQ",
+   "verified_sources": [
+    "Instagram bio",
+    "TikTok bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "annie.babie.band",
+   "name": "Annie-Babie",
+   "instagram": "https://www.instagram.com/annie.babie.band/",
+   "external_url": "https://linktr.ee/annie_babie?utm_source=linktree_profile_share&ltsid=515d5489-8523-4a62-b9fd-7212ebd2705f",
+   "type": "band",
+   "genre": "Rock",
+   "city": "",
+   "descriptor": "Bloomington, IN Indie Folk Rock",
+   "tiktok": "annie.babie.music",
+   "spotify": "https://open.spotify.com/artist/0f0nl2UckQy5OGyps0Ghff?si=K9D-gnl6TfiN8NY-7lSlIQ",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "michaelmazey",
+   "name": "Michael Mazey",
+   "instagram": "https://www.instagram.com/michaelmazey/",
+   "external_url": "http://linktree.com/michaelmazey",
+   "type": "singer / songwriter",
+   "genre": "",
+   "city": "",
+   "descriptor": "Vocalist and Songwriter",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/1F1Hb9rFrFIjMLyKp0yCRl",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "owenbryce_",
+   "name": "OwenBryce",
+   "instagram": "https://www.instagram.com/owenbryce_/",
+   "external_url": "http://owenbryce.com",
+   "type": "producer",
+   "genre": "Folk",
+   "city": "",
+   "descriptor": "Singer songwriter l Producer",
+   "tiktok": "owenbryce_music",
+   "spotify": "https://open.spotify.com/artist/3IdIvobX95JU1jBjlYML9h?si=1ovnFoW9TRKrlormP6VHuw",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "zackellummusic",
+   "name": "Zac Kellum",
+   "instagram": "https://www.instagram.com/zackellummusic/",
+   "external_url": "https://linktr.ee/Zackellum",
+   "type": "singer / songwriter",
+   "genre": "Country",
+   "city": "",
+   "descriptor": "Singer",
+   "tiktok": "zackellummusic",
+   "spotify": "https://open.spotify.com/artist/6EB1MpTIX8Bxl13hq9QAzA?si=RHoEGrciSxqZ7zJ2zW3l7A",
+   "verified_sources": [
+    "Apple Music",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "themickfury",
+   "name": "Mick Fury | Music Creator | Artist",
+   "instagram": "https://www.instagram.com/themickfury/",
+   "external_url": "http://bio.link/themickfury",
+   "type": "singer / songwriter",
+   "genre": "",
+   "city": "",
+   "descriptor": "Nashville Singer",
+   "tiktok": "themickfury",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "TikTok bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "djophidian",
+   "name": "Ophidian",
+   "instagram": "https://www.instagram.com/djophidian/",
+   "external_url": "http://hyperfollow.com/ophidian",
+   "type": "DJ",
+   "genre": "Techno",
+   "city": "",
+   "descriptor": "Producer and DJ",
+   "tiktok": "distrokid",
+   "spotify": "https://open.spotify.com/artist/1LgLuJSqAJJ6v5RCvjUiQh",
+   "verified_sources": [
+    "Instagram bio",
+    "djophidian.com"
+   ]
+  },
+  {
+   "handle": "emilysclar",
+   "name": "Emily Sclar",
+   "instagram": "https://www.instagram.com/emilysclar/",
+   "external_url": "https://linktr.ee/emilysclar",
+   "type": "music artist",
+   "genre": "",
+   "city": "",
+   "descriptor": "",
+   "tiktok": "emilysclar_",
+   "spotify": "https://open.spotify.com/artist/0ARH0IFsdbsUVVcWAEoZa0",
+   "verified_sources": [
+    "Apple Music",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "giaproducer",
+   "name": "GIA",
+   "instagram": "https://www.instagram.com/giaproducer/",
+   "external_url": "https://linktr.ee/giaproducer",
+   "type": "producer",
+   "genre": "Production",
+   "city": "",
+   "descriptor": "Music production",
+   "tiktok": "giaproducer",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "SoundCloud",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "candysaysband",
+   "name": "Candy Says",
+   "instagram": "https://www.instagram.com/candysaysband/",
+   "external_url": "https://linktr.ee/candysaysband",
+   "type": "band",
+   "genre": "",
+   "city": "",
+   "descriptor": "ottawa latino queercore",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/7628wjnad4qWYtTMWElygc",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "shortyandthegrooves",
+   "name": "Shorty and The Grooves",
+   "instagram": "https://www.instagram.com/shortyandthegrooves/",
+   "external_url": "https://linktr.ee/shortyandthegrooves",
+   "type": "band",
+   "genre": "Rock",
+   "city": "",
+   "descriptor": "Indie",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/shortyandthegrooves",
+   "verified_sources": [
+    "Apple Music",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "themichelangela",
+   "name": "Michelangela | Drag Artist & Cellist",
+   "instagram": "https://www.instagram.com/themichelangela/",
+   "external_url": "https://linktr.ee/themichelangela",
+   "type": "music artist",
+   "genre": "",
+   "city": "",
+   "descriptor": "The Latina Mami & Cello Diva of Vancouver",
+   "tiktok": "themichelangela",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "TikTok bio",
+    "linktr.ee"
+   ]
+  },
+  {
+   "handle": "gardenwalk.band",
+   "name": "Garden Walk",
+   "instagram": "https://www.instagram.com/gardenwalk.band/",
+   "external_url": "https://linktr.ee/gardenwalkband",
+   "type": "band",
+   "genre": "",
+   "city": "",
+   "descriptor": "shoegaze from Amsterdam",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/6d0kCJC2982JTdKXWJz7MA",
+   "verified_sources": [
+    "Apple Music",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "autumndrive.band",
+   "name": "Autumn Drive",
+   "instagram": "https://www.instagram.com/autumndrive.band/",
+   "external_url": "https://linktr.ee/autumndriveband",
+   "type": "band",
+   "genre": "Rock",
+   "city": "",
+   "descriptor": "MA indie rock",
+   "tiktok": "autumndrive.band",
+   "spotify": "https://open.spotify.com/artist/53cNzWrrAMcr42lnco2xLt?si=9hoyi22gSGq1Vjb01OTklQ",
+   "verified_sources": [
+    "Instagram bio",
+    "TikTok bio",
+    "YouTube",
+    "linktr.ee"
+   ]
+  },
+  {
+   "handle": "goldenskullzz",
+   "name": "Golden Skullzz",
+   "instagram": "https://www.instagram.com/goldenskullzz/",
+   "external_url": "https://linktr.ee/goldenskullzz",
+   "type": "producer",
+   "genre": "Production",
+   "city": "",
+   "descriptor": "Producer duo NL",
+   "tiktok": "goldenskullzzmusic",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "ratsauceband",
+   "name": "rat sauce",
+   "instagram": "https://www.instagram.com/ratsauceband/",
+   "external_url": "https://linktr.ee/ratsauceband",
+   "type": "band",
+   "genre": "Punk",
+   "city": "",
+   "descriptor": "punk band from bordentown, nj",
+   "tiktok": "ratsauceband",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "SoundCloud"
+   ]
+  },
+  {
+   "handle": "torutheband",
+   "name": "TORU",
+   "instagram": "https://www.instagram.com/torutheband/",
+   "external_url": "http://linktr.ee/torunoise",
+   "type": "band",
+   "genre": "Metal",
+   "city": "",
+   "descriptor": "Experimental",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/2ZlZ0Hft4UJRI0jqEhgOGc",
+   "verified_sources": [
+    "Apple Music",
+    "SoundCloud"
+   ]
+  },
+  {
+   "handle": "chriscortofficial",
+   "name": "Chris Cort",
+   "instagram": "https://www.instagram.com/chriscortofficial/",
+   "external_url": "http://linktr.ee/chriscort",
+   "type": "music artist",
+   "genre": "Country",
+   "city": "",
+   "descriptor": "Outlaw Country Music",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/3cD7yNnUvimrsr92sCgkoO?si=aCp4mPV1SAqPVEpFs_VZRQ",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "vansomeband",
+   "name": "Vansome",
+   "instagram": "https://www.instagram.com/vansomeband/",
+   "external_url": "https://linktr.ee/vansome",
+   "type": "band",
+   "genre": "Rock",
+   "city": "Bielefeld",
+   "descriptor": "Indie Rock",
+   "tiktok": "vansomeband",
+   "spotify": "https://open.spotify.com/artist/4PynyTsA9OBZhcovAQr593?si=qZMeWTDkRBWBUDqJTAOxYA",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "ruunband",
+   "name": "Ruun",
+   "instagram": "https://www.instagram.com/ruunband/",
+   "external_url": "https://ruun.no",
+   "type": "band",
+   "genre": "Soul",
+   "city": "",
+   "descriptor": "Norwegian Death Metal founded in Hønefoss",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/3SJevRyiO3kSul0ceR7TxS",
+   "verified_sources": [
+    "Instagram bio",
+    "SoundCloud",
+    "YouTube",
+    "ruun.no"
+   ]
+  },
+  {
+   "handle": "jeaninedfuller",
+   "name": "Jeanine D. Fuller",
+   "instagram": "https://www.instagram.com/jeaninedfuller/",
+   "external_url": "http://www.jeaninefuller.com",
+   "type": "singer / songwriter",
+   "genre": "Soul",
+   "city": "",
+   "descriptor": "Siren of Soul",
+   "tiktok": "jeaninefullermusic",
+   "spotify": "https://open.spotify.com/artist/0Ln2lJtOsmjIObWnQI1TPh?si=G3D-lYXBQSay_z39ULfqbQ",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "darcula_music",
+   "name": "DARCULA",
+   "instagram": "https://www.instagram.com/darcula_music/",
+   "external_url": "http://linktr.ee/darcula_production",
+   "type": "producer",
+   "genre": "Techno",
+   "city": "Los Angeles",
+   "descriptor": "New single Tonight out now",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/1KvOTJLK6CMQ2u0oIc2VQM?si=J-czozSxSxmGRk5EsOVTBw",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "jrchromatic",
+   "name": "JR CHROMATIC 🎤 SOCA JR",
+   "instagram": "https://www.instagram.com/jrchromatic/",
+   "external_url": "https://linktr.ee/jrchromatic",
+   "type": "music artist",
+   "genre": "DJ",
+   "city": "",
+   "descriptor": "International dj",
+   "tiktok": "jrchromatic876",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "TikTok bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "kickbackcali",
+   "name": "KICKBACK",
+   "instagram": "https://www.instagram.com/kickbackcali/",
+   "external_url": "https://linktr.ee/kickbackcali",
+   "type": "band",
+   "genre": "Rock",
+   "city": "",
+   "descriptor": "San Diego Alternative Indie Rock",
+   "tiktok": "kickbackcali",
+   "spotify": "https://open.spotify.com/artist/2J1tuQo1PQVgnEHxcPfjQZ?si=rI6KAi2HRPa1dzFqei9nlw",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "razzomo",
+   "name": "Razzomo",
+   "instagram": "https://www.instagram.com/razzomo/",
+   "external_url": "https://linktr.ee/razzomo",
+   "type": "music artist",
+   "genre": "Folk",
+   "city": "",
+   "descriptor": "High energy folk duo",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/4mbpm033yyv62bl0UfQrea",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "aquatofanamusic",
+   "name": "AQUA TOFANA",
+   "instagram": "https://www.instagram.com/aquatofanamusic/",
+   "external_url": "https://linktr.ee/aquatofanamusic",
+   "type": "band",
+   "genre": "Rock",
+   "city": "",
+   "descriptor": "IRISH ART ROCK BAND",
+   "tiktok": "aquatofanamusic",
+   "spotify": "https://open.spotify.com/artist/0qdBf0pVdBdzqUBUF8aFKB?si=GZJ48kcVQY-IbPG163jXQA",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "origamibutton",
+   "name": "Origami Button",
+   "instagram": "https://www.instagram.com/origamibutton/",
+   "external_url": "http://linktr.ee/origamibutton",
+   "type": "band",
+   "genre": "Rock",
+   "city": "",
+   "descriptor": "TIX FOR FALL TOUR",
+   "tiktok": "origamibutton",
+   "spotify": "https://open.spotify.com/artist/36PWgrlKrQpL8vvRR2kURR?si=H15pDcd_STeUen-UDRakaQ",
+   "verified_sources": [
+    "Apple Music",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "manhuntmetal",
+   "name": "⚔️MANHUNT⚔️",
+   "instagram": "https://www.instagram.com/manhuntmetal/",
+   "external_url": "http://linktr.ee/manhuntthrashmetal",
+   "type": "music artist",
+   "genre": "Metal",
+   "city": "",
+   "descriptor": "Violently Crushing Thrash Metal Known As Manhunt",
+   "tiktok": "manhuntmetal",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "TikTok bio",
+    "linktr.ee"
+   ]
+  },
+  {
+   "handle": "travishyll",
+   "name": "travishyll",
+   "instagram": "https://www.instagram.com/travishyll/",
+   "external_url": "http://travishyll.com/music",
+   "type": "music artist",
+   "genre": "",
+   "city": "",
+   "descriptor": "Musician, traveler, writer",
+   "tiktok": "travishyll",
+   "spotify": "https://open.spotify.com/artist/159B7oA9zMxvriQr7NXRm2",
+   "verified_sources": [
+    "Instagram bio",
+    "TikTok bio",
+    "travishyll.com"
+   ]
+  },
+  {
+   "handle": "probablybabasonya",
+   "name": "Baba Sonya",
+   "instagram": "https://www.instagram.com/probablybabasonya/",
+   "external_url": "https://linktr.ee/probablybabasonya",
+   "type": "band",
+   "genre": "",
+   "city": "",
+   "descriptor": "Astoria NYC band",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/5ikwTbhsoWs4l5fXzIrnrI?si=jlp-2137QAWe0g7eV7YW2w",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "manniedecks",
+   "name": "MANNIE & DECKS",
+   "instagram": "https://www.instagram.com/manniedecks/",
+   "external_url": "https://linktr.ee/manniedecks",
+   "type": "music artist",
+   "genre": "DJ",
+   "city": "",
+   "descriptor": "International DJ Duo",
+   "tiktok": "manniedecks",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "TikTok bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "rickgranomusic",
+   "name": "Rick Grano Music 🎵",
+   "instagram": "https://www.instagram.com/rickgranomusic/",
+   "external_url": "https://linktr.ee/rickgranomusic",
+   "type": "singer / songwriter",
+   "genre": "",
+   "city": "",
+   "descriptor": "Rick Grano Singer",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/6AX842pqvDVkQH1r3YSq3t",
+   "verified_sources": [
+    "Instagram bio",
+    "linktr.ee"
+   ]
+  },
+  {
+   "handle": "flesh_feeder",
+   "name": "Flesh Feeder",
+   "instagram": "https://www.instagram.com/flesh_feeder/",
+   "external_url": "https://linktr.ee/FleshFeeder",
+   "type": "band",
+   "genre": "Metal",
+   "city": "",
+   "descriptor": "Death Metal from Raleigh, NC",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/7ItPTje2htup3bqc30TgFD",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "over.coast",
+   "name": "Overcoast",
+   "instagram": "https://www.instagram.com/over.coast/",
+   "external_url": "https://linktr.ee/over.coast",
+   "type": "music artist",
+   "genre": "Punk",
+   "city": "",
+   "descriptor": "Chicagoland Pop Punk",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/5NkIZVGBcGLQglKNIeIwYV?si=fkuDm-PXRrGF6rjNR0Lmag",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "rebecca__goldberg",
+   "name": "Rebecca Goldberg 🐟",
+   "instagram": "https://www.instagram.com/rebecca__goldberg/",
+   "external_url": "http://linktr.ee/rebecca__goldberg",
+   "type": "DJ / producer",
+   "genre": "Production",
+   "city": "",
+   "descriptor": "Producer, DJ, Artist from Detroit",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/6IeWanALp4plgbqKS27Vuz",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "a1ex.fb",
+   "name": "Alex Flather-Brown",
+   "instagram": "https://www.instagram.com/a1ex.fb/",
+   "external_url": "https://linktr.ee/alex.fb",
+   "type": "producer",
+   "genre": "Production",
+   "city": "",
+   "descriptor": "DJ & Producer",
+   "tiktok": "a1ex.fb",
+   "spotify": "https://open.spotify.com/artist/1ppHSJkzfw54Ls8CtxU0FB?si=flGQMEP5QlWNKP4S9mF05Q",
+   "verified_sources": [
+    "Instagram bio",
+    "TikTok bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "jamesdelco",
+   "name": "james delco",
+   "instagram": "https://www.instagram.com/jamesdelco/",
+   "external_url": "http://linktr.ee/jamesdelco",
+   "type": "singer / songwriter",
+   "genre": "",
+   "city": "",
+   "descriptor": "Singer Songwriter I Charlotte, NC",
+   "tiktok": "jamesdelco",
+   "spotify": "https://open.spotify.com/artist/2PKoec9tY48LvanlDAUztN",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "rachel_and_ty",
+   "name": "Rachel & Ty",
+   "instagram": "https://www.instagram.com/rachel_and_ty/",
+   "external_url": "https://linktr.ee/rachelandtyacoustics",
+   "type": "music artist",
+   "genre": "",
+   "city": "Philadelphia",
+   "descriptor": "Philadelphia, PA",
+   "tiktok": "rachelandty",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "TikTok bio",
+    "linktr.ee"
+   ]
+  },
+  {
+   "handle": "rubycreekmtl",
+   "name": "Ruby Creek",
+   "instagram": "https://www.instagram.com/rubycreekmtl/",
+   "external_url": "https://linktr.ee/RubyCreek",
+   "type": "band",
+   "genre": "Folk",
+   "city": "Montreal",
+   "descriptor": "Indie Folk band based in Montreal",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/3tS7G4jpX1g83vD2t1ppwB?si=IGkVxNgBRAOMLKN1rKT4KA",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "ossiedellimoremusic",
+   "name": "Ossie Dellimore & High Tribe",
+   "instagram": "https://www.instagram.com/ossiedellimoremusic/",
+   "external_url": "https://linktr.ee/ossiedellimoremusic?utm_source=linktree_admin_share",
+   "type": "band",
+   "genre": "Reggae",
+   "city": "",
+   "descriptor": "",
+   "tiktok": "reggaeville",
+   "spotify": "https://open.spotify.com/artist/2VAQriPHE3Q6nrAEwmVX3c",
+   "verified_sources": [
+    "Apple Music",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "ratraceband",
+   "name": "RATRACE",
+   "instagram": "https://www.instagram.com/ratraceband/",
+   "external_url": "https://linktr.ee/ratraceband",
+   "type": "punk artist",
+   "genre": "Punk",
+   "city": "",
+   "descriptor": "shoe town punk",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/0UZv2SFfyef8cthG43UkpH?si=HVZ6rurBQn6slG7QkaGK-A",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "rat.grenade",
+   "name": "Rat.Grenade",
+   "instagram": "https://www.instagram.com/rat.grenade/",
+   "external_url": "https://linktr.ee/RatGrenade",
+   "type": "band",
+   "genre": "Punk",
+   "city": "",
+   "descriptor": "Toronto Ska Punk",
+   "tiktok": "rat.grenade",
+   "spotify": "https://open.spotify.com/artist/6CZIReMCnRPujznjTNwEUt",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "thebandbirdcage",
+   "name": "BIRDCAGE🪶",
+   "instagram": "https://www.instagram.com/thebandbirdcage/",
+   "external_url": "https://linktr.ee/thebandbirdcage",
+   "type": "band",
+   "genre": "Rock",
+   "city": "",
+   "descriptor": "dc indie rock",
+   "tiktok": "thebandbirdcage",
+   "spotify": "https://open.spotify.com/artist/1HXEVpcdJCF94JLYZ3Vof7",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "everettisdead",
+   "name": "EVERETT",
+   "instagram": "https://www.instagram.com/everettisdead/",
+   "external_url": "https://linktr.ee/everettisdead",
+   "type": "rapper",
+   "genre": "Hip-Hop",
+   "city": "",
+   "descriptor": "NEW RAGE EDM",
+   "tiktok": "everettisdead",
+   "spotify": "https://open.spotify.com/artist/7IlGWXrKderHCtubxXt9XR?si=IvKBi6m4Tv-9nunbgU1_Hw",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "nixilnothing",
+   "name": "Nixil",
+   "instagram": "https://www.instagram.com/nixilnothing/",
+   "external_url": "https://bio.site/nixil",
+   "type": "band",
+   "genre": "Metal",
+   "city": "",
+   "descriptor": "Surrealistic black metal from Baltimore, MD",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/3ZdwxEWwj24StFoh59Af3b",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "delkojams",
+   "name": "Delko",
+   "instagram": "https://www.instagram.com/delkojams/",
+   "external_url": "https://linktr.ee/delkojams",
+   "type": "band",
+   "genre": "Rock",
+   "city": "",
+   "descriptor": "all-terrain indie rock from rhode island",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/6mHLBXRqLbE0AGWfLrCXJ4?si=_krlnnTuSayeX8svwSIUgw",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "yucasoul",
+   "name": "Yucasoul. Stephen Smith-Contreras",
+   "instagram": "https://www.instagram.com/yucasoul/",
+   "external_url": "http://yucasoul.com",
+   "type": "music artist",
+   "genre": "Jazz",
+   "city": "",
+   "descriptor": "Musician, Educator & DJ",
+   "tiktok": "",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "sensational.dj",
+   "name": "Sensational",
+   "instagram": "https://www.instagram.com/sensational.dj/",
+   "external_url": "https://linktr.ee/sensationaldj",
+   "type": "music artist",
+   "genre": "DJ",
+   "city": "Hasselt",
+   "descriptor": "DJ Duo Hasselt, Belgium",
+   "tiktok": "sensational.dj",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "tlm_pma",
+   "name": "The Last Mile",
+   "instagram": "https://www.instagram.com/tlm_pma/",
+   "external_url": "https://linktr.ee/Thelastmile",
+   "type": "band",
+   "genre": "Punk",
+   "city": "",
+   "descriptor": "Montreal HC punk band striving for light in a dark world",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/5I4hKHeEYKMauc062zloC9",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "kaiimusic",
+   "name": "KAI",
+   "instagram": "https://www.instagram.com/kaiimusic/",
+   "external_url": "https://linktr.ee/KAIIIofficial",
+   "type": "producer",
+   "genre": "Techno",
+   "city": "",
+   "descriptor": "THE FINEST TECHNO",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/3yJLaLEBeyEqQ6G6fedVad",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "manorgatesmusic",
+   "name": "Manor Gates",
+   "instagram": "https://www.instagram.com/manorgatesmusic/",
+   "external_url": "https://linktr.ee/manorgatesmusic",
+   "type": "band",
+   "genre": "Rock",
+   "city": "",
+   "descriptor": "Emo Rock Band from Columbus, OH",
+   "tiktok": "manorgatesmusic",
+   "spotify": "https://open.spotify.com/artist/47giQhveORZ4RGwbpC0XJj?si=S3Vxam7lTmmDfjFtZ4YHmg",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "connorchee",
+   "name": "Connor Chee",
+   "instagram": "https://www.instagram.com/connorchee/",
+   "external_url": "https://linktr.ee/Connorchee",
+   "type": "music artist",
+   "genre": "",
+   "city": "",
+   "descriptor": "Musician, animal lover, composer. Italian Diné. I live in Phoenix voting member",
+   "tiktok": "connorchee",
+   "spotify": "https://open.spotify.com/artist/606EAclz9bWxTVthLVELZL",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "erasecontrolband",
+   "name": "Erase Control",
+   "instagram": "https://www.instagram.com/erasecontrolband/",
+   "external_url": "https://erasecontrol.com/",
+   "type": "band",
+   "genre": "Punk",
+   "city": "Poland",
+   "descriptor": "Post-Punk",
+   "tiktok": "erasecontrolband",
+   "spotify": "https://open.spotify.com/artist/4OQQuzCkWjyGIScUV0V53K",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "hopelessromanticli",
+   "name": "Hopeless Romantic 💔",
+   "instagram": "https://www.instagram.com/hopelessromanticli/",
+   "external_url": "http://linktr.ee/horoband",
+   "type": "band",
+   "genre": "",
+   "city": "",
+   "descriptor": "Long Island",
+   "tiktok": "hopelessromanticli",
+   "spotify": "https://open.spotify.com/artist/0Fp5Y3e1vpE1cG96izEGXF?si=ocffMLRCSQmDcfjK4b5CyQ",
+   "verified_sources": [
+    "Apple Music",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "atara_ara",
+   "name": "Atara Ara",
+   "instagram": "https://www.instagram.com/atara_ara/",
+   "external_url": "https://atara-ara.com",
+   "type": "band",
+   "genre": "",
+   "city": "OC",
+   "descriptor": "Not beating the anime band allegations",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/14OyPLu62THKH6fGLtjowq?si=lm0rCWTgSXyhXoOISpnczA",
+   "verified_sources": [
+    "Instagram bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "endr_bc",
+   "name": "ENDR",
+   "instagram": "https://www.instagram.com/endr_bc/",
+   "external_url": "http://linktr.ee/Endr_bc",
+   "type": "band",
+   "genre": "Metal",
+   "city": "",
+   "descriptor": "Four piece metal band from Victoria, BC",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/6x3NG9CJDyXTGJ2CBlz3AB?si=-OOMhOOOQeGI4fWOyFGkQQ&utm_source=copy-link",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "homage.indy",
+   "name": "Hömage",
+   "instagram": "https://www.instagram.com/homage.indy/",
+   "external_url": "https://linktr.ee/homage.indy",
+   "type": "band",
+   "genre": "Rock",
+   "city": "",
+   "descriptor": "Indianapolis math rock",
+   "tiktok": "",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "harshrealmavl",
+   "name": "Harsh Realm",
+   "instagram": "https://www.instagram.com/harshrealmavl/",
+   "external_url": "https://linktr.ee/harshrealmdeathmetal",
+   "type": "music artist",
+   "genre": "Metal",
+   "city": "",
+   "descriptor": "death metal from asheville, nc",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/22T9Q75WaMA6qdMkyL7LdP",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "cvickmusic",
+   "name": "Colin Vick",
+   "instagram": "https://www.instagram.com/cvickmusic/",
+   "external_url": "http://linktr.ee/cvickmusic",
+   "type": "producer",
+   "genre": "Techno",
+   "city": "",
+   "descriptor": "House and Techno DJ",
+   "tiktok": "cvickmusic",
+   "spotify": "https://open.spotify.com/artist/52bSLQ4yKQEOFVxBrd2EEq",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "puffislove",
+   "name": "Puffislove",
+   "instagram": "https://www.instagram.com/puffislove/",
+   "external_url": "https://linktr.ee/Puffislove",
+   "type": "music artist",
+   "genre": "",
+   "city": "ATL",
+   "descriptor": "InternationalSinger",
+   "tiktok": "puffislove96",
+   "spotify": "",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "akilahnehanda",
+   "name": "Creative | Influencer | Author",
+   "instagram": "https://www.instagram.com/akilahnehanda/",
+   "external_url": "https://linktr.ee/akilahnehanda",
+   "type": "music artist",
+   "genre": "",
+   "city": "Houston Native",
+   "descriptor": "Houston Native",
+   "tiktok": "akilahnehanda",
+   "spotify": "",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "the.guilty.parties",
+   "name": "The Guilty Parties",
+   "instagram": "https://www.instagram.com/the.guilty.parties/",
+   "external_url": "https://hyperfollow.com/theguiltyparties",
+   "type": "band",
+   "genre": "Punk",
+   "city": "",
+   "descriptor": "Punk",
+   "tiktok": "distrokid",
+   "spotify": "https://open.spotify.com/artist/3tAitEGsJAfqQjExwtcRoS",
+   "verified_sources": [
+    "Apple Music",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "swellfoopband",
+   "name": "swell foop",
+   "instagram": "https://www.instagram.com/swellfoopband/",
+   "external_url": "https://linktr.ee/swellfoopband",
+   "type": "band",
+   "genre": "Rock",
+   "city": "",
+   "descriptor": "nonbinary girl indie rock",
+   "tiktok": "swellfoopband",
+   "spotify": "https://open.spotify.com/artist/5zQi16UXlsQxpqeIOYBu7r?si=oNy39sntTMqeejDZ_bhMcA",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "heir_to_nothing",
+   "name": "Heir To Nothing",
+   "instagram": "https://www.instagram.com/heir_to_nothing/",
+   "external_url": "https://linktr.ee/heir_to_nothing",
+   "type": "band",
+   "genre": "Metal",
+   "city": "",
+   "descriptor": "Melodic metal band based out of Denver, Colorado",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/1zQU1yT2HM1wSXKVMNWPgJ?si=s0H8i_MrQ3aTigS3vz1RAQ",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "louisethomas_music",
+   "name": "Louise Thomas",
+   "instagram": "https://www.instagram.com/louisethomas_music/",
+   "external_url": "https://linktr.ee/louisethomasmusic",
+   "type": "singer / songwriter",
+   "genre": "Folk",
+   "city": "",
+   "descriptor": "Indie-Folk singer songwriter from Brittany",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/0PUo7ryl2CVux3u309f2TD",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "asktherevelator",
+   "name": "The Revelator",
+   "instagram": "https://www.instagram.com/asktherevelator/",
+   "external_url": "http://linktr.ee/asktherevelator",
+   "type": "music artist",
+   "genre": "Rock",
+   "city": "",
+   "descriptor": "San Francisco’s indie-rock soothsayers",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/6w1fuAeAxwKWocPmiTfWQI",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "surnamessurnames",
+   "name": "Surnames",
+   "instagram": "https://www.instagram.com/surnamessurnames/",
+   "external_url": "http://linktr.ee/surnamesmusic",
+   "type": "band",
+   "genre": "Indie",
+   "city": "",
+   "descriptor": "jean jacket indie pop",
+   "tiktok": "surnamesmusic",
+   "spotify": "https://open.spotify.com/artist/3uzjlqdloSLtR99mWnrIlu?si=WVOr0mcCSBys1pZYmgLIIw",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "poncethebandct",
+   "name": "¡Ponce!",
+   "instagram": "https://www.instagram.com/poncethebandct/",
+   "external_url": "https://linktr.ee/weareponce",
+   "type": "band",
+   "genre": "",
+   "city": "",
+   "descriptor": "We are the emo band that wears yellow: https",
+   "tiktok": "weareponce",
+   "spotify": "https://open.spotify.com/artist/5uBiypu5Q4cK3CpTluX1Z1",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "luvvtige",
+   "name": "luvvtige",
+   "instagram": "https://www.instagram.com/luvvtige/",
+   "external_url": "https://linktr.ee/luvvtige",
+   "type": "producer",
+   "genre": "Production",
+   "city": "",
+   "descriptor": "Krach DJ",
+   "tiktok": "luvvtige",
+   "spotify": "https://open.spotify.com/artist/0XkCUVfPVLOUeotjONPACB?si=VKxnrs17Qa6oIW-ZiTim0w",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "TikTok bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "vanto_mancuso_ofc",
+   "name": "Electronic DJ & Producer Duo",
+   "instagram": "https://www.instagram.com/vanto_mancuso_ofc/",
+   "external_url": "https://linktr.ee/vantoemancuso",
+   "type": "producer",
+   "genre": "Techno",
+   "city": "Switzerland",
+   "descriptor": "Vanto & Mancuso",
+   "tiktok": "vantoemancuso_ofc",
+   "spotify": "https://open.spotify.com/artist/5vC9c1MXI4brLv3o9Z4C6P",
+   "verified_sources": [
+    "Instagram bio",
+    "linktr.ee"
+   ]
+  },
+  {
+   "handle": "haveyouheardus",
+   "name": "Uncle Roy & Spice!",
+   "instagram": "https://www.instagram.com/haveyouheardus/",
+   "external_url": "http://uncleroyandspice.com",
+   "type": "music artist",
+   "genre": "",
+   "city": "ATX",
+   "descriptor": "Duo from D.C, based in ATX",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/4yCb6bwU63rlbMxQrX68dP?si=lBGvh5SaTuqJdetkEc2J5g",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "djtandyofficial",
+   "name": "Aaron Roche",
+   "instagram": "https://www.instagram.com/djtandyofficial/",
+   "external_url": "https://linktr.ee/DJTandy",
+   "type": "music artist",
+   "genre": "DJ",
+   "city": "",
+   "descriptor": "DJ Tandy",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/15YIOOohO4nIjeaJOBw0yS",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "karinasmusic",
+   "name": "K A R I N A",
+   "instagram": "https://www.instagram.com/karinasmusic/",
+   "external_url": "https://linktr.ee/karinasmusic",
+   "type": "singer-songwriter",
+   "genre": "",
+   "city": "",
+   "descriptor": "Nashville",
+   "tiktok": "karinasmusic",
+   "spotify": "https://open.spotify.com/artist/2mAhal3UReKWofqliitts1?si=2LR9sbWHSSOwIiizjIoc6w",
+   "verified_sources": [
+    "Apple Music",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "driddickmusic",
+   "name": "D Riddick",
+   "instagram": "https://www.instagram.com/driddickmusic/",
+   "external_url": "https://linktr.ee/DRIDDICK",
+   "type": "music artist",
+   "genre": "Hip-Hop",
+   "city": "",
+   "descriptor": "Christian Hip-Hop Artist",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/0Q6VFs5LFRjY42zvUmYRVx?si=JYQ68G8ZSSK5SaGmN3j8jQ",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "sambrothersmusic",
+   "name": "Sam Brothers",
+   "instagram": "https://www.instagram.com/sambrothersmusic/",
+   "external_url": "http://www.sambrothers.co.uk/live",
+   "type": "music artist",
+   "genre": "Folk",
+   "city": "",
+   "descriptor": "Folk and Blues from The UK",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/1kf4OVpb3jF4zcZHKJIN5x",
+   "verified_sources": [
+    "Instagram bio",
+    "SoundCloud"
+   ]
+  },
+  {
+   "handle": "surpriseprivilege",
+   "name": "Surprise Privilege ~ Cody",
+   "instagram": "https://www.instagram.com/surpriseprivilege/",
+   "external_url": "http://linktr.ee/surpriseprivilege",
+   "type": "band",
+   "genre": "Punk",
+   "city": "",
+   "descriptor": "san francisco punk band",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/0zj204gA3fbYlvc0ukJtiV",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "mongemusik",
+   "name": "MONGE",
+   "instagram": "https://www.instagram.com/mongemusik/",
+   "external_url": "https://linktr.ee/mongemusic",
+   "type": "music artist",
+   "genre": "Production",
+   "city": "",
+   "descriptor": "DJ & Producer",
+   "tiktok": "mongemusik",
+   "spotify": "",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "divsverse",
+   "name": "D I V",
+   "instagram": "https://www.instagram.com/divsverse/",
+   "external_url": "https://linktr.ee/divsings",
+   "type": "music artist",
+   "genre": "Soul",
+   "city": "",
+   "descriptor": "creating music for and from the soul",
+   "tiktok": "divs.verse",
+   "spotify": "https://open.spotify.com/artist/7HjUG4ArXVvYiCFywWLqXp?si=S774ukH8TwOS92dOM-THpg",
+   "verified_sources": [
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "_red_birds_",
+   "name": "Red Birds",
+   "instagram": "https://www.instagram.com/_red_birds_/",
+   "external_url": "http://linktr.ee/red.birds",
+   "type": "music artist",
+   "genre": "Folk",
+   "city": "",
+   "descriptor": "Indie folk",
+   "tiktok": "_red_birds_",
+   "spotify": "https://open.spotify.com/artist/2lfC8K4rBKbZqnV66VyOzi?si=PpHD0j1-Rn6Z-eeeg_3HlQ",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "TikTok bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "austinandthepowers",
+   "name": "Austin and The Powers",
+   "instagram": "https://www.instagram.com/austinandthepowers/",
+   "external_url": "https://linktr.ee/austinandthepowers",
+   "type": "band",
+   "genre": "Rock",
+   "city": "",
+   "descriptor": "Indie Vibe Rock band",
+   "tiktok": "austinandthepowers",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "__aqua__x",
+   "name": "AQUA-X",
+   "instagram": "https://www.instagram.com/__aqua__x/",
+   "external_url": "https://linktr.ee/aquax.music",
+   "type": "techno artist",
+   "genre": "Techno",
+   "city": "",
+   "descriptor": "𓆩 𓆪 HARD TECHNO BADDIE 𓆩 𓆪",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/3bpwrAjReQ5GOxNgJWGNNo?si=MgGQS57dQjqqGVZpKqP0cA",
+   "verified_sources": [
+    "Instagram bio",
+    "SoundCloud"
+   ]
+  },
+  {
+   "handle": "naomirenaesingz",
+   "name": "Naomi Renae 🥭",
+   "instagram": "https://www.instagram.com/naomirenaesingz/",
+   "external_url": "https://linktr.ee/NaomiRenae",
+   "type": "music artist",
+   "genre": "",
+   "city": "Long Beach",
+   "descriptor": "the world is yours . Long Beach, CA",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/1nAnLCDe5lcmQAXHFhTyDr?si=8VLGmKQnTkOs7VUVssiHBQ",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "linktr.ee"
+   ]
+  },
+  {
+   "handle": "melixxamusic",
+   "name": "MELIXXA🎵",
+   "instagram": "https://www.instagram.com/melixxamusic/",
+   "external_url": "http://melixxa.com",
+   "type": "music artist",
+   "genre": "Production",
+   "city": "",
+   "descriptor": "Singer Writer Producer Musician Dancer",
+   "tiktok": "",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "melixxa.com"
+   ]
+  },
+  {
+   "handle": "drewfoustmusic",
+   "name": "Drew Foust",
+   "instagram": "https://www.instagram.com/drewfoustmusic/",
+   "external_url": "http://drewfoustmusic.com",
+   "type": "singer / songwriter",
+   "genre": "Soul",
+   "city": "",
+   "descriptor": "Fresh Southern Soul N’ Roll",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/7enMAKmPy57r3E6He9IgWE?si=E-qK6b9tRPetEGm2w4--oA",
+   "verified_sources": [
+    "Instagram bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "dj.osis",
+   "name": "O S I S",
+   "instagram": "https://www.instagram.com/dj.osis/",
+   "external_url": "https://linktr.ee/djosis",
+   "type": "producer",
+   "genre": "Production",
+   "city": "",
+   "descriptor": "Musical Vibe Curator",
+   "tiktok": "djosisofficial",
+   "spotify": "https://open.spotify.com/artist/4qRPgXJz2zYa4Rg5DDyjgO",
+   "verified_sources": [
+    "Apple Music",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "myxa.band",
+   "name": "MYXA",
+   "instagram": "https://www.instagram.com/myxa.band/",
+   "external_url": "https://linktr.ee/myxa.band",
+   "type": "rapper",
+   "genre": "Hip-Hop",
+   "city": "",
+   "descriptor": "一 trip hop from Seattle",
+   "tiktok": "myxa.band",
+   "spotify": "https://open.spotify.com/artist/2okgdvw7847KU275gEj4IB?si=qaeNoVvvSfS2GHm2Y1AUWQ",
+   "verified_sources": [
+    "Apple Music",
+    "TikTok bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "nekrotik.band",
+   "name": "NËKROTIK",
+   "instagram": "https://www.instagram.com/nekrotik.band/",
+   "external_url": "https://linktr.ee/Nekrotik.band",
+   "type": "band",
+   "genre": "",
+   "city": "",
+   "descriptor": "METALLIC BRUTALITY",
+   "tiktok": "nekrotik.band",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "TikTok bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "fugattaofficial",
+   "name": "FugattaOfficial",
+   "instagram": "https://www.instagram.com/fugattaofficial/",
+   "external_url": "http://www.fugatta.com.mx",
+   "type": "band",
+   "genre": "Metal",
+   "city": "",
+   "descriptor": "Symphonic Power Metal",
+   "tiktok": "",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "fugatta.com.mx"
+   ]
+  },
+  {
+   "handle": "patricksmithsax",
+   "name": "Patrick Smith",
+   "instagram": "https://www.instagram.com/patricksmithsax/",
+   "external_url": "https://youtu.be/jxf1OlqBrfo?si=a25_jH9WmxjSS2mI",
+   "type": "music artist",
+   "genre": "",
+   "city": "Toronto.",
+   "descriptor": "Saxophonist and Woodwinds",
+   "tiktok": "patricksmithsax",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "40reps_the_band",
+   "name": "40REPS",
+   "instagram": "https://www.instagram.com/40reps_the_band/",
+   "external_url": "https://linktr.ee/40reps",
+   "type": "band",
+   "genre": "Punk",
+   "city": "",
+   "descriptor": "Average Melodic Post Punk band from Lakeside, VA",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/2HWKLxhrDGEU0tcUjfp1ak",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "rocky_neal5",
+   "name": "Rocky Neal✊🏾❤️💎",
+   "instagram": "https://www.instagram.com/rocky_neal5/",
+   "external_url": "https://linktr.ee/rockyneal?utm_source=linktree_profile_share&ltsid=c4c7d593-21d9-48f1-9c42-483abc32090c",
+   "type": "music artist",
+   "genre": "",
+   "city": "",
+   "descriptor": "SUBSCRIBE TO MY YOUTUBE CHANNEL",
+   "tiktok": "rockyneal5",
+   "spotify": "https://open.spotify.com/artist/0MP58FIbi8HPoGK6POckl6?si=WgOLSD-cTUmwo_Pgs9dlFQ",
+   "verified_sources": [
+    "Apple Music",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "praddtechno",
+   "name": "PRÅDD",
+   "instagram": "https://www.instagram.com/praddtechno/",
+   "external_url": "https://linktr.ee/PRADDTechno",
+   "type": "producer",
+   "genre": "Techno",
+   "city": "",
+   "descriptor": "Techno DJ, Producer",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/4JLpBGvQHIM501o9HuSVHx",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "waywardjerry",
+   "name": "Wayward Jerry",
+   "instagram": "https://www.instagram.com/waywardjerry/",
+   "external_url": "http://linktr.ee/waywardjerry",
+   "type": "music artist",
+   "genre": "Country",
+   "city": "",
+   "descriptor": "Country Fiddler",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/6imza4hsN5cBy0kAjWn031?si=8WCKv37lQIeGmFS48ddkag",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "shameia.crawford",
+   "name": "Shameia Crawford",
+   "instagram": "https://www.instagram.com/shameia.crawford/",
+   "external_url": "https://linktr.ee/ShameiaCrawford",
+   "type": "band",
+   "genre": "",
+   "city": "",
+   "descriptor": "ATLANTA Recording Artist-Jingle Writer-Actress-Degreed- MUSIC IN BIO",
+   "tiktok": "shameiacrawford",
+   "spotify": "",
+   "verified_sources": [
+    "Apple Music",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "iwasoncesqueamish",
+   "name": "SQUEAMISH",
+   "instagram": "https://www.instagram.com/iwasoncesqueamish/",
+   "external_url": "http://linktr.ee/sqmsh",
+   "type": "band",
+   "genre": "Punk",
+   "city": "",
+   "descriptor": "ATL PUNK",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/3NcuTuRPlATLI6nLCy3ByT",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "ardennes_official",
+   "name": "Ardennes",
+   "instagram": "https://www.instagram.com/ardennes_official/",
+   "external_url": "https://linktr.ee/ardennesofficial",
+   "type": "band",
+   "genre": "Metal",
+   "city": "",
+   "descriptor": "Heavy Power Metal",
+   "tiktok": "ardennesmusic",
+   "spotify": "https://open.spotify.com/artist/2E5r0e53HHNK413aFBjULB?si=8qszpaSvSAeu8vNcItxWvA",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "TikTok bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "vogia_ofc",
+   "name": "Vogia_ofc",
+   "instagram": "https://www.instagram.com/vogia_ofc/",
+   "external_url": "https://linktr.ee/vogia_ofc",
+   "type": "producer",
+   "genre": "Production",
+   "city": "",
+   "descriptor": "DJ & Producer",
+   "tiktok": "dvogia",
+   "spotify": "https://open.spotify.com/artist/3sJ2oD08YPJcX6QHcdYIPl",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "smrn.wav",
+   "name": "SMRN",
+   "instagram": "https://www.instagram.com/smrn.wav/",
+   "external_url": "https://linktr.ee/smrn.mgmt",
+   "type": "music artist",
+   "genre": "",
+   "city": "",
+   "descriptor": "blr popstar",
+   "tiktok": "smar.a.n",
+   "spotify": "https://open.spotify.com/artist/5KZPEXvVAxivOQ0dZQ9KMd",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "malmequer77",
+   "name": "Malmequer",
+   "instagram": "https://www.instagram.com/malmequer77/",
+   "external_url": "https://linktr.ee/malmequer77",
+   "type": "music artist",
+   "genre": "Punk",
+   "city": "Berlin",
+   "descriptor": "Brazilian DIY punk rock",
+   "tiktok": "malmequer777",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "bigeomusic",
+   "name": "Bigëo",
+   "instagram": "https://www.instagram.com/bigeomusic/",
+   "external_url": "https://flow.page/bigeo",
+   "type": "music artist",
+   "genre": "Techno",
+   "city": "",
+   "descriptor": "Artist, Producer, DJ",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/2YdW6dmWu7exQBo9oiI5E1?si=jWQX0_xqRWK7js8JrNcr0w",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "the_black_rain_band",
+   "name": "Black Rain",
+   "instagram": "https://www.instagram.com/the_black_rain_band/",
+   "external_url": "http://www.linktr.ee/black_rain",
+   "type": "band",
+   "genre": "Punk",
+   "city": "",
+   "descriptor": "Dark Aggressive Northern Post Punk",
+   "tiktok": "",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "gvb__x",
+   "name": "GVBX",
+   "instagram": "https://www.instagram.com/gvb__x/",
+   "external_url": "https://linktr.ee/gvb__x",
+   "type": "music artist",
+   "genre": "",
+   "city": "",
+   "descriptor": "Hardstyle x Rawstyle",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/0926x03dyk7aQOBNzQJW9f",
+   "verified_sources": [
+    "Apple Music",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "boy.from.lagos",
+   "name": "boy.from.lagos",
+   "instagram": "https://www.instagram.com/boy.from.lagos/",
+   "external_url": "http://linktr.ee/boyfromlagos",
+   "type": "DJ / producer",
+   "genre": "Production",
+   "city": "",
+   "descriptor": "Afropolitan Genre- Bleending DJ",
+   "tiktok": "",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "linktr.ee"
+   ]
+  },
+  {
+   "handle": "templar.band",
+   "name": "TEMPLAR",
+   "instagram": "https://www.instagram.com/templar.band/",
+   "external_url": "https://linktr.ee/templarswe",
+   "type": "metal artist",
+   "genre": "Metal",
+   "city": "",
+   "descriptor": "Stockholm Heavy Metal",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/0vLSQBRzL2OmTaWnEHPAhv",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "thesylviaplatters",
+   "name": "the sylvia platters",
+   "instagram": "https://www.instagram.com/thesylviaplatters/",
+   "external_url": "https://linktr.ee/thesylviaplatters",
+   "type": "band",
+   "genre": "Indie",
+   "city": "",
+   "descriptor": "janglepop",
+   "tiktok": "sylvia.platters",
+   "spotify": "https://open.spotify.com/artist/0QZhUa2i81fuppXatvcXCO?si=K3DDNeg0TjO3ygGsMPzcYQ",
+   "verified_sources": [
+    "Apple Music",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "syrynofficial",
+   "name": "SYRYN",
+   "instagram": "https://www.instagram.com/syrynofficial/",
+   "external_url": "https://linktr.ee/syrynofficial",
+   "type": "band",
+   "genre": "Metal",
+   "city": "",
+   "descriptor": "Western Canadian Power Metal",
+   "tiktok": "syrynofficial",
+   "spotify": "https://open.spotify.com/artist/71n9QTzVlbMW3O2p9xOMkT?si=rHaMlZCxQYe7dbCSAuWPGg",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "amandakeeleymusic",
+   "name": "Amanda Keeley | Soulful Indie Folk Singer Songwriter",
+   "instagram": "https://www.instagram.com/amandakeeleymusic/",
+   "external_url": "http://www.amandakeeley.ca",
+   "type": "singer / songwriter",
+   "genre": "Rock",
+   "city": "",
+   "descriptor": "Canadian Indie Folk",
+   "tiktok": "amandakeeleymusic",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "alancharmer",
+   "name": "Alan Charmer",
+   "instagram": "https://www.instagram.com/alancharmer/",
+   "external_url": "https://linktr.ee/alancharmer",
+   "type": "music artist",
+   "genre": "DJ",
+   "city": "",
+   "descriptor": "",
+   "tiktok": "alancharmer",
+   "spotify": "https://open.spotify.com/artist/1dKkHpzVx4jaxX9sIDmgfs?si=nxKsnwT0ScCXO3xEa0NvUA",
+   "verified_sources": [
+    "Apple Music",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "fxtrtband",
+   "name": "foxtrot without vowels",
+   "instagram": "https://www.instagram.com/fxtrtband/",
+   "external_url": "https://linktr.ee/fxtrtband",
+   "type": "band",
+   "genre": "Rock",
+   "city": "",
+   "descriptor": "SG dudes play Math Rock",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/1wzRf26bl78RoiRN6DVeJF?si=AE9lxgOeRZSyoDkFbdi7kw",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "YouTube",
+    "linktr.ee"
+   ]
+  },
+  {
+   "handle": "charliespot",
+   "name": "Charlie Spot",
+   "instagram": "https://www.instagram.com/charliespot/",
+   "external_url": "https://linktr.ee/charliespot",
+   "type": "music artist",
+   "genre": "House",
+   "city": "",
+   "descriptor": "Latin Afro House",
+   "tiktok": "",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "linktr.ee"
+   ]
+  },
+  {
+   "handle": "saintsonnysanders",
+   "name": "Saint Sonny Sanders",
+   "instagram": "https://www.instagram.com/saintsonnysanders/",
+   "external_url": "https://linktr.ee/Saintsonnysanders",
+   "type": "band",
+   "genre": "Rock",
+   "city": "",
+   "descriptor": "ATX Indie Rock Darling",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/7sJDa4kWYguWIggpr0glsR",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "musicbyvibrant",
+   "name": "Vibrant",
+   "instagram": "https://www.instagram.com/musicbyvibrant/",
+   "external_url": "https://linktr.ee/musicbyvibrant",
+   "type": "producer",
+   "genre": "Production",
+   "city": "",
+   "descriptor": "DnB DJ & Producer from Vienna",
+   "tiktok": "musicbyvibrant",
+   "spotify": "https://open.spotify.com/artist/0b4zPRNDHDSPnzNrHOF0We?si=MlPYmlC9S2yJVLB4L7sR2w",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "yana.dubov",
+   "name": "YANA",
+   "instagram": "https://www.instagram.com/yana.dubov/",
+   "external_url": "https://linktr.ee/yana.dubov",
+   "type": "music artist",
+   "genre": "DJ",
+   "city": "Manchester",
+   "descriptor": "Dancer",
+   "tiktok": "yana.dubov",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "YouTube",
+    "linktr.ee"
+   ]
+  },
+  {
+   "handle": "kostnateni",
+   "name": "Kostnatění",
+   "instagram": "https://www.instagram.com/kostnateni/",
+   "external_url": "https://linktr.ee/kostnateni",
+   "type": "music artist",
+   "genre": "",
+   "city": "",
+   "descriptor": "AVANT-BLACK INSANITY",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/6iVi499bjNW2gQqCYDHf54",
+   "verified_sources": [
+    "Apple Music",
+    "linktr.ee"
+   ]
+  },
+  {
+   "handle": "acesoundz",
+   "name": "Big Ace 🏆",
+   "instagram": "https://www.instagram.com/acesoundz/",
+   "external_url": "http://solo.to/acesoundz",
+   "type": "producer",
+   "genre": "Production",
+   "city": "",
+   "descriptor": "Music Producer Audio Engineer Artist",
+   "tiktok": "",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "solo.to"
+   ]
+  },
+  {
+   "handle": "gemaemoone",
+   "name": "Moone",
+   "instagram": "https://www.instagram.com/gemaemoone/",
+   "external_url": "https://linktr.ee/moone",
+   "type": "music artist",
+   "genre": "DJ",
+   "city": "",
+   "descriptor": "Abidjan 𖦹",
+   "tiktok": "",
+   "spotify": "",
+   "verified_sources": [
+    "Apple Music",
+    "SoundCloud"
+   ]
+  },
+  {
+   "handle": "symba_j",
+   "name": "symba_j",
+   "instagram": "https://www.instagram.com/symba_j/",
+   "external_url": "https://linktr.ee/SymbaJ",
+   "type": "producer",
+   "genre": "Production",
+   "city": "",
+   "descriptor": "Member of",
+   "tiktok": "symba_j",
+   "spotify": "https://open.spotify.com/artist/0fOnKfbue3wQHcR58RpFxh?autoplay=true",
+   "verified_sources": [
+    "Apple Music",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "pocamadreband",
+   "name": "Poca Madre",
+   "instagram": "https://www.instagram.com/pocamadreband/",
+   "external_url": "https://linktr.ee/pocamadre",
+   "type": "band",
+   "genre": "Rock",
+   "city": "",
+   "descriptor": "Indie rock band from Phoenix, AZ",
+   "tiktok": "pocamadreband",
+   "spotify": "https://open.spotify.com/artist/1jNcHT6SI7iOIfLW1aSHid",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "dj_naynay",
+   "name": "NayNay",
+   "instagram": "https://www.instagram.com/dj_naynay/",
+   "external_url": "https://linktr.ee/dj_naynay",
+   "type": "DJ",
+   "genre": "DJ",
+   "city": "",
+   "descriptor": "International DJ Melbourne",
+   "tiktok": "dj_nay_nay",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "tatsugrl",
+   "name": "DIONJALA 🪶",
+   "instagram": "https://www.instagram.com/tatsugrl/",
+   "external_url": "https://dionjala.com",
+   "type": "music artist",
+   "genre": "",
+   "city": "",
+   "descriptor": "GRAVITY - out now",
+   "tiktok": "dionjalamusic",
+   "spotify": "https://open.spotify.com/artist/40A7nh9BXIGWp9bKoAzW3h",
+   "verified_sources": [
+    "Apple Music",
+    "TikTok bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "somebodyelseband",
+   "name": "Somebody Else",
+   "instagram": "https://www.instagram.com/somebodyelseband/",
+   "external_url": "https://linktr.ee/somebodyelsefwtx",
+   "type": "band",
+   "genre": "Rock",
+   "city": "",
+   "descriptor": "rock n roll",
+   "tiktok": "somebodyelseband",
+   "spotify": "https://open.spotify.com/artist/4Nc6i7kxM7AJhLwDvxlo6w",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "telemetry_band",
+   "name": "TELEMETRY",
+   "instagram": "https://www.instagram.com/telemetry_band/",
+   "external_url": "https://linktr.ee/Telemetryband",
+   "type": "band",
+   "genre": "Soul",
+   "city": "",
+   "descriptor": "Dark Post Punk for the eclectic soul",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/6HzN5Ljfj7GmNpsVV6VvOc",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "lysisofficial",
+   "name": "LÝSIS | melodic death metal/metalcore",
+   "instagram": "https://www.instagram.com/lysisofficial/",
+   "external_url": "https://linktr.ee/Lysisband",
+   "type": "band",
+   "genre": "",
+   "city": "Falun",
+   "descriptor": "Where heavy meets healing",
+   "tiktok": "lysisofficial",
+   "spotify": "https://open.spotify.com/artist/0UXLGDPnJDKx4YImhJMezv",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "postheavenofficial",
+   "name": "Post Heaven",
+   "instagram": "https://www.instagram.com/postheavenofficial/",
+   "external_url": "https://linktr.ee/postheavenofficial",
+   "type": "band",
+   "genre": "Metal",
+   "city": "",
+   "descriptor": "DARK LORDS OF DEATH METAL",
+   "tiktok": "postheavenofficial",
+   "spotify": "https://open.spotify.com/artist/2MAGC2Ja0QAYo9GTq3rLIM?si=gFMxlpMESC2AjuiB1GoCrA",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "zakiyaharmony",
+   "name": "Zakiya Harmony",
+   "instagram": "https://www.instagram.com/zakiyaharmony/",
+   "external_url": "http://zakiyaharmony.com",
+   "type": "singer / songwriter",
+   "genre": "",
+   "city": "Atlanta",
+   "descriptor": "Singer",
+   "tiktok": "",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "zakiyaharmony.com"
+   ]
+  },
+  {
+   "handle": "iam.antunes",
+   "name": "ANTUNES",
+   "instagram": "https://www.instagram.com/iam.antunes/",
+   "external_url": "https://linktr.ee/iamantunes",
+   "type": "producer",
+   "genre": "R&B",
+   "city": "",
+   "descriptor": "Producer DJ",
+   "tiktok": "iam.antunes",
+   "spotify": "https://open.spotify.com/artist/31Wj9ZG8q19P6oHfnaIt5u?si=mKV9rdgjSsqQXy2A9Bgk8A",
+   "verified_sources": [
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "grimomenband",
+   "name": "Grim Omen",
+   "instagram": "https://www.instagram.com/grimomenband/",
+   "external_url": "http://linktr.ee/grimomen",
+   "type": "band",
+   "genre": "Metal",
+   "city": "",
+   "descriptor": "Sacramento",
+   "tiktok": "grimomenband",
+   "spotify": "https://open.spotify.com/artist/1WCBjTKBcKCRMdee1fiGC1",
+   "verified_sources": [
+    "Apple Music",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "maxdavey_",
+   "name": "Max Davey",
+   "instagram": "https://www.instagram.com/maxdavey_/",
+   "external_url": "https://linktr.ee/maxdavey",
+   "type": "music artist",
+   "genre": "Folk",
+   "city": "",
+   "descriptor": "Philly Folk",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/05cUhyi7zuXl5ztxPuNNfE",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "tsenatemusic",
+   "name": "TSENATE",
+   "instagram": "https://www.instagram.com/tsenatemusic/",
+   "external_url": "https://linktr.ee/tsenatemusic",
+   "type": "music artist",
+   "genre": "",
+   "city": "Naarm",
+   "descriptor": "Naarm, Melbourne",
+   "tiktok": "tsenate",
+   "spotify": "https://open.spotify.com/artist/33E3nm9C8J2L3SCvywILPE",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "ecotoneband",
+   "name": "Ecotone",
+   "instagram": "https://www.instagram.com/ecotoneband/",
+   "external_url": "https://linktr.ee/EcotoneOfficial",
+   "type": "band",
+   "genre": "Rock",
+   "city": "",
+   "descriptor": "Indigenous Indie Rock Band from",
+   "tiktok": "ecotoneband",
+   "spotify": "https://open.spotify.com/artist/2HShx7R2njOJsDviJf9pQn",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "eyeletmd",
+   "name": "Eyelet",
+   "instagram": "https://www.instagram.com/eyeletmd/",
+   "external_url": "https://linktr.ee/eyelet",
+   "type": "band",
+   "genre": "",
+   "city": "",
+   "descriptor": "Screamo band from Maryland",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/07KqlFZozlBforlhkomHgN",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "stefaniolima",
+   "name": "STEFANIO LIMA| CAPEVERDEAN 🇨🇻",
+   "instagram": "https://www.instagram.com/stefaniolima/",
+   "external_url": "https://linktr.ee/stefaniolima",
+   "type": "DJ / producer",
+   "genre": "Production",
+   "city": "Rotterdam",
+   "descriptor": "DJ & Music Producer",
+   "tiktok": "stefaniolima",
+   "spotify": "https://open.spotify.com/artist/1HnvaTsjAw8TKQZu4WMgYw?si=-745JGHbR9a6M03I3pDAUA",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "djhollowbase",
+   "name": "dj hollowbase",
+   "instagram": "https://www.instagram.com/djhollowbase/",
+   "external_url": "https://linktr.ee/djhollowbase",
+   "type": "producer",
+   "genre": "Production",
+   "city": "",
+   "descriptor": "DJ & Producer",
+   "tiktok": "djhollowbase",
+   "spotify": "https://open.spotify.com/artist/3sr10DC6Y3yyAb2x6RvquF?si=7ZvvWRrUSuOWIR_HxlhVtw",
+   "verified_sources": [
+    "Instagram bio",
+    "SoundCloud",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "noahruttan",
+   "name": "Noah Ruttan",
+   "instagram": "https://www.instagram.com/noahruttan/",
+   "external_url": "https://linktr.ee/NoahRuttanMusic",
+   "type": "singer / songwriter",
+   "genre": "Country",
+   "city": "",
+   "descriptor": "Country",
+   "tiktok": "noah.ruttan",
+   "spotify": "https://open.spotify.com/artist/5ouDwl2Pe2QGJed1a1eTzb",
+   "verified_sources": [
+    "Apple Music",
+    "TikTok bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "6cylindersband",
+   "name": "6 Cylinders",
+   "instagram": "https://www.instagram.com/6cylindersband/",
+   "external_url": "https://linktr.ee/6_cylinders_music",
+   "type": "band",
+   "genre": "Jazz",
+   "city": "",
+   "descriptor": "LA Indie Rock",
+   "tiktok": "",
+   "spotify": "https://open.spotify.com/artist/1AbU6OsdUAXL9zceWG1ckm",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "thelousekateers",
+   "name": "The Lousekateers",
+   "instagram": "https://www.instagram.com/thelousekateers/",
+   "external_url": "https://thelousekateers.bandcamp.com",
+   "type": "band",
+   "genre": "Punk",
+   "city": "",
+   "descriptor": "Punk Rock",
+   "tiktok": "",
+   "spotify": "",
+   "verified_sources": [
+    "Instagram bio",
+    "youtube.com"
+   ]
+  },
+  {
+   "handle": "scarab_official",
+   "name": "Scarab",
+   "instagram": "https://www.instagram.com/scarab_official/",
+   "external_url": "https://linktr.ee/scarabegyptofficial",
+   "type": "music artist",
+   "genre": "Metal",
+   "city": "",
+   "descriptor": "SCARAB 𓆣",
+   "tiktok": "scarab.official.eg",
+   "spotify": "https://open.spotify.com/artist/1FJcBa1k4iWsMsj0FYZGF4",
+   "verified_sources": [
+    "Apple Music",
+    "TikTok bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "terrafloraband",
+   "name": "Terra Flora",
+   "instagram": "https://www.instagram.com/terrafloraband/",
+   "external_url": "https://linktr.ee/terrafloraband",
+   "type": "band",
+   "genre": "Rock",
+   "city": "",
+   "descriptor": "philly indie earth rock band",
+   "tiktok": "terrafloraband",
+   "spotify": "https://open.spotify.com/artist/0YmVK4RdMdmIrmvpEFcUlO",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "TikTok bio",
+    "YouTube"
+   ]
+  },
+  {
+   "handle": "djeden.kmp",
+   "name": "Dj Eden",
+   "instagram": "https://www.instagram.com/djeden.kmp/",
+   "external_url": "https://linktr.ee/DJEDEN.MUSIC",
+   "type": "music artist",
+   "genre": "Production",
+   "city": "Paris",
+   "descriptor": "Paris",
+   "tiktok": "djeden.kizomba",
+   "spotify": "https://open.spotify.com/artist/3cITmfgifFLopotKbfBbli",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio"
+   ]
+  },
+  {
+   "handle": "falsecape",
+   "name": "False Cape",
+   "instagram": "https://www.instagram.com/falsecape/",
+   "external_url": "https://linktr.ee/falsecape",
+   "type": "music artist",
+   "genre": "Punk",
+   "city": "",
+   "descriptor": "Alternative Punk",
+   "tiktok": "falsecape",
+   "spotify": "https://open.spotify.com/artist/4EYTToQIeaJSDFtfr5uXJw?si=wnEBKhjpQ3C6IM-iJYUA4A",
+   "verified_sources": [
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  },
+  {
+   "handle": "_xofleur",
+   "name": "xoFleur",
+   "instagram": "https://www.instagram.com/_xofleur/",
+   "external_url": "https://linktr.ee/_xofleur",
+   "type": "producer",
+   "genre": "Production",
+   "city": "",
+   "descriptor": "PDX Producer",
+   "tiktok": "_xofleur",
+   "spotify": "https://open.spotify.com/artist/1kA7blpm7c3pT1CyowKxoI?si=OZ5nhnP6SRGmV7Qp67aKnA",
+   "verified_sources": [
+    "Apple Music",
+    "Instagram bio",
+    "TikTok bio"
+   ]
+  }
+ ]
+}

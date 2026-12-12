@@ -19,7 +19,7 @@ from zoneinfo import ZoneInfo
 
 import yaml
 
-from . import design, generate
+from . import design, generate, hosting
 from .buffer import Buffer, build_create_post_input, url_asset
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -57,11 +57,15 @@ def media_mode(cfg) -> str:
     return (cfg.get("buffer", {}).get("media_mode") or "url").strip().lower()
 
 
+def media_host(cfg) -> str | None:
+    return (cfg.get("buffer", {}).get("media_host") or "").strip().lower() or None
+
+
 def slot_needs_upload(cfg, slot: str) -> bool:
     """True when the slot's media is local files and the configured Buffer mode cannot
     post local files (URL mode). Calendar media is hosted by URL, so it never needs
     an upload; in upload mode every slot can post."""
-    return slot in GENERATED_SLOTS and media_mode(cfg) == "url"
+    return slot in GENERATED_SLOTS and media_mode(cfg) == "url" and not media_host(cfg)
 
 
 def output_key(o) -> str:
@@ -95,6 +99,30 @@ def slot_done(state, day: str, slot: str) -> bool:
     return False
 
 
+def max_late(cfg) -> int:
+    return int(cfg.get("max_late_minutes", 120))
+
+
+def in_season(cfg, d: date) -> bool:
+    """Posting runs from start_date through end_date (the 365-day loop) unless extended."""
+    start = date.fromisoformat(str(cfg.get("start_date", "2000-01-01")))
+    end = date.fromisoformat(str(cfg["end_date"])) if cfg.get("end_date") else None
+    return d >= start and (end is None or d <= end)
+
+
+def channel_feed_posts(state, day: str, network: str) -> int:
+    """Live feed outputs (stories excluded) already posted to one network on one day."""
+    n = 0
+    for p in state.get("posts", []):
+        if p.get("date") != day or p.get("dry_run"):
+            continue
+        for k in p.get("outputs_done") or []:
+            net, _, typ = k.partition("/")
+            if net == network and typ != "story":
+                n += 1
+    return n
+
+
 def due_slots(cfg, now: datetime, state) -> list[str]:
     """Every unfinished slot due at `now`, in wake priority order: calendar FIRST, then
     generated slots most-recent-first. A generated slot is due within
@@ -103,7 +131,10 @@ def due_slots(cfg, now: datetime, state) -> list[str]:
     approved entry is due any time from its start until 23:59 CT, and a past day's
     entry is never due. Slots already done or done-as-skipped are excluded."""
     today = now.date().isoformat()
-    catchup = cfg.get("catchup_window_minutes", cfg.get("due_window_minutes", 150))
+    if not in_season(cfg, now.date()):
+        return []
+    # Never back-fill: anything more than max_late_minutes (2h) past its time is skipped.
+    catchup = min(int(cfg.get("catchup_window_minutes", max_late(cfg))), max_late(cfg))
     calendar_entry = generate.calendar_entry(cfg, now.date())
     due = []
     for s in cfg["slots"]:
@@ -114,14 +145,13 @@ def due_slots(cfg, now: datetime, state) -> list[str]:
         if s["id"] == "calendar":
             if calendar_entry is None:
                 continue
-            end = now.replace(hour=23, minute=59, second=59, microsecond=0)
-            if start <= now <= end:
+            if start <= now < start + timedelta(minutes=catchup):
                 due.append((start, s["id"]))
         elif start <= now < start + timedelta(minutes=catchup):
             due.append((start, s["id"]))
     calendar_first = [sid for _, sid in due if sid == "calendar"]
     generated = [sid for _, sid in sorted(due, reverse=True) if sid != "calendar"]
-    return calendar_first + generated
+    return (calendar_first + generated)[: int(cfg.get("max_slots_per_wake", 1))]
 
 
 def due_slot(cfg, now: datetime, state) -> str | None:
@@ -194,13 +224,23 @@ def publish(cfg, piece, state, buffer_factory=None, now: datetime | None = None,
 
     buf = (buffer_factory or (lambda: Buffer(cfg)))()
     posted_before = set(entry["outputs_done"])
+    cap = int(cfg.get("daily_channel_cap", 3))
+    hosted = media_host(cfg) == "github_branch" and buffer_factory is None
+    branch = cfg.get("buffer", {}).get("media_branch", "media")
     for o in piece["outputs"]:
         key = output_key(o)
         if "*" in already or key in already:
             print(f"[publish] skip {key} (already posted)")
             continue
+        if o["type"] != "story" and channel_feed_posts(state, day, o["network"]) >= cap:
+            entry["outputs_done"].append(key)   # never exceed the per-channel daily cap
+            print(f"[publish] skip {key}: {o['network']} already has {cap} feed posts today")
+            continue
         try:
-            post = buf.create_post(o["network"], o["type"], o["caption"], o["media"], o.get("alt", ""), o.get("link"))
+            media = o["media"]
+            if hosted:
+                media = hosting.host_media(media, f"{day}/{slot}/{stamp:%H%M%S}", branch)
+            post = buf.create_post(o["network"], o["type"], o["caption"], media, o.get("alt", ""), o.get("link"))
             entry["buffer_posts"].append({"network": o["network"], "type": o["type"], "id": post["id"], "status": post.get("status")})
             entry["outputs_done"].append(key)
             print(f"[publish] {key} -> {post['id']} ({post.get('status')})")

@@ -32,6 +32,39 @@
       ],
       "errors": [],
       "complete": true
+    },
+    {
+      "date": "2026-12-15",
+      "slot": "feature",
+      "kind": "course",
+      "title": "How to Add Songs to Your PRO",
+      "news_url": null,
+      "news_source": null,
+      "library": "reel-40s-add-songs-to-pro",
+      "promo": null,
+      "spotlight": null,
+      "dry_run": false,
+      "posted_at": "2026-12-15T13:25:16-06:00",
+      "buffer_posts": [
+        {
+          "network": "instagram",
+          "type": "reel",
+          "id": "6b2194254a64895771e8b701",
+          "status": "sending"
+        },
+        {
+          "network": "tiktok",
+          "type": "video",
+          "id": "6b2194344a64895771e8bbcd",
+          "status": "sending"
+        }
+      ],
+      "outputs_done": [
+        "instagram/reel",
+        "tiktok/video"
+      ],
+      "errors": [],
+      "complete": true
     }
   ]
 }

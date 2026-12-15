@@ -1,1 +1,37 @@
-{"posts": []}
+{
+  "posts": [
+    {
+      "date": "2026-12-15",
+      "slot": "news",
+      "kind": "news",
+      "title": "Sony Music secures injunction via Indian courts against skincare company that used unlicensed music in social media posts",
+      "news_url": "https://completemusicupdate.com/sony-music-secures-injunction-via-indian-courts-against-skincare-company-that-used-unlicensed-music-in-social-media-posts/",
+      "news_source": "CMU",
+      "library": null,
+      "promo": null,
+      "spotlight": null,
+      "dry_run": false,
+      "posted_at": "2026-12-15T10:12:04-06:00",
+      "buffer_posts": [
+        {
+          "network": "instagram",
+          "type": "post",
+          "id": "6b2166e31629a3ea57d2337f",
+          "status": "sending"
+        },
+        {
+          "network": "tiktok",
+          "type": "video",
+          "id": "6b2166f1063e298edf1a1ff9",
+          "status": "sending"
+        }
+      ],
+      "outputs_done": [
+        "instagram/post",
+        "tiktok/video"
+      ],
+      "errors": [],
+      "complete": true
+    }
+  ]
+}

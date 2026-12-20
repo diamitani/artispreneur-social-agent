@@ -105,6 +105,46 @@
       ],
       "errors": [],
       "complete": true
+    },
+    {
+      "date": "2026-12-19",
+      "slot": "promo",
+      "kind": "promo",
+      "title": "A song that isn't registered can't get paid.",
+      "news_url": null,
+      "news_source": null,
+      "library": "ad-15s-register-with-a-pro",
+      "promo": "free-pro-setup",
+      "spotlight": null,
+      "dry_run": false,
+      "posted_at": "2026-12-19T19:20:30-06:00",
+      "buffer_posts": [
+        {
+          "network": "instagram",
+          "type": "reel",
+          "id": "6b272d678853afb10bfb5f20",
+          "status": "sending"
+        },
+        {
+          "network": "instagram",
+          "type": "story",
+          "id": "6b272d74cdca2b4c2a4f6e70",
+          "status": "sent"
+        },
+        {
+          "network": "tiktok",
+          "type": "video",
+          "id": "6b272d80c7a6e541bd00aca8",
+          "status": "sending"
+        }
+      ],
+      "outputs_done": [
+        "instagram/reel",
+        "instagram/story",
+        "tiktok/video"
+      ],
+      "errors": [],
+      "complete": true
     }
   ]
 }

@@ -225,6 +225,39 @@
       ],
       "errors": [],
       "complete": true
+    },
+    {
+      "date": "2026-12-23",
+      "slot": "feature",
+      "kind": "course",
+      "title": "Copyrighting Your Music",
+      "news_url": null,
+      "news_source": null,
+      "library": "reel-40s-copyrighting-your-music",
+      "promo": null,
+      "spotlight": null,
+      "dry_run": false,
+      "posted_at": "2026-12-23T13:51:19-06:00",
+      "buffer_posts": [
+        {
+          "network": "instagram",
+          "type": "reel",
+          "id": "6b2c264119ced2050a69871f",
+          "status": "sending"
+        },
+        {
+          "network": "tiktok",
+          "type": "video",
+          "id": "6b2c2651ee91708c6ecab977",
+          "status": "sending"
+        }
+      ],
+      "outputs_done": [
+        "instagram/reel",
+        "tiktok/video"
+      ],
+      "errors": [],
+      "complete": true
     }
   ]
 }

@@ -258,6 +258,46 @@
       ],
       "errors": [],
       "complete": true
+    },
+    {
+      "date": "2026-12-24",
+      "slot": "feature",
+      "kind": "spotlight",
+      "title": "Artist Spotlight: SMOP",
+      "news_url": null,
+      "news_source": null,
+      "library": null,
+      "promo": null,
+      "spotlight": "_s.m.o.p._",
+      "dry_run": false,
+      "posted_at": "2026-12-24T13:52:09-06:00",
+      "buffer_posts": [
+        {
+          "network": "instagram",
+          "type": "post",
+          "id": "6b2d77f5a2e993389503e40a",
+          "status": "sending"
+        },
+        {
+          "network": "instagram",
+          "type": "story",
+          "id": "6b2d7803a2e993389503e4f2",
+          "status": "sent"
+        },
+        {
+          "network": "tiktok",
+          "type": "video",
+          "id": "6b2d780f780f48bf2a7e5743",
+          "status": "sending"
+        }
+      ],
+      "outputs_done": [
+        "instagram/post",
+        "instagram/story",
+        "tiktok/video"
+      ],
+      "errors": [],
+      "complete": true
     }
   ]
 }

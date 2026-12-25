@@ -298,6 +298,39 @@
       ],
       "errors": [],
       "complete": true
+    },
+    {
+      "date": "2026-12-25",
+      "slot": "feature",
+      "kind": "course",
+      "title": "Split Sheet Agreement",
+      "news_url": null,
+      "news_source": null,
+      "library": "reel-40s-split-sheet-agreement",
+      "promo": null,
+      "spotlight": null,
+      "dry_run": false,
+      "posted_at": "2026-12-25T13:39:11-06:00",
+      "buffer_posts": [
+        {
+          "network": "instagram",
+          "type": "reel",
+          "id": "6b2ec66820526577bb7911c0",
+          "status": "sending"
+        },
+        {
+          "network": "tiktok",
+          "type": "video",
+          "id": "6b2ec675b153ef714d4bd34e",
+          "status": "sending"
+        }
+      ],
+      "outputs_done": [
+        "instagram/reel",
+        "tiktok/video"
+      ],
+      "errors": [],
+      "complete": true
     }
   ]
 }

@@ -331,6 +331,46 @@
       ],
       "errors": [],
       "complete": true
+    },
+    {
+      "date": "2026-12-28",
+      "slot": "promo",
+      "kind": "promo",
+      "title": "Meet Artie. One next win, always.",
+      "news_url": null,
+      "news_source": null,
+      "library": "ad-15s-network-in-the-music-industry",
+      "promo": "meet-artie",
+      "spotlight": null,
+      "dry_run": false,
+      "posted_at": "2026-12-28T17:42:14-06:00",
+      "buffer_posts": [
+        {
+          "network": "instagram",
+          "type": "reel",
+          "id": "6b32f3e37cf40506c85dc1ed",
+          "status": "sending"
+        },
+        {
+          "network": "instagram",
+          "type": "story",
+          "id": "6b32f3f013c76ae06203338e",
+          "status": "sending"
+        },
+        {
+          "network": "tiktok",
+          "type": "video",
+          "id": "6b32f3fe87798c4a5e63665d",
+          "status": "sending"
+        }
+      ],
+      "outputs_done": [
+        "instagram/reel",
+        "instagram/story",
+        "tiktok/video"
+      ],
+      "errors": [],
+      "complete": true
     }
   ]
 }

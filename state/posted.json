@@ -411,6 +411,47 @@
       ],
       "errors": [],
       "complete": true
+    },
+    {
+      "date": "2026-12-30",
+      "slot": "promo",
+      "kind": "promo",
+      "title": "Get started with free E.I.N. setup.",
+      "news_url": null,
+      "news_source": null,
+      "library": "ad-15s-register-an-ein",
+      "promo": "free-ein-setup",
+      "spotlight": null,
+      "dry_run": false,
+      "posted_at": "2026-12-30T14:42:27-06:00",
+      "buffer_posts": [
+        {
+          "network": "instagram",
+          "type": "reel",
+          "id": "6b356cba0ddb17bb3e10a25f",
+          "status": "scheduled"
+        },
+        {
+          "network": "instagram",
+          "type": "story",
+          "id": "6b356cbd066df54c82b3ff95",
+          "status": "scheduled"
+        },
+        {
+          "network": "tiktok",
+          "type": "video",
+          "id": "6b356cc06fcef7f14c2b32e4",
+          "status": "scheduled"
+        }
+      ],
+      "scheduled_for": "2026-12-30T17:30:00-06:00",
+      "outputs_done": [
+        "instagram/reel",
+        "instagram/story",
+        "tiktok/video"
+      ],
+      "errors": [],
+      "complete": true
     }
   ]
 }

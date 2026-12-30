@@ -7,10 +7,9 @@ name: social-agent
 # anything already in state/posted.json, so late wakes can never dump a backlog.
 on:
   schedule:
-    - cron: "5,35 14,15,16 * * *"    # 09:00 CT window
-    - cron: "5,35 18,19,20 * * *"    # 13:00 CT window
-    - cron: "35 22,23 * * *"         # 17:30 CT window
-    - cron: "5,35 0,1 * * *"         # 17:30 CT window (late wakes)
+    # GitHub runs only a few of these, often hours late. Each run queues upcoming
+    # slots in Buffer (schedule_ahead_hours), so exact timing no longer depends on cron.
+    - cron: "11,41 * * * *"
   workflow_dispatch:
     inputs:
       slot:
@@ -46,6 +45,8 @@ jobs:
       TZ: America/Chicago
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}   # latest state, not the commit at trigger time
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -74,9 +75,9 @@ jobs:
           if-no-files-found: ignore
           retention-days: 14
       - name: Commit dedup log
-        if: env.DRY_RUN == 'false'
+        if: always() && env.DRY_RUN == 'false'
         run: |
           git config user.name "artispreneur-social-agent"
           git config user.email "actions@users.noreply.github.com"
           git add state/posted.json
-          git diff --cached --quiet || (git commit -m "log: posted slot $(date +%F\ %H:%M)" && git push)
+          git diff --cached --quiet || (git commit -m "log: posted slot $(date +%F\ %H:%M)" && git pull --rebase && git push)

@@ -154,6 +154,28 @@ def due_slots(cfg, now: datetime, state) -> list[str]:
     return (calendar_first + generated)[: int(cfg.get("max_slots_per_wake", 1))]
 
 
+def upcoming_slots(cfg, now: datetime, state) -> list[tuple[datetime, str]]:
+    """Unfinished slots still ahead of `now` (today or tomorrow) that are close enough to
+    hand to Buffer as scheduled posts (schedule_ahead_hours per slot id). GitHub starts
+    cron runs hours late, so waiting for a slot's own time misses it; any earlier wake
+    queues it instead and Buffer publishes it on time."""
+    lead = cfg.get("schedule_ahead_hours") or {}
+    out = []
+    for offset in (0, 1):
+        day = now.date() + timedelta(days=offset)
+        if not in_season(cfg, day):
+            continue
+        for s in cfg["slots"]:
+            hours = lead.get(s["id"])
+            if not hours or s["id"] == "calendar":
+                continue
+            hh, mm = map(int, s["time"].split(":"))
+            start = datetime(day.year, day.month, day.day, hh, mm, tzinfo=now.tzinfo)
+            if now < start <= now + timedelta(hours=hours) and not slot_done(state, day.isoformat(), s["id"]):
+                out.append((start, s["id"]))
+    return sorted(out)
+
+
 def due_slot(cfg, now: datetime, state) -> str | None:
     """The highest-priority due slot (first of due_slots), or None. Kept for callers
     and tests that ask for a single slot; run-due processes the full due_slots list."""
@@ -179,7 +201,7 @@ def mark_skipped(cfg, state, day: str, slot: str, now: datetime, reason: str = S
     return entry
 
 
-def _dry_payload(cfg, o) -> dict:
+def _dry_payload(cfg, o, due_at=None) -> dict:
     """createPost payload for one output without any Buffer call (DRY_RUN printing)."""
     assets = []
     for m in o["media"]:
@@ -189,11 +211,11 @@ def _dry_payload(cfg, o) -> dict:
             assets.append(url_asset(m, o.get("alt", "")))
         else:
             assets.append({"local_file": str(m), "note": "upload mode would upload this file first"})
-    return build_create_post_input(cfg["buffer"], o["network"], o["type"], o["caption"], assets, o.get("link"))
+    return build_create_post_input(cfg["buffer"], o["network"], o["type"], o["caption"], assets, o.get("link"), due_at)
 
 
 def publish(cfg, piece, state, buffer_factory=None, now: datetime | None = None,
-            exit_on_incomplete: bool = True):
+            exit_on_incomplete: bool = True, due_at: datetime | None = None):
     """Publish a piece output by output. State is saved after EACH successful output, and
     a slot counts as done only when every output succeeded (or was already posted), so a
     partial failure retries just the missing outputs on the next wake. `now` (the wake's
@@ -209,6 +231,8 @@ def publish(cfg, piece, state, buffer_factory=None, now: datetime | None = None,
     stamp = now or datetime.now(ZoneInfo(cfg["timezone"]))
     entry["posted_at"] = stamp.isoformat(timespec="seconds")
     entry["buffer_posts"] = []
+    if due_at:
+        entry["scheduled_for"] = due_at.isoformat(timespec="seconds")
     entry["outputs_done"] = sorted(k for k in already if k != "*")
     entry["errors"] = []
     entry["complete"] = False
@@ -217,7 +241,7 @@ def publish(cfg, piece, state, buffer_factory=None, now: datetime | None = None,
     if dry_run():
         for o in piece["outputs"]:
             print(f"[publish] DRY_RUN payload {output_key(o)}:")
-            print(json.dumps(_dry_payload(cfg, o), indent=2, ensure_ascii=False))
+            print(json.dumps(_dry_payload(cfg, o, due_at), indent=2, ensure_ascii=False))
         entry["complete"] = True  # dry entries never count toward dedup (dry_run flag guards that)
         save_state(state)
         return entry
@@ -240,7 +264,8 @@ def publish(cfg, piece, state, buffer_factory=None, now: datetime | None = None,
             media = o["media"]
             if hosted:
                 media = hosting.host_media(media, f"{day}/{slot}/{stamp:%H%M%S}", branch)
-            post = buf.create_post(o["network"], o["type"], o["caption"], media, o.get("alt", ""), o.get("link"))
+            post = buf.create_post(o["network"], o["type"], o["caption"], media, o.get("alt", ""), o.get("link"),
+                                   **({"due_at": due_at} if due_at else {}))
             entry["buffer_posts"].append({"network": o["network"], "type": o["type"], "id": post["id"], "status": post.get("status")})
             entry["outputs_done"].append(key)
             print(f"[publish] {key} -> {post['id']} ({post.get('status')})")
@@ -305,6 +330,21 @@ def run_due(cfg, state, now: datetime, out: Path, buffer_factory=None, build_fn=
             failures += 1
             print(f"[run-due] slot {slot} failed: {e}; continuing with remaining due slots",
                   file=sys.stderr)
+    for start, slot in upcoming_slots(cfg, now, state):
+        day_ahead = start.date()
+        try:
+            if slot_needs_upload(cfg, slot):
+                continue
+            print(f"[run] slot={slot} date={day_ahead} scheduled_for={start:%H:%M} dry_run={dry_run()}")
+            piece = build_fn(cfg, day_ahead, slot, out, state)
+            entry = publish(cfg, piece, state, buffer_factory=buffer_factory, now=now,
+                            exit_on_incomplete=False, due_at=start)
+            processed.append(slot)
+            if not entry.get("complete"):
+                failures += 1
+        except Exception as e:
+            failures += 1
+            print(f"[run-due] scheduled slot {slot} {day_ahead} failed: {e}", file=sys.stderr)
     if not processed:
         print(f"[run-due] nothing due at {now:%Y-%m-%d %H:%M %Z}")
     return failures

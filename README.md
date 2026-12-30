@@ -46,7 +46,8 @@ sources (one a fetched page), no profanity. Failing artists are skipped automati
 Smoke test: `python scripts/test_spotlights.py 3` (never posts).
 
 ## Catch-up rules (no more backlog dumps)
-A slot is only due within 2 h (`max_late_minutes`) of its time; later wakes skip it. At most one slot
+Upcoming slots are queued in Buffer for their exact time (`schedule_ahead_hours`), because
+GitHub starts cron runs hours late. A slot not yet queued is only due within 2 h (`max_late_minutes`) of its time; later wakes skip it. At most one slot
 per wake, at most one output per channel per slot type, and at most 3 feed posts per channel per day.
 
 ## Media hosting

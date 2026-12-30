@@ -71,6 +71,9 @@ slots:
 max_late_minutes: 120
 catchup_window_minutes: 120
 max_slots_per_wake: 1
+# How far ahead a wake may queue a slot in Buffer for its exact time (hours). This is
+# what keeps posting on time when GitHub starts the cron late.
+schedule_ahead_hours: {news: 12, feature: 20, promo: 20}
 daily_channel_cap: 3
 blocked_link_paths: ["/ein", "/epk", "/workspace", "/academy"]
 

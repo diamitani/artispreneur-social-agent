@@ -14,6 +14,7 @@ from __future__ import annotations
 import base64
 import os
 import time
+from datetime import timezone
 from pathlib import Path
 import requests
 
@@ -62,7 +63,7 @@ def url_asset(item, alt: str = "") -> dict:
 
 
 def build_create_post_input(buffer_cfg: dict, network: str, post_type: str, text: str,
-                            assets: list[dict], link: str | None = None) -> dict:
+                            assets: list[dict], link: str | None = None, due_at=None) -> dict:
     """Assemble the createPost input from ready asset dicts. Pure; no network.
     Used by create_post() and by DRY_RUN payload printing."""
     inp = {
@@ -73,6 +74,9 @@ def build_create_post_input(buffer_cfg: dict, network: str, post_type: str, text
         "assets": assets,
         "aiAssisted": True,
     }
+    if due_at:
+        inp["mode"] = "customScheduled"
+        inp["dueAt"] = due_at.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
     if network == "instagram":
         ig_type = IG_TYPES.get(post_type, "post")
         ig = {"type": ig_type, "shouldShareToFeed": ig_type in ("reel", "post")}
@@ -261,11 +265,11 @@ class Buffer:
         return assets
 
     def create_post(self, network: str, post_type: str, text: str, media, alt: str,
-                    link: str | None = None) -> dict:
+                    link: str | None = None, due_at=None) -> dict:
         """media: list of URL strings, Paths, or {url|path, kind} dicts.
         post_type: reel | post | carousel | story (instagram); video | slideshow (tiktok)."""
         assets = self._assets_for(media, alt)
-        inp = build_create_post_input(self.cfg, network, post_type, text, assets, link)
+        inp = build_create_post_input(self.cfg, network, post_type, text, assets, link, due_at)
         res = self.gql(CREATE_POST, {"input": inp})["createPost"]
         if "post" not in res:
             raise BufferError(f"createPost {network}/{post_type}: {res.get('message')}")

@@ -125,3 +125,32 @@ def test_guard():
     assert not safe("Payouts rose 40%", "payouts rose 12%", cfg)
     assert not safe("Meet your new label desk", "", cfg)
     assert safe("Artie delegates to specialist label desks.", "specialist label desks", cfg)
+
+
+def test_schedule_ahead_queues_once_and_never_backfills(monkeypatch, tmp_path):
+    import agent.main as m
+    cfg, st = load_cfg(), {"posts": []}
+    monkeypatch.setenv("DRY_RUN", "false")
+    monkeypatch.setattr(m, "save_state", lambda s: None)
+    monkeypatch.setattr(m, "slot_needs_upload", lambda c, s: False)
+    monkeypatch.setitem(cfg["buffer"], "media_host", None)
+    calls = []
+
+    class FakeBuf:
+        def create_post(self, *a, **k):
+            calls.append((a[0], a[1], k.get("due_at")))
+            return {"id": "x", "status": "scheduled"}
+
+    def build(c, d, slot, out, state):
+        return {"date": d.isoformat(), "slot": slot, "outputs": [
+            {"network": "tiktok", "type": "video", "media": ["https://x/y.mp4"], "caption": slot}]}
+
+    now = datetime(2026, 12, 30, 16, 0, tzinfo=CT)   # 9:00 and 13:00 are past: no back-fill
+    m.run_due(cfg, st, now, tmp_path, buffer_factory=FakeBuf, build_fn=build)
+    assert [d.strftime("%d %H:%M") for _, _, d in calls] == ["30 17:30", "31 09:00"] or \
+           [d.strftime("%d %H:%M") for _, _, d in calls] == ["30 17:30"]
+    n = len(calls)
+    m.run_due(cfg, st, now, tmp_path, buffer_factory=FakeBuf, build_fn=build)
+    assert len(calls) == n                            # second wake adds nothing
+    m.run_due(cfg, st, datetime(2026, 12, 30, 17, 40, tzinfo=CT), tmp_path, buffer_factory=FakeBuf, build_fn=build)
+    assert [s for s in st["posts"] if s["date"] == "2026-12-30" and s["slot"] == "promo"].__len__() == 1

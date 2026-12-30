@@ -5,7 +5,7 @@ GitHub Actions, so it keeps going without anyone in a chat. Three pieces a day (
 
 | Slot | Time (CT) | What | Formats |
 |---|---|---|---|
-| `news` | 9:00 AM | Music-business news for independent artists, picked from public RSS (Music Business Worldwide, Digital Music News, Music Ally, CMU, Billboard Business). Headline quoted, source credited and linked. | IG carousel (odd days) or IG reel (even days) + TikTok video |
+| `news` | 9:00 AM | The native 9:16 daily video from artistdailynews.com (queued once that day's video is published). If it is still missing at 10:00 AM, the RSS news post goes out instead, never both. | IG reel + TikTok video |
 | `feature` | 1:00 PM | Alternates per the 30-day calendar: real Artist Spotlight (verified directory artist, 15 of 30 days) / Academy lesson reel | IG carousel + IG story + TikTok video (spotlight), IG reel + TikTok (course) |
 | `promo` | 5:30 PM | Miscellaneous / ad, rotating through approved claims in `config/agent.yaml` | IG reel + IG story with link sticker + TikTok video |
 

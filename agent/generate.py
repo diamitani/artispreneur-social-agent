@@ -4,10 +4,11 @@ import json
 import os
 import re
 import subprocess
-from datetime import date
+from zoneinfo import ZoneInfo
+from datetime import date, datetime
 from pathlib import Path
 
-from . import design, llm, news, spotlight, video
+from . import daily_video, design, llm, news, spotlight, video
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -124,6 +125,16 @@ def used(state: dict, key: str) -> set[str]:
 # ---------- pieces ----------
 def build_news(cfg, d, out: Path, state) -> dict:
     b, links = cfg["brand"], cfg["links"]
+    if cfg["news"].get("daily_video_repo_url"):
+        got = daily_video.fetch(cfg, d, out)
+        if got:
+            return daily_video.piece(*got, d, cta(cfg, "home")[2], tags(cfg, "news"),
+                                     tags(cfg, "news", network="tiktok"))
+        tz = ZoneInfo(cfg["timezone"])
+        hh, mm = map(int, cfg["news"].get("daily_video_fallback_time", "10:00").split(":"))
+        if datetime.now(tz) < datetime(d.year, d.month, d.day, hh, mm, tzinfo=tz):
+            raise daily_video.NotReady(f"daily video for {d.isoformat()} is not published yet")
+        print("[news] no daily video by the fallback time; using the RSS news post instead")
     story = news.pick(cfg, used(state, "news_url"))
     if not story:
         print("[news] no fresh, relevant story; falling back to an Academy lesson")

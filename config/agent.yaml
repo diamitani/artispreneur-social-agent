@@ -85,6 +85,10 @@ hashtags:
   max: 6
 
 news:
+  # The 9 AM post is artistdailynews.com's vertical daily video. If that day's video is
+  # still missing at the fallback time, the RSS news post below goes out instead (never both).
+  daily_video_repo_url: https://raw.githubusercontent.com/diamitani/artistdailynews/main
+  daily_video_fallback_time: "10:00"
   max_age_hours: 48
   feeds:
     - {name: Music Business Worldwide, url: "https://www.musicbusinessworldwide.com/feed/"}

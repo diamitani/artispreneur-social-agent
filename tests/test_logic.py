@@ -154,3 +154,23 @@ def test_schedule_ahead_queues_once_and_never_backfills(monkeypatch, tmp_path):
     assert len(calls) == n                            # second wake adds nothing
     m.run_due(cfg, st, datetime(2026, 12, 30, 17, 40, tzinfo=CT), tmp_path, buffer_factory=FakeBuf, build_fn=build)
     assert [s for s in st["posts"] if s["date"] == "2026-12-30" and s["slot"] == "promo"].__len__() == 1
+
+
+def test_daily_video_replaces_rss_news_and_waits_for_todays_file(monkeypatch, tmp_path):
+    from datetime import date
+    from agent import daily_video, generate, main
+
+    cfg = main.load_cfg()
+    manifest = {"chapters": [{"id": "intro"}, {"id": "story-1", "headline": "A", "sourceName": "B"}]}
+    clip = tmp_path / "v.mp4"
+    monkeypatch.setattr(daily_video, "fetch", lambda *a: (manifest, clip))
+    monkeypatch.setattr(generate.news, "pick", lambda *a, **k: (_ for _ in ()).throw(AssertionError("RSS used")))
+    p = generate.build_news(cfg, date(2099, 1, 1), tmp_path, {"posts": []})
+    assert [o["network"] + "/" + o["type"] for o in p["outputs"]] == ["instagram/reel", "tiktok/video"]
+
+    monkeypatch.setattr(daily_video, "fetch", lambda *a: None)
+    try:
+        generate.build_news(cfg, date(2099, 1, 1), tmp_path, {"posts": []})
+    except daily_video.NotReady:
+        return
+    raise AssertionError("expected NotReady before the fallback time")

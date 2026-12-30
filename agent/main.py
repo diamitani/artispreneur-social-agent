@@ -20,6 +20,7 @@ from zoneinfo import ZoneInfo
 import yaml
 
 from . import design, generate, hosting
+from .daily_video import NotReady
 from .buffer import Buffer, build_create_post_input, url_asset
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -326,6 +327,8 @@ def run_due(cfg, state, now: datetime, out: Path, buffer_factory=None, build_fn=
                             exit_on_incomplete=False)
             if not entry.get("complete"):
                 failures += 1
+        except NotReady as e:
+            print(f"[run-due] slot {slot}: {e}; will retry next wake")
         except Exception as e:
             failures += 1
             print(f"[run-due] slot {slot} failed: {e}; continuing with remaining due slots",
@@ -342,6 +345,8 @@ def run_due(cfg, state, now: datetime, out: Path, buffer_factory=None, build_fn=
             processed.append(slot)
             if not entry.get("complete"):
                 failures += 1
+        except NotReady as e:
+            print(f"[run-due] {e}; not queuing {slot} yet")
         except Exception as e:
             failures += 1
             print(f"[run-due] scheduled slot {slot} {day_ahead} failed: {e}", file=sys.stderr)
@@ -386,7 +391,11 @@ def main():
         for s in cfg["slots"]:
             if s["id"] == "calendar" and generate.calendar_entry(cfg, d) is None:
                 continue
-            p = generate.build(cfg, d, s["id"], out, state)
+            try:
+                p = generate.build(cfg, d, s["id"], out, state)
+            except NotReady as e:
+                print(f"[preview] {e}")
+                continue
             cover = str(p.get("cover") or "")
             if cover and not cover.startswith(("http://", "https://")):
                 items.append((f"{s['time']} CT · {s['label']} · {p['format']}", Path(cover)))

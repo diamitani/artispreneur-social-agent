@@ -371,6 +371,46 @@
       ],
       "errors": [],
       "complete": true
+    },
+    {
+      "date": "2026-12-30",
+      "slot": "feature",
+      "kind": "spotlight",
+      "title": "Artist Spotlight: it’s jackz!",
+      "news_url": null,
+      "news_source": null,
+      "library": null,
+      "promo": null,
+      "spotlight": "babyjackz_",
+      "dry_run": false,
+      "posted_at": "2026-12-30T14:37:38-06:00",
+      "buffer_posts": [
+        {
+          "network": "instagram",
+          "type": "post",
+          "id": "6b356ba36fcef7f14c2aaf01",
+          "status": "sending"
+        },
+        {
+          "network": "instagram",
+          "type": "story",
+          "id": "6b356bb0efeef029ca402550",
+          "status": "sent"
+        },
+        {
+          "network": "tiktok",
+          "type": "video",
+          "id": "6b356bbc6fcef7f14c2ab829",
+          "status": "sending"
+        }
+      ],
+      "outputs_done": [
+        "instagram/post",
+        "instagram/story",
+        "tiktok/video"
+      ],
+      "errors": [],
+      "complete": true
     }
   ]
 }

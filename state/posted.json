@@ -485,6 +485,40 @@
       ],
       "errors": [],
       "complete": true
+    },
+    {
+      "date": "2026-12-31",
+      "slot": "feature",
+      "kind": "course",
+      "title": "Trademarking Your Music or Brand",
+      "news_url": null,
+      "news_source": null,
+      "library": "reel-40s-trademarking-your-music-or-brand",
+      "promo": null,
+      "spotlight": null,
+      "dry_run": false,
+      "posted_at": "2026-12-30T19:40:26-06:00",
+      "buffer_posts": [
+        {
+          "network": "instagram",
+          "type": "reel",
+          "id": "6b35b2985871fb99d59d17c2",
+          "status": "scheduled"
+        },
+        {
+          "network": "tiktok",
+          "type": "video",
+          "id": "6b35b29c5871fb99d59d1894",
+          "status": "scheduled"
+        }
+      ],
+      "scheduled_for": "2026-12-31T13:00:00-06:00",
+      "outputs_done": [
+        "instagram/reel",
+        "tiktok/video"
+      ],
+      "errors": [],
+      "complete": true
     }
   ]
 }

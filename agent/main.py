@@ -19,7 +19,7 @@ from zoneinfo import ZoneInfo
 
 import yaml
 
-from . import design, generate, hosting
+from . import design, generate, hosting, qc
 from .daily_video import NotReady
 from .buffer import Buffer, build_create_post_input, url_asset
 
@@ -177,6 +177,13 @@ def upcoming_slots(cfg, now: datetime, state) -> list[tuple[datetime, str]]:
     return sorted(out)
 
 
+def checked(build_fn, cfg, day, slot, out, state):
+    """qc.checked_build for the real builder; test doubles are passed straight through."""
+    if build_fn is generate.build:
+        return qc.checked_build(build_fn, cfg, day, slot, out, state)
+    return build_fn(cfg, day, slot, out, state)
+
+
 def due_slot(cfg, now: datetime, state) -> str | None:
     """The highest-priority due slot (first of due_slots), or None. Kept for callers
     and tests that ask for a single slot; run-due processes the full due_slots list."""
@@ -229,6 +236,8 @@ def publish(cfg, piece, state, buffer_factory=None, now: datetime | None = None,
     already = done_outputs(state, day, slot)
     entry = {k: piece.get(k) for k in ("date", "slot", "kind", "title", "news_url", "news_source", "library", "promo", "spotlight")}
     entry["dry_run"] = dry_run()
+    if qc.video_hash(piece):
+        entry["video_sha"] = qc.video_hash(piece)
     stamp = now or datetime.now(ZoneInfo(cfg["timezone"]))
     entry["posted_at"] = stamp.isoformat(timespec="seconds")
     entry["buffer_posts"] = []
@@ -322,7 +331,7 @@ def run_due(cfg, state, now: datetime, out: Path, buffer_factory=None, build_fn=
                 mark_skipped(cfg, state, day.isoformat(), slot, now)
                 continue
             print(f"[run] slot={slot} date={day} dry_run={dry_run()}")
-            piece = build_fn(cfg, day, slot, out, state)
+            piece = checked(build_fn, cfg, day, slot, out, state)
             entry = publish(cfg, piece, state, buffer_factory=buffer_factory, now=now,
                             exit_on_incomplete=False)
             if not entry.get("complete"):
@@ -339,7 +348,7 @@ def run_due(cfg, state, now: datetime, out: Path, buffer_factory=None, build_fn=
             if slot_needs_upload(cfg, slot):
                 continue
             print(f"[run] slot={slot} date={day_ahead} scheduled_for={start:%H:%M} dry_run={dry_run()}")
-            piece = build_fn(cfg, day_ahead, slot, out, state)
+            piece = checked(build_fn, cfg, day_ahead, slot, out, state)
             entry = publish(cfg, piece, state, buffer_factory=buffer_factory, now=now,
                             exit_on_incomplete=False, due_at=start)
             processed.append(slot)
@@ -440,8 +449,8 @@ def main():
             return
     print(f"[run] slot={slot} date={d} dry_run={dry_run()}")
     try:
-        piece = generate.build(cfg, d, slot, out, state)
-    except ValueError as e:
+        piece = checked(generate.build, cfg, d, slot, out, state)
+    except (ValueError, qc.Held) as e:
         print(f"[run] {e}", file=sys.stderr)
         sys.exit(1)
     publish(cfg, piece, state, now=now)

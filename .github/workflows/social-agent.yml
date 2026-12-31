@@ -25,6 +25,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: social-agent
@@ -58,14 +59,17 @@ jobs:
       - name: Buffer check (auth + channels, never posts)
         run: python -m agent.main check | python -c "import sys,json; d=json.load(sys.stdin); print([(c['service'],c['name']) for c in d['channels']])"
       - name: Run slot
+        shell: bash
         run: |
+          set +e
           if [ "${{ inputs.slot }}" = "" ] || [ "${{ inputs.slot }}" = "due" ]; then
             python -m agent.main run-due
           elif [ "${{ inputs.slot }}" = "spotlight" ]; then
             FORCE_FEATURE=spotlight python -m agent.main run --slot feature
           else
             python -m agent.main run --slot "${{ inputs.slot }}"
-          fi
+          fi 2>&1 | tee /tmp/slot.log
+          exit ${PIPESTATUS[0]}
       - name: Save previews
         if: always()
         uses: actions/upload-artifact@v4
@@ -81,3 +85,10 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add state/posted.json
           git diff --cached --quiet || (git commit -m "log: posted slot $(date +%F\ %H:%M)" && git pull --rebase && git push)
+      - name: Report a held or failed post
+        if: failure() && env.DRY_RUN == 'false'
+        run: |
+          title="HELD: social post $(date +%F)"
+          [ -n "$(gh issue list --state open --search "$title in:title" --json number --jq '.[].number')" ] && exit 0
+          { echo "A post was held or failed. Check below before retrying."; echo; echo '```'; grep -E 'qc|FAILED|held|failed|incomplete' /tmp/slot.log 2>/dev/null | head -30; echo '```'; echo "Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"; } > /tmp/held.md
+          gh issue create --title "$title" --body-file /tmp/held.md

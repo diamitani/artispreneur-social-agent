@@ -1,6 +1,6 @@
 """Post one Academy Short to TikTok per slot (11:00, 15:00, 20:00 Chicago), at most 3 a day.
 Separate from the daily slots: own queue (data/shorts-queue.json) and log (state/shorts_posted.json)."""
-import json, os, sys, urllib.request
+import json, os, subprocess, sys, urllib.request
 from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -38,7 +38,11 @@ def main():
     cfg = load_cfg()
     path = Path('out') / f"short-{item['n']:03d}.mp4"
     path.parent.mkdir(exist_ok=True)
-    urllib.request.urlretrieve(item['url'], path)
+    src = path.with_suffix('.src.mp4')
+    urllib.request.urlretrieve(item['url'], src)
+    # TikTok rejects the 10 fps renders: needs 23-60 fps.
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(src), '-r', '30', '-c:v', 'libx264', '-preset', 'veryfast',
+                    '-pix_fmt', 'yuv420p', '-c:a', 'copy', '-movflags', '+faststart', str(path)], check=True)
     media = hosting.host_media([path], f"shorts/{item['n']:03d}", cfg['buffer'].get('media_branch', 'media'))
     post = Buffer(cfg).create_post('tiktok', 'video', item['caption'], media, '')
     log.append({'n': item['n'], 'date': day, 'slot': slot, 'buffer_id': post['id'],

@@ -1,0 +1,44 @@
+name: shorts-drip
+# Academy Shorts to TikTok, 3 a day. The script decides what is due; extra wakes are no-ops.
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "true = post the next Short now"
+        type: choice
+        options: ["false", "true"]
+        default: "false"
+permissions:
+  contents: write
+concurrency:
+  group: social-agent
+  cancel-in-progress: false
+jobs:
+  drip:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      FORCE: ${{ inputs.force || 'false' }}
+      TZ: America/Chicago
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - run: python scripts/shorts_drip.py
+      - name: Commit log
+        if: always()
+        run: |
+          git config user.name "artispreneur-social-agent"
+          git config user.email "actions@users.noreply.github.com"
+          [ -f state/shorts_posted.json ] || exit 0
+          git add state/shorts_posted.json
+          git diff --cached --quiet || (git commit -m "log: short $(date +%F\ %H:%M)" && git pull --rebase && git push)

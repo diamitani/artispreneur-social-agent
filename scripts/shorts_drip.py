@@ -43,7 +43,7 @@ def main():
     # TikTok rejects the 10 fps renders: needs 23-60 fps.
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(src), '-r', '30', '-c:v', 'libx264', '-preset', 'veryfast',
                     '-pix_fmt', 'yuv420p', '-c:a', 'copy', '-movflags', '+faststart', str(path)], check=True)
-    media = hosting.host_media([path], f"shorts/{item['n']:03d}", cfg['buffer'].get('media_branch', 'media'))
+    media = hosting.host_media([path], f"shorts30/{item['n']:03d}-{now:%Y%m%d%H%M}", cfg['buffer'].get('media_branch', 'media'))
     post = Buffer(cfg).create_post('tiktok', 'video', item['caption'], media, '')
     log.append({'n': item['n'], 'date': day, 'slot': slot, 'buffer_id': post['id'],
                 'status': post.get('status'), 'posted_at': now.isoformat(timespec='seconds')})

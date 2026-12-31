@@ -1,6 +1,6 @@
 """Post one Academy Short to TikTok per slot (11:00, 15:00, 20:00 Chicago), at most 3 a day.
 Separate from the daily slots: own queue (data/shorts-queue.json) and log (state/shorts_posted.json)."""
-import json, os, subprocess, sys, urllib.request
+import json, os, subprocess, sys, time, urllib.request
 from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -44,7 +44,16 @@ def main():
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(src), '-r', '30', '-c:v', 'libx264', '-preset', 'veryfast',
                     '-pix_fmt', 'yuv420p', '-c:a', 'copy', '-movflags', '+faststart', str(path)], check=True)
     media = hosting.host_media([path], f"shorts30/{item['n']:03d}-{now:%Y%m%d%H%M}", cfg['buffer'].get('media_branch', 'media'))
-    post = Buffer(cfg).create_post('tiktok', 'video', item['caption'], media, '')
+    # The CDN can take a while to serve a fresh file; Buffer rejects a URL it cannot read yet.
+    for attempt in range(8):
+        time.sleep(30)
+        try:
+            post = Buffer(cfg).create_post('tiktok', 'video', item['caption'], media, '')
+            break
+        except Exception as e:
+            if 'could not be read' not in str(e) or attempt == 7:
+                raise
+            print('media not readable yet, retrying')
     log.append({'n': item['n'], 'date': day, 'slot': slot, 'buffer_id': post['id'],
                 'status': post.get('status'), 'posted_at': now.isoformat(timespec='seconds')})
     LOG.write_text(json.dumps(log, indent=1))

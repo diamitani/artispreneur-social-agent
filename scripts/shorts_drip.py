@@ -12,7 +12,13 @@ from agent.main import load_cfg
 SLOTS, WINDOW_H = (11, 15, 20), 3
 LOG = Path('state/shorts_posted.json')
 
+def status(post_id):
+    q = 'query P($input: PostInput!) { post(input: $input) { id status sentAt dueAt externalLink error { message } } }'
+    print('STATUS', json.dumps(Buffer(load_cfg()).gql(q, {'input': {'id': post_id}})))
+
 def main():
+    if os.environ.get('STATUS_ID'):
+        return status(os.environ['STATUS_ID'])
     force = os.environ.get('FORCE') == 'true'
     now = datetime.now(ZoneInfo('America/Chicago'))
     log = json.loads(LOG.read_text()) if LOG.exists() else []

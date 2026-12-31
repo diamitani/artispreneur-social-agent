@@ -10,6 +10,9 @@ on:
         type: choice
         options: ["false", "true"]
         default: "false"
+      status_id:
+        description: "Buffer post id to report on (posts nothing)"
+        required: false
 permissions:
   contents: write
 concurrency:
@@ -23,6 +26,7 @@ jobs:
       BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       FORCE: ${{ inputs.force || 'false' }}
+      STATUS_ID: ${{ inputs.status_id || '' }}
       TZ: America/Chicago
     steps:
       - uses: actions/checkout@v4

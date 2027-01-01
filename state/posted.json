@@ -594,6 +594,48 @@
       ],
       "errors": [],
       "complete": true
+    },
+    {
+      "date": "2027-01-01",
+      "slot": "feature",
+      "kind": "spotlight",
+      "title": "Artist Spotlight: Hrafnablót",
+      "news_url": null,
+      "news_source": null,
+      "library": null,
+      "promo": null,
+      "spotlight": "hrafnablot",
+      "dry_run": false,
+      "video_sha": "84c4fd46ad4023b5ff64d5c911be3eea8cfe568a8532b2a87722fbf85cd03531",
+      "posted_at": "2026-12-31T21:13:06-06:00",
+      "buffer_posts": [
+        {
+          "network": "instagram",
+          "type": "post",
+          "id": "6b3719dbbb0f54f22d376a8d",
+          "status": "scheduled"
+        },
+        {
+          "network": "instagram",
+          "type": "story",
+          "id": "6b3719de1ce30ac4b7d0869a",
+          "status": "scheduled"
+        },
+        {
+          "network": "tiktok",
+          "type": "video",
+          "id": "6b3719e25871fb99d534b48c",
+          "status": "scheduled"
+        }
+      ],
+      "scheduled_for": "2027-01-01T13:00:00-06:00",
+      "outputs_done": [
+        "instagram/post",
+        "instagram/story",
+        "tiktok/video"
+      ],
+      "errors": [],
+      "complete": true
     }
   ]
 }

@@ -636,6 +636,48 @@
       ],
       "errors": [],
       "complete": true
+    },
+    {
+      "date": "2027-01-01",
+      "slot": "promo",
+      "kind": "promo",
+      "title": "Build your press kit. Free.",
+      "news_url": null,
+      "news_source": null,
+      "library": "ad-15s-branding-yourself-as-an-artist",
+      "promo": "free-epk-builder",
+      "spotlight": null,
+      "dry_run": false,
+      "video_sha": "a134745d624e568a38bc7555f98d9f6987f7d957b155e61622900acc9f7bfbb8",
+      "posted_at": "2027-01-01T05:47:36-06:00",
+      "buffer_posts": [
+        {
+          "network": "instagram",
+          "type": "reel",
+          "id": "6b37925e1ce30ac4b7fe2aad",
+          "status": "scheduled"
+        },
+        {
+          "network": "instagram",
+          "type": "story",
+          "id": "6b3792607dc5efb273308aea",
+          "status": "scheduled"
+        },
+        {
+          "network": "tiktok",
+          "type": "video",
+          "id": "6b379262392b2fb2d3a906d9",
+          "status": "scheduled"
+        }
+      ],
+      "scheduled_for": "2027-01-01T17:30:00-06:00",
+      "outputs_done": [
+        "instagram/reel",
+        "instagram/story",
+        "tiktok/video"
+      ],
+      "errors": [],
+      "complete": true
     }
   ]
 }

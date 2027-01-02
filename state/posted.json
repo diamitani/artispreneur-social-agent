@@ -789,6 +789,41 @@
       ],
       "errors": [],
       "complete": true
+    },
+    {
+      "date": "2027-01-02",
+      "slot": "news",
+      "kind": "news",
+      "title": "Music business news, Jan 2",
+      "news_url": null,
+      "news_source": "artistdailynews.com",
+      "library": null,
+      "promo": null,
+      "spotlight": null,
+      "dry_run": false,
+      "video_sha": "5d2362cc9a69acfb910695a53baf722ae4b3a8d938f73394f11c4a3db5cd0d81",
+      "posted_at": "2027-01-02T08:24:21-06:00",
+      "buffer_posts": [
+        {
+          "network": "instagram",
+          "type": "reel",
+          "id": "6b39089d5491fab350c21002",
+          "status": "scheduled"
+        },
+        {
+          "network": "tiktok",
+          "type": "video",
+          "id": "6b3908a06f411e80c718e9c7",
+          "status": "scheduled"
+        }
+      ],
+      "scheduled_for": "2027-01-02T09:00:00-06:00",
+      "outputs_done": [
+        "instagram/reel",
+        "tiktok/video"
+      ],
+      "errors": [],
+      "complete": true
     }
   ]
 }

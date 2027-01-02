@@ -712,6 +712,41 @@
       ],
       "errors": [],
       "complete": true
+    },
+    {
+      "date": "2027-01-02",
+      "slot": "feature",
+      "kind": "course",
+      "title": "Branding Yourself as an Artist",
+      "news_url": null,
+      "news_source": null,
+      "library": "reel-40s-branding-yourself-as-an-artist",
+      "promo": null,
+      "spotlight": null,
+      "dry_run": false,
+      "video_sha": "23b497fbc9f6020237dc1f92991bccd36753cc02ccc6e6821ba00ec7e8d976df",
+      "posted_at": "2027-01-01T19:11:26-06:00",
+      "buffer_posts": [
+        {
+          "network": "instagram",
+          "type": "reel",
+          "id": "6b384ec785d68a419c83529e",
+          "status": "scheduled"
+        },
+        {
+          "network": "tiktok",
+          "type": "video",
+          "id": "6b384ecc392b2fb2d301ab3b",
+          "status": "scheduled"
+        }
+      ],
+      "scheduled_for": "2027-01-02T13:00:00-06:00",
+      "outputs_done": [
+        "instagram/reel",
+        "tiktok/video"
+      ],
+      "errors": [],
+      "complete": true
     }
   ]
 }
